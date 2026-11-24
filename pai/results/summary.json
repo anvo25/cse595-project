@@ -1,0 +1,206 @@
+{
+  "baseline_beam1_chair_tok512": {
+    "n": 50,
+    "CHAIRs": 0.42,
+    "CHAIRi": 0.12105263157894737,
+    "recall": 0.8011363636363636,
+    "avg_words": 88.76
+  },
+  "baseline_beam1_pope_adversarial_tok10": {
+    "n": 500,
+    "accuracy": 0.8,
+    "precision": 0.7516778523489933,
+    "recall": 0.896,
+    "f1": 0.8175182481751824,
+    "fpr": 0.296,
+    "yes_ratio": 0.596
+  },
+  "baseline_beam1_pope_popular_tok10": {
+    "n": 500,
+    "accuracy": 0.884,
+    "precision": 0.875,
+    "recall": 0.896,
+    "f1": 0.8853754940711464,
+    "fpr": 0.128,
+    "yes_ratio": 0.512
+  },
+  "baseline_beam1_pope_random_tok10": {
+    "n": 500,
+    "accuracy": 0.884,
+    "precision": 0.875,
+    "recall": 0.896,
+    "f1": 0.8853754940711464,
+    "fpr": 0.128,
+    "yes_ratio": 0.512
+  },
+  "baseline_beam5_chair_tok512": {
+    "n": 50,
+    "CHAIRs": 0.64,
+    "CHAIRi": 0.171021377672209,
+    "recall": 0.7727272727272727,
+    "avg_words": 94.16
+  },
+  "baseline_beam5_pope_adversarial_tok10": {
+    "n": 500,
+    "accuracy": 0.802,
+    "precision": 0.7937743190661478,
+    "recall": 0.816,
+    "f1": 0.8047337278106509,
+    "fpr": 0.212,
+    "yes_ratio": 0.514
+  },
+  "baseline_beam5_pope_popular_tok10": {
+    "n": 500,
+    "accuracy": 0.86,
+    "precision": 0.8947368421052632,
+    "recall": 0.816,
+    "f1": 0.8535564853556485,
+    "fpr": 0.096,
+    "yes_ratio": 0.456
+  },
+  "baseline_beam5_pope_random_tok10": {
+    "n": 500,
+    "accuracy": 0.87,
+    "precision": 0.9147982062780269,
+    "recall": 0.816,
+    "f1": 0.8625792811839323,
+    "fpr": 0.076,
+    "yes_ratio": 0.446
+  },
+  "pai_beam1_chair_tok512": {
+    "n": 50,
+    "CHAIRs": 0.56,
+    "CHAIRi": 0.140625,
+    "recall": 0.7897727272727273,
+    "avg_words": 87.9
+  },
+  "pai_beam1_pope_adversarial_tok10": {
+    "n": 500,
+    "accuracy": 0.796,
+    "precision": 0.7483221476510067,
+    "recall": 0.892,
+    "f1": 0.8138686131386861,
+    "fpr": 0.3,
+    "yes_ratio": 0.596
+  },
+  "pai_beam1_pope_popular_tok10": {
+    "n": 500,
+    "accuracy": 0.88,
+    "precision": 0.87109375,
+    "recall": 0.892,
+    "f1": 0.8814229249011858,
+    "fpr": 0.132,
+    "yes_ratio": 0.512
+  },
+  "pai_beam1_pope_random_tok10": {
+    "n": 500,
+    "accuracy": 0.882,
+    "precision": 0.8745098039215686,
+    "recall": 0.892,
+    "f1": 0.8831683168316832,
+    "fpr": 0.128,
+    "yes_ratio": 0.51
+  },
+  "pai_beam5_chair_tok512": {
+    "n": 50,
+    "CHAIRs": 0.54,
+    "CHAIRi": 0.1536643026004728,
+    "recall": 0.8181818181818182,
+    "avg_words": 93.84
+  },
+  "pai_beam5_pope_adversarial_tok10": {
+    "n": 500,
+    "accuracy": 0.802,
+    "precision": 0.7870722433460076,
+    "recall": 0.828,
+    "f1": 0.8070175438596491,
+    "fpr": 0.224,
+    "yes_ratio": 0.526
+  },
+  "pai_beam5_pope_popular_tok10": {
+    "n": 500,
+    "accuracy": 0.864,
+    "precision": 0.8922413793103449,
+    "recall": 0.828,
+    "f1": 0.8589211618257261,
+    "fpr": 0.1,
+    "yes_ratio": 0.464
+  },
+  "pai_beam5_pope_random_tok10": {
+    "n": 500,
+    "accuracy": 0.878,
+    "precision": 0.92,
+    "recall": 0.828,
+    "f1": 0.871578947368421,
+    "fpr": 0.072,
+    "yes_ratio": 0.45
+  },
+  "paifix_beam1_chair_tok512": {
+    "n": 50,
+    "CHAIRs": 0.56,
+    "CHAIRi": 0.14435695538057744,
+    "recall": 0.7897727272727273,
+    "avg_words": 88.38
+  },
+  "paifix_beam1_pope_adversarial_tok10": {
+    "n": 500,
+    "accuracy": 0.796,
+    "precision": 0.7418300653594772,
+    "recall": 0.908,
+    "f1": 0.8165467625899282,
+    "fpr": 0.316,
+    "yes_ratio": 0.612
+  },
+  "paifix_beam1_pope_popular_tok10": {
+    "n": 500,
+    "accuracy": 0.88,
+    "precision": 0.8598484848484849,
+    "recall": 0.908,
+    "f1": 0.8832684824902725,
+    "fpr": 0.148,
+    "yes_ratio": 0.528
+  },
+  "paifix_beam1_pope_random_tok10": {
+    "n": 500,
+    "accuracy": 0.88,
+    "precision": 0.8598484848484849,
+    "recall": 0.908,
+    "f1": 0.8832684824902725,
+    "fpr": 0.148,
+    "yes_ratio": 0.528
+  },
+  "paifix_beam5_chair_tok512": {
+    "n": 50,
+    "CHAIRs": 0.5,
+    "CHAIRi": 0.14216867469879518,
+    "recall": 0.7727272727272727,
+    "avg_words": 93.08
+  },
+  "paifix_beam5_pope_adversarial_tok10": {
+    "n": 500,
+    "accuracy": 0.804,
+    "precision": 0.7835820895522388,
+    "recall": 0.84,
+    "f1": 0.8108108108108107,
+    "fpr": 0.232,
+    "yes_ratio": 0.536
+  },
+  "paifix_beam5_pope_popular_tok10": {
+    "n": 500,
+    "accuracy": 0.87,
+    "precision": 0.8936170212765957,
+    "recall": 0.84,
+    "f1": 0.8659793814432989,
+    "fpr": 0.1,
+    "yes_ratio": 0.47
+  },
+  "paifix_beam5_pope_random_tok10": {
+    "n": 500,
+    "accuracy": 0.878,
+    "precision": 0.9090909090909091,
+    "recall": 0.84,
+    "f1": 0.8731808731808731,
+    "fpr": 0.084,
+    "yes_ratio": 0.462
+  }
+}
