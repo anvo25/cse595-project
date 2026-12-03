@@ -1,0 +1,1501 @@
+variant,question_id,image_id,image,label,question
+random,1,310196,COCO_val2014_000000310196.jpg,yes,Is there a snowboard in the image?
+random,2,310196,COCO_val2014_000000310196.jpg,no,Is there a car in the image?
+random,3,310196,COCO_val2014_000000310196.jpg,yes,Is there a person in the image?
+random,4,310196,COCO_val2014_000000310196.jpg,no,Is there a sandwich in the image?
+random,5,310196,COCO_val2014_000000310196.jpg,yes,Is there a skis in the image?
+random,6,310196,COCO_val2014_000000310196.jpg,no,Is there a couch in the image?
+random,7,210789,COCO_val2014_000000210789.jpg,yes,Is there a truck in the image?
+random,8,210789,COCO_val2014_000000210789.jpg,no,Is there a pizza in the image?
+random,9,210789,COCO_val2014_000000210789.jpg,yes,Is there a person in the image?
+random,10,210789,COCO_val2014_000000210789.jpg,no,Is there a sink in the image?
+random,11,210789,COCO_val2014_000000210789.jpg,yes,Is there an umbrella in the image?
+random,12,210789,COCO_val2014_000000210789.jpg,no,Is there a cell phone in the image?
+random,13,429109,COCO_val2014_000000429109.jpg,yes,Is there a person in the image?
+random,14,429109,COCO_val2014_000000429109.jpg,no,Is there a sheep in the image?
+random,15,429109,COCO_val2014_000000429109.jpg,yes,Is there a bicycle in the image?
+random,16,429109,COCO_val2014_000000429109.jpg,no,Is there a broccoli in the image?
+random,17,429109,COCO_val2014_000000429109.jpg,yes,Is there a car in the image?
+random,18,429109,COCO_val2014_000000429109.jpg,no,Is there a tennis racket in the image?
+random,19,211674,COCO_val2014_000000211674.jpg,yes,Is there a person in the image?
+random,20,211674,COCO_val2014_000000211674.jpg,no,Is there a teddy bear in the image?
+random,21,211674,COCO_val2014_000000211674.jpg,yes,Is there a potted plant in the image?
+random,22,211674,COCO_val2014_000000211674.jpg,no,Is there a broccoli in the image?
+random,23,211674,COCO_val2014_000000211674.jpg,yes,Is there a car in the image?
+random,24,211674,COCO_val2014_000000211674.jpg,no,Is there an orange in the image?
+random,25,458338,COCO_val2014_000000458338.jpg,yes,Is there a traffic light in the image?
+random,26,458338,COCO_val2014_000000458338.jpg,no,Is there a train in the image?
+random,27,458338,COCO_val2014_000000458338.jpg,yes,Is there a person in the image?
+random,28,458338,COCO_val2014_000000458338.jpg,no,Is there a surfboard in the image?
+random,29,458338,COCO_val2014_000000458338.jpg,yes,Is there a car in the image?
+random,30,458338,COCO_val2014_000000458338.jpg,no,Is there a kite in the image?
+random,31,283412,COCO_val2014_000000283412.jpg,yes,Is there a dog in the image?
+random,32,283412,COCO_val2014_000000283412.jpg,no,Is there a toaster in the image?
+random,33,283412,COCO_val2014_000000283412.jpg,yes,Is there a dining table in the image?
+random,34,283412,COCO_val2014_000000283412.jpg,no,Is there a sports ball in the image?
+random,35,283412,COCO_val2014_000000283412.jpg,yes,Is there a bed in the image?
+random,36,283412,COCO_val2014_000000283412.jpg,no,Is there a book in the image?
+random,37,265719,COCO_val2014_000000265719.jpg,yes,Is there a person in the image?
+random,38,265719,COCO_val2014_000000265719.jpg,no,Is there a traffic light in the image?
+random,39,265719,COCO_val2014_000000265719.jpg,yes,Is there a spoon in the image?
+random,40,265719,COCO_val2014_000000265719.jpg,no,Is there a bird in the image?
+random,41,265719,COCO_val2014_000000265719.jpg,yes,Is there a fork in the image?
+random,42,265719,COCO_val2014_000000265719.jpg,no,Is there a truck in the image?
+random,43,461331,COCO_val2014_000000461331.jpg,yes,Is there a tv in the image?
+random,44,461331,COCO_val2014_000000461331.jpg,no,Is there a bowl in the image?
+random,45,461331,COCO_val2014_000000461331.jpg,yes,Is there a toaster in the image?
+random,46,461331,COCO_val2014_000000461331.jpg,no,Is there a cow in the image?
+random,47,461331,COCO_val2014_000000461331.jpg,yes,Is there a microwave in the image?
+random,48,461331,COCO_val2014_000000461331.jpg,no,Is there a laptop in the image?
+random,49,544456,COCO_val2014_000000544456.jpg,yes,Is there a backpack in the image?
+random,50,544456,COCO_val2014_000000544456.jpg,no,Is there a cell phone in the image?
+random,51,544456,COCO_val2014_000000544456.jpg,yes,Is there a person in the image?
+random,52,544456,COCO_val2014_000000544456.jpg,no,Is there a couch in the image?
+random,53,544456,COCO_val2014_000000544456.jpg,yes,Is there a skis in the image?
+random,54,544456,COCO_val2014_000000544456.jpg,no,Is there a tennis racket in the image?
+random,55,17708,COCO_val2014_000000017708.jpg,yes,Is there a bird in the image?
+random,56,17708,COCO_val2014_000000017708.jpg,no,Is there a fire hydrant in the image?
+random,57,17708,COCO_val2014_000000017708.jpg,yes,Is there a person in the image?
+random,58,17708,COCO_val2014_000000017708.jpg,no,Is there a bed in the image?
+random,59,17708,COCO_val2014_000000017708.jpg,yes,Is there a boat in the image?
+random,60,17708,COCO_val2014_000000017708.jpg,no,Is there a bench in the image?
+random,61,574692,COCO_val2014_000000574692.jpg,yes,Is there a person in the image?
+random,62,574692,COCO_val2014_000000574692.jpg,no,Is there a bear in the image?
+random,63,574692,COCO_val2014_000000574692.jpg,yes,Is there an orange in the image?
+random,64,574692,COCO_val2014_000000574692.jpg,no,Is there a cow in the image?
+random,65,574692,COCO_val2014_000000574692.jpg,yes,Is there a bottle in the image?
+random,66,574692,COCO_val2014_000000574692.jpg,no,Is there a bed in the image?
+random,67,353180,COCO_val2014_000000353180.jpg,yes,Is there a backpack in the image?
+random,68,353180,COCO_val2014_000000353180.jpg,no,Is there a potted plant in the image?
+random,69,353180,COCO_val2014_000000353180.jpg,yes,Is there a person in the image?
+random,70,353180,COCO_val2014_000000353180.jpg,no,Is there a wine glass in the image?
+random,71,353180,COCO_val2014_000000353180.jpg,yes,Is there a bus in the image?
+random,72,353180,COCO_val2014_000000353180.jpg,no,Is there a suitcase in the image?
+random,73,239444,COCO_val2014_000000239444.jpg,yes,Is there a person in the image?
+random,74,239444,COCO_val2014_000000239444.jpg,no,Is there an airplane in the image?
+random,75,239444,COCO_val2014_000000239444.jpg,yes,Is there a dining table in the image?
+random,76,239444,COCO_val2014_000000239444.jpg,no,Is there a clock in the image?
+random,77,239444,COCO_val2014_000000239444.jpg,yes,Is there a chair in the image?
+random,78,239444,COCO_val2014_000000239444.jpg,no,Is there a horse in the image?
+random,79,569839,COCO_val2014_000000569839.jpg,yes,Is there a person in the image?
+random,80,569839,COCO_val2014_000000569839.jpg,no,Is there a zebra in the image?
+random,81,569839,COCO_val2014_000000569839.jpg,yes,Is there a sandwich in the image?
+random,82,569839,COCO_val2014_000000569839.jpg,no,Is there a tie in the image?
+random,83,569839,COCO_val2014_000000569839.jpg,yes,Is there a hot dog in the image?
+random,84,569839,COCO_val2014_000000569839.jpg,no,Is there a car in the image?
+random,85,219622,COCO_val2014_000000219622.jpg,yes,Is there a person in the image?
+random,86,219622,COCO_val2014_000000219622.jpg,no,Is there a carrot in the image?
+random,87,219622,COCO_val2014_000000219622.jpg,yes,Is there a car in the image?
+random,88,219622,COCO_val2014_000000219622.jpg,no,Is there a potted plant in the image?
+random,89,219622,COCO_val2014_000000219622.jpg,yes,Is there a frisbee in the image?
+random,90,219622,COCO_val2014_000000219622.jpg,no,Is there a chair in the image?
+random,91,300368,COCO_val2014_000000300368.jpg,yes,Is there a knife in the image?
+random,92,300368,COCO_val2014_000000300368.jpg,no,Is there a teddy bear in the image?
+random,93,300368,COCO_val2014_000000300368.jpg,yes,Is there a person in the image?
+random,94,300368,COCO_val2014_000000300368.jpg,no,Is there a hot dog in the image?
+random,95,300368,COCO_val2014_000000300368.jpg,yes,Is there a cake in the image?
+random,96,300368,COCO_val2014_000000300368.jpg,no,Is there a tie in the image?
+random,97,482476,COCO_val2014_000000482476.jpg,yes,Is there a person in the image?
+random,98,482476,COCO_val2014_000000482476.jpg,no,Is there a keyboard in the image?
+random,99,482476,COCO_val2014_000000482476.jpg,yes,Is there a remote in the image?
+random,100,482476,COCO_val2014_000000482476.jpg,no,Is there a frisbee in the image?
+random,101,482476,COCO_val2014_000000482476.jpg,yes,Is there a handbag in the image?
+random,102,482476,COCO_val2014_000000482476.jpg,no,Is there an elephant in the image?
+random,103,131115,COCO_val2014_000000131115.jpg,yes,Is there a baseball glove in the image?
+random,104,131115,COCO_val2014_000000131115.jpg,no,Is there a suitcase in the image?
+random,105,131115,COCO_val2014_000000131115.jpg,yes,Is there a person in the image?
+random,106,131115,COCO_val2014_000000131115.jpg,no,Is there a sheep in the image?
+random,107,131115,COCO_val2014_000000131115.jpg,yes,Is there a baseball bat in the image?
+random,108,131115,COCO_val2014_000000131115.jpg,no,Is there a dining table in the image?
+random,109,157084,COCO_val2014_000000157084.jpg,yes,Is there a sink in the image?
+random,110,157084,COCO_val2014_000000157084.jpg,no,Is there a cow in the image?
+random,111,157084,COCO_val2014_000000157084.jpg,yes,Is there a bench in the image?
+random,112,157084,COCO_val2014_000000157084.jpg,no,Is there a scissors in the image?
+random,113,157084,COCO_val2014_000000157084.jpg,yes,Is there a toilet in the image?
+random,114,157084,COCO_val2014_000000157084.jpg,no,Is there a bear in the image?
+random,115,381895,COCO_val2014_000000381895.jpg,yes,Is there a person in the image?
+random,116,381895,COCO_val2014_000000381895.jpg,no,Is there a carrot in the image?
+random,117,381895,COCO_val2014_000000381895.jpg,yes,Is there a teddy bear in the image?
+random,118,381895,COCO_val2014_000000381895.jpg,no,Is there a bird in the image?
+random,119,381895,COCO_val2014_000000381895.jpg,yes,Is there a bear in the image?
+random,120,381895,COCO_val2014_000000381895.jpg,no,Is there a mouse in the image?
+random,121,336872,COCO_val2014_000000336872.jpg,yes,Is there a bowl in the image?
+random,122,336872,COCO_val2014_000000336872.jpg,no,Is there a skis in the image?
+random,123,336872,COCO_val2014_000000336872.jpg,yes,Is there a spoon in the image?
+random,124,336872,COCO_val2014_000000336872.jpg,no,Is there a dog in the image?
+random,125,336872,COCO_val2014_000000336872.jpg,yes,Is there a sandwich in the image?
+random,126,336872,COCO_val2014_000000336872.jpg,no,Is there a car in the image?
+random,127,75591,COCO_val2014_000000075591.jpg,yes,Is there a bed in the image?
+random,128,75591,COCO_val2014_000000075591.jpg,no,Is there a scissors in the image?
+random,129,75591,COCO_val2014_000000075591.jpg,yes,Is there a cat in the image?
+random,130,75591,COCO_val2014_000000075591.jpg,no,Is there a clock in the image?
+random,131,75591,COCO_val2014_000000075591.jpg,yes,Is there a book in the image?
+random,132,75591,COCO_val2014_000000075591.jpg,no,Is there an elephant in the image?
+random,133,516916,COCO_val2014_000000516916.jpg,yes,Is there a tv in the image?
+random,134,516916,COCO_val2014_000000516916.jpg,no,Is there a bed in the image?
+random,135,516916,COCO_val2014_000000516916.jpg,yes,Is there a mouse in the image?
+random,136,516916,COCO_val2014_000000516916.jpg,no,Is there a bench in the image?
+random,137,516916,COCO_val2014_000000516916.jpg,yes,Is there a laptop in the image?
+random,138,516916,COCO_val2014_000000516916.jpg,no,Is there a skateboard in the image?
+random,139,542145,COCO_val2014_000000542145.jpg,yes,Is there a sink in the image?
+random,140,542145,COCO_val2014_000000542145.jpg,no,Is there a giraffe in the image?
+random,141,542145,COCO_val2014_000000542145.jpg,yes,Is there a toothbrush in the image?
+random,142,542145,COCO_val2014_000000542145.jpg,no,Is there a person in the image?
+random,143,542145,COCO_val2014_000000542145.jpg,yes,Is there a bottle in the image?
+random,144,542145,COCO_val2014_000000542145.jpg,no,Is there an umbrella in the image?
+random,145,218224,COCO_val2014_000000218224.jpg,yes,Is there a truck in the image?
+random,146,218224,COCO_val2014_000000218224.jpg,no,Is there an elephant in the image?
+random,147,218224,COCO_val2014_000000218224.jpg,yes,Is there an airplane in the image?
+random,148,218224,COCO_val2014_000000218224.jpg,no,Is there a potted plant in the image?
+random,149,218224,COCO_val2014_000000218224.jpg,yes,Is there a car in the image?
+random,150,218224,COCO_val2014_000000218224.jpg,no,Is there a microwave in the image?
+random,151,297078,COCO_val2014_000000297078.jpg,yes,Is there a backpack in the image?
+random,152,297078,COCO_val2014_000000297078.jpg,no,Is there a bear in the image?
+random,153,297078,COCO_val2014_000000297078.jpg,yes,Is there a person in the image?
+random,154,297078,COCO_val2014_000000297078.jpg,no,Is there a cup in the image?
+random,155,297078,COCO_val2014_000000297078.jpg,yes,Is there a skis in the image?
+random,156,297078,COCO_val2014_000000297078.jpg,no,Is there a sink in the image?
+random,157,33270,COCO_val2014_000000033270.jpg,yes,Is there a tv in the image?
+random,158,33270,COCO_val2014_000000033270.jpg,no,Is there a cat in the image?
+random,159,33270,COCO_val2014_000000033270.jpg,yes,Is there a person in the image?
+random,160,33270,COCO_val2014_000000033270.jpg,no,Is there a donut in the image?
+random,161,33270,COCO_val2014_000000033270.jpg,yes,Is there a couch in the image?
+random,162,33270,COCO_val2014_000000033270.jpg,no,Is there a teddy bear in the image?
+random,163,140583,COCO_val2014_000000140583.jpg,yes,Is there a truck in the image?
+random,164,140583,COCO_val2014_000000140583.jpg,no,Is there a carrot in the image?
+random,165,140583,COCO_val2014_000000140583.jpg,yes,Is there a person in the image?
+random,166,140583,COCO_val2014_000000140583.jpg,no,Is there a tv in the image?
+random,167,140583,COCO_val2014_000000140583.jpg,yes,Is there a cow in the image?
+random,168,140583,COCO_val2014_000000140583.jpg,no,Is there a potted plant in the image?
+random,169,421455,COCO_val2014_000000421455.jpg,yes,Is there a dog in the image?
+random,170,421455,COCO_val2014_000000421455.jpg,no,Is there an elephant in the image?
+random,171,421455,COCO_val2014_000000421455.jpg,yes,Is there a truck in the image?
+random,172,421455,COCO_val2014_000000421455.jpg,no,Is there a stop sign in the image?
+random,173,421455,COCO_val2014_000000421455.jpg,yes,Is there a person in the image?
+random,174,421455,COCO_val2014_000000421455.jpg,no,Is there a skis in the image?
+random,175,288639,COCO_val2014_000000288639.jpg,yes,Is there a sink in the image?
+random,176,288639,COCO_val2014_000000288639.jpg,no,Is there a sheep in the image?
+random,177,288639,COCO_val2014_000000288639.jpg,yes,Is there a toothbrush in the image?
+random,178,288639,COCO_val2014_000000288639.jpg,no,Is there a backpack in the image?
+random,179,288639,COCO_val2014_000000288639.jpg,yes,Is there a bottle in the image?
+random,180,288639,COCO_val2014_000000288639.jpg,no,Is there a horse in the image?
+random,181,291936,COCO_val2014_000000291936.jpg,yes,Is there a person in the image?
+random,182,291936,COCO_val2014_000000291936.jpg,no,Is there a toilet in the image?
+random,183,291936,COCO_val2014_000000291936.jpg,yes,Is there a bicycle in the image?
+random,184,291936,COCO_val2014_000000291936.jpg,no,Is there a spoon in the image?
+random,185,291936,COCO_val2014_000000291936.jpg,yes,Is there an umbrella in the image?
+random,186,291936,COCO_val2014_000000291936.jpg,no,Is there a dog in the image?
+random,187,63953,COCO_val2014_000000063953.jpg,yes,Is there a person in the image?
+random,188,63953,COCO_val2014_000000063953.jpg,no,Is there a skis in the image?
+random,189,63953,COCO_val2014_000000063953.jpg,yes,Is there a bicycle in the image?
+random,190,63953,COCO_val2014_000000063953.jpg,no,Is there a horse in the image?
+random,191,63953,COCO_val2014_000000063953.jpg,yes,Is there a skateboard in the image?
+random,192,63953,COCO_val2014_000000063953.jpg,no,Is there a zebra in the image?
+random,193,526321,COCO_val2014_000000526321.jpg,yes,Is there a laptop in the image?
+random,194,526321,COCO_val2014_000000526321.jpg,no,Is there a truck in the image?
+random,195,526321,COCO_val2014_000000526321.jpg,yes,Is there a remote in the image?
+random,196,526321,COCO_val2014_000000526321.jpg,no,Is there a hot dog in the image?
+random,197,526321,COCO_val2014_000000526321.jpg,yes,Is there a dining table in the image?
+random,198,526321,COCO_val2014_000000526321.jpg,no,Is there a bowl in the image?
+random,199,42190,COCO_val2014_000000042190.jpg,yes,Is there a snowboard in the image?
+random,200,42190,COCO_val2014_000000042190.jpg,no,Is there a stop sign in the image?
+random,201,42190,COCO_val2014_000000042190.jpg,yes,Is there a person in the image?
+random,202,42190,COCO_val2014_000000042190.jpg,no,Is there a couch in the image?
+random,203,42190,COCO_val2014_000000042190.jpg,yes,Is there a surfboard in the image?
+random,204,42190,COCO_val2014_000000042190.jpg,no,Is there a wine glass in the image?
+random,205,553165,COCO_val2014_000000553165.jpg,yes,Is there a bird in the image?
+random,206,553165,COCO_val2014_000000553165.jpg,no,Is there a cow in the image?
+random,207,553165,COCO_val2014_000000553165.jpg,yes,Is there a person in the image?
+random,208,553165,COCO_val2014_000000553165.jpg,no,Is there a bus in the image?
+random,209,553165,COCO_val2014_000000553165.jpg,yes,Is there a boat in the image?
+random,210,553165,COCO_val2014_000000553165.jpg,no,Is there a wine glass in the image?
+random,211,170517,COCO_val2014_000000170517.jpg,yes,Is there a dog in the image?
+random,212,170517,COCO_val2014_000000170517.jpg,no,Is there a carrot in the image?
+random,213,170517,COCO_val2014_000000170517.jpg,yes,Is there a person in the image?
+random,214,170517,COCO_val2014_000000170517.jpg,no,Is there a bird in the image?
+random,215,170517,COCO_val2014_000000170517.jpg,yes,Is there a car in the image?
+random,216,170517,COCO_val2014_000000170517.jpg,no,Is there a spoon in the image?
+random,217,498759,COCO_val2014_000000498759.jpg,yes,Is there a person in the image?
+random,218,498759,COCO_val2014_000000498759.jpg,no,Is there a truck in the image?
+random,219,498759,COCO_val2014_000000498759.jpg,yes,Is there a skateboard in the image?
+random,220,498759,COCO_val2014_000000498759.jpg,no,Is there a cell phone in the image?
+random,221,498759,COCO_val2014_000000498759.jpg,yes,Is there a car in the image?
+random,222,498759,COCO_val2014_000000498759.jpg,no,Is there a donut in the image?
+random,223,360600,COCO_val2014_000000360600.jpg,yes,Is there a person in the image?
+random,224,360600,COCO_val2014_000000360600.jpg,no,Is there a mouse in the image?
+random,225,360600,COCO_val2014_000000360600.jpg,yes,Is there a fork in the image?
+random,226,360600,COCO_val2014_000000360600.jpg,no,Is there a bed in the image?
+random,227,360600,COCO_val2014_000000360600.jpg,yes,Is there a knife in the image?
+random,228,360600,COCO_val2014_000000360600.jpg,no,Is there a baseball glove in the image?
+random,229,31773,COCO_val2014_000000031773.jpg,yes,Is there a tv in the image?
+random,230,31773,COCO_val2014_000000031773.jpg,no,Is there a surfboard in the image?
+random,231,31773,COCO_val2014_000000031773.jpg,yes,Is there a person in the image?
+random,232,31773,COCO_val2014_000000031773.jpg,no,Is there a zebra in the image?
+random,233,31773,COCO_val2014_000000031773.jpg,yes,Is there a mouse in the image?
+random,234,31773,COCO_val2014_000000031773.jpg,no,Is there a vase in the image?
+random,235,500257,COCO_val2014_000000500257.jpg,yes,Is there a tv in the image?
+random,236,500257,COCO_val2014_000000500257.jpg,no,Is there a stop sign in the image?
+random,237,500257,COCO_val2014_000000500257.jpg,yes,Is there a backpack in the image?
+random,238,500257,COCO_val2014_000000500257.jpg,no,Is there a dog in the image?
+random,239,500257,COCO_val2014_000000500257.jpg,yes,Is there a person in the image?
+random,240,500257,COCO_val2014_000000500257.jpg,no,Is there an apple in the image?
+random,241,574057,COCO_val2014_000000574057.jpg,yes,Is there a car in the image?
+random,242,574057,COCO_val2014_000000574057.jpg,no,Is there a tennis racket in the image?
+random,243,574057,COCO_val2014_000000574057.jpg,yes,Is there a train in the image?
+random,244,574057,COCO_val2014_000000574057.jpg,no,Is there a backpack in the image?
+random,245,574057,COCO_val2014_000000574057.jpg,yes,Is there a bed in the image?
+random,246,574057,COCO_val2014_000000574057.jpg,no,Is there a sports ball in the image?
+random,247,456178,COCO_val2014_000000456178.jpg,yes,Is there a traffic light in the image?
+random,248,456178,COCO_val2014_000000456178.jpg,no,Is there a sandwich in the image?
+random,249,456178,COCO_val2014_000000456178.jpg,yes,Is there a truck in the image?
+random,250,456178,COCO_val2014_000000456178.jpg,no,Is there a couch in the image?
+random,251,456178,COCO_val2014_000000456178.jpg,yes,Is there a clock in the image?
+random,252,456178,COCO_val2014_000000456178.jpg,no,Is there a bear in the image?
+random,253,565941,COCO_val2014_000000565941.jpg,yes,Is there a person in the image?
+random,254,565941,COCO_val2014_000000565941.jpg,no,Is there a cat in the image?
+random,255,565941,COCO_val2014_000000565941.jpg,yes,Is there a bottle in the image?
+random,256,565941,COCO_val2014_000000565941.jpg,no,Is there a wine glass in the image?
+random,257,565941,COCO_val2014_000000565941.jpg,yes,Is there a dining table in the image?
+random,258,565941,COCO_val2014_000000565941.jpg,no,Is there a snowboard in the image?
+random,259,485564,COCO_val2014_000000485564.jpg,yes,Is there a car in the image?
+random,260,485564,COCO_val2014_000000485564.jpg,no,Is there a truck in the image?
+random,261,485564,COCO_val2014_000000485564.jpg,yes,Is there a person in the image?
+random,262,485564,COCO_val2014_000000485564.jpg,no,Is there a microwave in the image?
+random,263,485564,COCO_val2014_000000485564.jpg,yes,Is there a sports ball in the image?
+random,264,485564,COCO_val2014_000000485564.jpg,no,Is there a giraffe in the image?
+random,265,454642,COCO_val2014_000000454642.jpg,yes,Is there a truck in the image?
+random,266,454642,COCO_val2014_000000454642.jpg,no,Is there a banana in the image?
+random,267,454642,COCO_val2014_000000454642.jpg,yes,Is there a person in the image?
+random,268,454642,COCO_val2014_000000454642.jpg,no,Is there an airplane in the image?
+random,269,454642,COCO_val2014_000000454642.jpg,yes,Is there a motorcycle in the image?
+random,270,454642,COCO_val2014_000000454642.jpg,no,Is there a vase in the image?
+random,271,205729,COCO_val2014_000000205729.jpg,yes,Is there a backpack in the image?
+random,272,205729,COCO_val2014_000000205729.jpg,no,Is there a chair in the image?
+random,273,205729,COCO_val2014_000000205729.jpg,yes,Is there a person in the image?
+random,274,205729,COCO_val2014_000000205729.jpg,no,Is there a snowboard in the image?
+random,275,205729,COCO_val2014_000000205729.jpg,yes,Is there a skis in the image?
+random,276,205729,COCO_val2014_000000205729.jpg,no,Is there a bottle in the image?
+random,277,424792,COCO_val2014_000000424792.jpg,yes,Is there a couch in the image?
+random,278,424792,COCO_val2014_000000424792.jpg,no,Is there a boat in the image?
+random,279,424792,COCO_val2014_000000424792.jpg,yes,Is there a chair in the image?
+random,280,424792,COCO_val2014_000000424792.jpg,no,Is there a sports ball in the image?
+random,281,424792,COCO_val2014_000000424792.jpg,yes,Is there a vase in the image?
+random,282,424792,COCO_val2014_000000424792.jpg,no,Is there a handbag in the image?
+random,283,329717,COCO_val2014_000000329717.jpg,yes,Is there a person in the image?
+random,284,329717,COCO_val2014_000000329717.jpg,no,Is there a tennis racket in the image?
+random,285,329717,COCO_val2014_000000329717.jpg,yes,Is there a suitcase in the image?
+random,286,329717,COCO_val2014_000000329717.jpg,no,Is there a bird in the image?
+random,287,329717,COCO_val2014_000000329717.jpg,yes,Is there a handbag in the image?
+random,288,329717,COCO_val2014_000000329717.jpg,no,Is there a toaster in the image?
+random,289,12333,COCO_val2014_000000012333.jpg,yes,Is there a chair in the image?
+random,290,12333,COCO_val2014_000000012333.jpg,no,Is there a refrigerator in the image?
+random,291,12333,COCO_val2014_000000012333.jpg,yes,Is there a person in the image?
+random,292,12333,COCO_val2014_000000012333.jpg,no,Is there a skis in the image?
+random,293,12333,COCO_val2014_000000012333.jpg,yes,Is there a horse in the image?
+random,294,12333,COCO_val2014_000000012333.jpg,no,Is there a cup in the image?
+random,295,480122,COCO_val2014_000000480122.jpg,yes,Is there a banana in the image?
+random,296,480122,COCO_val2014_000000480122.jpg,no,Is there a baseball glove in the image?
+random,297,480122,COCO_val2014_000000480122.jpg,yes,Is there a spoon in the image?
+random,298,480122,COCO_val2014_000000480122.jpg,no,Is there a fire hydrant in the image?
+random,299,480122,COCO_val2014_000000480122.jpg,yes,Is there a bowl in the image?
+random,300,480122,COCO_val2014_000000480122.jpg,no,Is there a remote in the image?
+random,301,515904,COCO_val2014_000000515904.jpg,yes,Is there a vase in the image?
+random,302,515904,COCO_val2014_000000515904.jpg,no,Is there a bowl in the image?
+random,303,515904,COCO_val2014_000000515904.jpg,yes,Is there a sink in the image?
+random,304,515904,COCO_val2014_000000515904.jpg,no,Is there a baseball bat in the image?
+random,305,515904,COCO_val2014_000000515904.jpg,yes,Is there a potted plant in the image?
+random,306,515904,COCO_val2014_000000515904.jpg,no,Is there a spoon in the image?
+random,307,437347,COCO_val2014_000000437347.jpg,yes,Is there a baseball glove in the image?
+random,308,437347,COCO_val2014_000000437347.jpg,no,Is there a refrigerator in the image?
+random,309,437347,COCO_val2014_000000437347.jpg,yes,Is there a person in the image?
+random,310,437347,COCO_val2014_000000437347.jpg,no,Is there a broccoli in the image?
+random,311,437347,COCO_val2014_000000437347.jpg,yes,Is there a sports ball in the image?
+random,312,437347,COCO_val2014_000000437347.jpg,no,Is there a wine glass in the image?
+random,313,354229,COCO_val2014_000000354229.jpg,yes,Is there a person in the image?
+random,314,354229,COCO_val2014_000000354229.jpg,no,Is there an airplane in the image?
+random,315,354229,COCO_val2014_000000354229.jpg,yes,Is there a car in the image?
+random,316,354229,COCO_val2014_000000354229.jpg,no,Is there a sandwich in the image?
+random,317,354229,COCO_val2014_000000354229.jpg,yes,Is there a bus in the image?
+random,318,354229,COCO_val2014_000000354229.jpg,no,Is there a handbag in the image?
+random,319,538236,COCO_val2014_000000538236.jpg,yes,Is there a person in the image?
+random,320,538236,COCO_val2014_000000538236.jpg,no,Is there a kite in the image?
+random,321,538236,COCO_val2014_000000538236.jpg,yes,Is there a dining table in the image?
+random,322,538236,COCO_val2014_000000538236.jpg,no,Is there a sports ball in the image?
+random,323,538236,COCO_val2014_000000538236.jpg,yes,Is there a handbag in the image?
+random,324,538236,COCO_val2014_000000538236.jpg,no,Is there a traffic light in the image?
+random,325,236865,COCO_val2014_000000236865.jpg,yes,Is there a person in the image?
+random,326,236865,COCO_val2014_000000236865.jpg,no,Is there a skis in the image?
+random,327,236865,COCO_val2014_000000236865.jpg,yes,Is there an orange in the image?
+random,328,236865,COCO_val2014_000000236865.jpg,no,Is there a toaster in the image?
+random,329,236865,COCO_val2014_000000236865.jpg,yes,Is there a car in the image?
+random,330,236865,COCO_val2014_000000236865.jpg,no,Is there a refrigerator in the image?
+random,331,217397,COCO_val2014_000000217397.jpg,yes,Is there a person in the image?
+random,332,217397,COCO_val2014_000000217397.jpg,no,Is there a tv in the image?
+random,333,217397,COCO_val2014_000000217397.jpg,yes,Is there a wine glass in the image?
+random,334,217397,COCO_val2014_000000217397.jpg,no,Is there a bench in the image?
+random,335,217397,COCO_val2014_000000217397.jpg,yes,Is there a bottle in the image?
+random,336,217397,COCO_val2014_000000217397.jpg,no,Is there a snowboard in the image?
+random,337,60213,COCO_val2014_000000060213.jpg,yes,Is there a backpack in the image?
+random,338,60213,COCO_val2014_000000060213.jpg,no,Is there a horse in the image?
+random,339,60213,COCO_val2014_000000060213.jpg,yes,Is there a bed in the image?
+random,340,60213,COCO_val2014_000000060213.jpg,no,Is there a dog in the image?
+random,341,60213,COCO_val2014_000000060213.jpg,yes,Is there a book in the image?
+random,342,60213,COCO_val2014_000000060213.jpg,no,Is there a sports ball in the image?
+random,343,54025,COCO_val2014_000000054025.jpg,yes,Is there a traffic light in the image?
+random,344,54025,COCO_val2014_000000054025.jpg,no,Is there a pizza in the image?
+random,345,54025,COCO_val2014_000000054025.jpg,yes,Is there a person in the image?
+random,346,54025,COCO_val2014_000000054025.jpg,no,Is there a toaster in the image?
+random,347,54025,COCO_val2014_000000054025.jpg,yes,Is there a backpack in the image?
+random,348,54025,COCO_val2014_000000054025.jpg,no,Is there an airplane in the image?
+random,349,84447,COCO_val2014_000000084447.jpg,yes,Is there a person in the image?
+random,350,84447,COCO_val2014_000000084447.jpg,no,Is there a toothbrush in the image?
+random,351,84447,COCO_val2014_000000084447.jpg,yes,Is there a motorcycle in the image?
+random,352,84447,COCO_val2014_000000084447.jpg,no,Is there a carrot in the image?
+random,353,84447,COCO_val2014_000000084447.jpg,yes,Is there a bicycle in the image?
+random,354,84447,COCO_val2014_000000084447.jpg,no,Is there a parking meter in the image?
+random,355,192660,COCO_val2014_000000192660.jpg,yes,Is there a person in the image?
+random,356,192660,COCO_val2014_000000192660.jpg,no,Is there a handbag in the image?
+random,357,192660,COCO_val2014_000000192660.jpg,yes,Is there a dining table in the image?
+random,358,192660,COCO_val2014_000000192660.jpg,no,Is there a backpack in the image?
+random,359,192660,COCO_val2014_000000192660.jpg,yes,Is there a refrigerator in the image?
+random,360,192660,COCO_val2014_000000192660.jpg,no,Is there a teddy bear in the image?
+random,361,575755,COCO_val2014_000000575755.jpg,yes,Is there a sandwich in the image?
+random,362,575755,COCO_val2014_000000575755.jpg,no,Is there a backpack in the image?
+random,363,575755,COCO_val2014_000000575755.jpg,yes,Is there a carrot in the image?
+random,364,575755,COCO_val2014_000000575755.jpg,no,Is there a sink in the image?
+random,365,575755,COCO_val2014_000000575755.jpg,yes,Is there a broccoli in the image?
+random,366,575755,COCO_val2014_000000575755.jpg,no,Is there a bowl in the image?
+random,367,354088,COCO_val2014_000000354088.jpg,yes,Is there a person in the image?
+random,368,354088,COCO_val2014_000000354088.jpg,no,Is there a toaster in the image?
+random,369,354088,COCO_val2014_000000354088.jpg,yes,Is there a car in the image?
+random,370,354088,COCO_val2014_000000354088.jpg,no,Is there a cat in the image?
+random,371,354088,COCO_val2014_000000354088.jpg,yes,Is there a dining table in the image?
+random,372,354088,COCO_val2014_000000354088.jpg,no,Is there a handbag in the image?
+random,373,311327,COCO_val2014_000000311327.jpg,yes,Is there a person in the image?
+random,374,311327,COCO_val2014_000000311327.jpg,no,Is there a book in the image?
+random,375,311327,COCO_val2014_000000311327.jpg,yes,Is there a boat in the image?
+random,376,311327,COCO_val2014_000000311327.jpg,no,Is there a refrigerator in the image?
+random,377,311327,COCO_val2014_000000311327.jpg,yes,Is there a handbag in the image?
+random,378,311327,COCO_val2014_000000311327.jpg,no,Is there a car in the image?
+random,379,456552,COCO_val2014_000000456552.jpg,yes,Is there a person in the image?
+random,380,456552,COCO_val2014_000000456552.jpg,no,Is there a sandwich in the image?
+random,381,456552,COCO_val2014_000000456552.jpg,yes,Is there a bench in the image?
+random,382,456552,COCO_val2014_000000456552.jpg,no,Is there a microwave in the image?
+random,383,456552,COCO_val2014_000000456552.jpg,yes,Is there a skateboard in the image?
+random,384,456552,COCO_val2014_000000456552.jpg,no,Is there an apple in the image?
+random,385,350898,COCO_val2014_000000350898.jpg,yes,Is there a spoon in the image?
+random,386,350898,COCO_val2014_000000350898.jpg,no,Is there a suitcase in the image?
+random,387,350898,COCO_val2014_000000350898.jpg,yes,Is there a bottle in the image?
+random,388,350898,COCO_val2014_000000350898.jpg,no,Is there a couch in the image?
+random,389,350898,COCO_val2014_000000350898.jpg,yes,Is there a refrigerator in the image?
+random,390,350898,COCO_val2014_000000350898.jpg,no,Is there a remote in the image?
+random,391,170365,COCO_val2014_000000170365.jpg,yes,Is there a sink in the image?
+random,392,170365,COCO_val2014_000000170365.jpg,no,Is there a bird in the image?
+random,393,170365,COCO_val2014_000000170365.jpg,yes,Is there a potted plant in the image?
+random,394,170365,COCO_val2014_000000170365.jpg,no,Is there a cow in the image?
+random,395,170365,COCO_val2014_000000170365.jpg,yes,Is there a toilet in the image?
+random,396,170365,COCO_val2014_000000170365.jpg,no,Is there a banana in the image?
+random,397,21645,COCO_val2014_000000021645.jpg,yes,Is there a backpack in the image?
+random,398,21645,COCO_val2014_000000021645.jpg,no,Is there a cow in the image?
+random,399,21645,COCO_val2014_000000021645.jpg,yes,Is there a clock in the image?
+random,400,21645,COCO_val2014_000000021645.jpg,no,Is there a frisbee in the image?
+random,401,21645,COCO_val2014_000000021645.jpg,yes,Is there a couch in the image?
+random,402,21645,COCO_val2014_000000021645.jpg,no,Is there a bird in the image?
+random,403,528905,COCO_val2014_000000528905.jpg,yes,Is there a person in the image?
+random,404,528905,COCO_val2014_000000528905.jpg,no,Is there a remote in the image?
+random,405,528905,COCO_val2014_000000528905.jpg,yes,Is there a car in the image?
+random,406,528905,COCO_val2014_000000528905.jpg,no,Is there a sandwich in the image?
+random,407,528905,COCO_val2014_000000528905.jpg,yes,Is there a frisbee in the image?
+random,408,528905,COCO_val2014_000000528905.jpg,no,Is there a tennis racket in the image?
+random,409,239347,COCO_val2014_000000239347.jpg,yes,Is there a person in the image?
+random,410,239347,COCO_val2014_000000239347.jpg,no,Is there a bottle in the image?
+random,411,239347,COCO_val2014_000000239347.jpg,yes,Is there a bed in the image?
+random,412,239347,COCO_val2014_000000239347.jpg,no,Is there a bench in the image?
+random,413,239347,COCO_val2014_000000239347.jpg,yes,Is there a tie in the image?
+random,414,239347,COCO_val2014_000000239347.jpg,no,Is there a bird in the image?
+random,415,7320,COCO_val2014_000000007320.jpg,yes,Is there a tv in the image?
+random,416,7320,COCO_val2014_000000007320.jpg,no,Is there a chair in the image?
+random,417,7320,COCO_val2014_000000007320.jpg,yes,Is there a person in the image?
+random,418,7320,COCO_val2014_000000007320.jpg,no,Is there a baseball glove in the image?
+random,419,7320,COCO_val2014_000000007320.jpg,yes,Is there a remote in the image?
+random,420,7320,COCO_val2014_000000007320.jpg,no,Is there a kite in the image?
+random,421,249715,COCO_val2014_000000249715.jpg,yes,Is there a chair in the image?
+random,422,249715,COCO_val2014_000000249715.jpg,no,Is there a cell phone in the image?
+random,423,249715,COCO_val2014_000000249715.jpg,yes,Is there a person in the image?
+random,424,249715,COCO_val2014_000000249715.jpg,no,Is there a book in the image?
+random,425,249715,COCO_val2014_000000249715.jpg,yes,Is there a remote in the image?
+random,426,249715,COCO_val2014_000000249715.jpg,no,Is there a scissors in the image?
+random,427,80022,COCO_val2014_000000080022.jpg,yes,Is there a person in the image?
+random,428,80022,COCO_val2014_000000080022.jpg,no,Is there a bus in the image?
+random,429,80022,COCO_val2014_000000080022.jpg,yes,Is there a sports ball in the image?
+random,430,80022,COCO_val2014_000000080022.jpg,no,Is there a carrot in the image?
+random,431,80022,COCO_val2014_000000080022.jpg,yes,Is there a tennis racket in the image?
+random,432,80022,COCO_val2014_000000080022.jpg,no,Is there a truck in the image?
+random,433,564336,COCO_val2014_000000564336.jpg,yes,Is there a person in the image?
+random,434,564336,COCO_val2014_000000564336.jpg,no,Is there a baseball glove in the image?
+random,435,564336,COCO_val2014_000000564336.jpg,yes,Is there a truck in the image?
+random,436,564336,COCO_val2014_000000564336.jpg,no,Is there a skateboard in the image?
+random,437,564336,COCO_val2014_000000564336.jpg,yes,Is there a laptop in the image?
+random,438,564336,COCO_val2014_000000564336.jpg,no,Is there a backpack in the image?
+random,439,231589,COCO_val2014_000000231589.jpg,yes,Is there a chair in the image?
+random,440,231589,COCO_val2014_000000231589.jpg,no,Is there a traffic light in the image?
+random,441,231589,COCO_val2014_000000231589.jpg,yes,Is there a person in the image?
+random,442,231589,COCO_val2014_000000231589.jpg,no,Is there a toothbrush in the image?
+random,443,231589,COCO_val2014_000000231589.jpg,yes,Is there a couch in the image?
+random,444,231589,COCO_val2014_000000231589.jpg,no,Is there a tennis racket in the image?
+random,445,465275,COCO_val2014_000000465275.jpg,yes,Is there a person in the image?
+random,446,465275,COCO_val2014_000000465275.jpg,no,Is there a bird in the image?
+random,447,465275,COCO_val2014_000000465275.jpg,yes,Is there a clock in the image?
+random,448,465275,COCO_val2014_000000465275.jpg,no,Is there a tv in the image?
+random,449,465275,COCO_val2014_000000465275.jpg,yes,Is there a couch in the image?
+random,450,465275,COCO_val2014_000000465275.jpg,no,Is there a keyboard in the image?
+random,451,83275,COCO_val2014_000000083275.jpg,yes,Is there a baseball glove in the image?
+random,452,83275,COCO_val2014_000000083275.jpg,no,Is there a spoon in the image?
+random,453,83275,COCO_val2014_000000083275.jpg,yes,Is there a person in the image?
+random,454,83275,COCO_val2014_000000083275.jpg,no,Is there a teddy bear in the image?
+random,455,83275,COCO_val2014_000000083275.jpg,yes,Is there a sports ball in the image?
+random,456,83275,COCO_val2014_000000083275.jpg,no,Is there a bowl in the image?
+random,457,406403,COCO_val2014_000000406403.jpg,yes,Is there a snowboard in the image?
+random,458,406403,COCO_val2014_000000406403.jpg,no,Is there an oven in the image?
+random,459,406403,COCO_val2014_000000406403.jpg,yes,Is there a person in the image?
+random,460,406403,COCO_val2014_000000406403.jpg,no,Is there a bicycle in the image?
+random,461,406403,COCO_val2014_000000406403.jpg,yes,Is there a skis in the image?
+random,462,406403,COCO_val2014_000000406403.jpg,no,Is there a broccoli in the image?
+random,463,131018,COCO_val2014_000000131018.jpg,yes,Is there a person in the image?
+random,464,131018,COCO_val2014_000000131018.jpg,no,Is there a clock in the image?
+random,465,131018,COCO_val2014_000000131018.jpg,yes,Is there a bowl in the image?
+random,466,131018,COCO_val2014_000000131018.jpg,no,Is there an elephant in the image?
+random,467,131018,COCO_val2014_000000131018.jpg,yes,Is there a scissors in the image?
+random,468,131018,COCO_val2014_000000131018.jpg,no,Is there a giraffe in the image?
+random,469,332625,COCO_val2014_000000332625.jpg,yes,Is there a chair in the image?
+random,470,332625,COCO_val2014_000000332625.jpg,no,Is there a potted plant in the image?
+random,471,332625,COCO_val2014_000000332625.jpg,yes,Is there a person in the image?
+random,472,332625,COCO_val2014_000000332625.jpg,no,Is there a motorcycle in the image?
+random,473,332625,COCO_val2014_000000332625.jpg,yes,Is there an airplane in the image?
+random,474,332625,COCO_val2014_000000332625.jpg,no,Is there a frisbee in the image?
+random,475,332025,COCO_val2014_000000332025.jpg,yes,Is there a dog in the image?
+random,476,332025,COCO_val2014_000000332025.jpg,no,Is there a sports ball in the image?
+random,477,332025,COCO_val2014_000000332025.jpg,yes,Is there a person in the image?
+random,478,332025,COCO_val2014_000000332025.jpg,no,Is there an oven in the image?
+random,479,332025,COCO_val2014_000000332025.jpg,yes,Is there a backpack in the image?
+random,480,332025,COCO_val2014_000000332025.jpg,no,Is there a clock in the image?
+random,481,318204,COCO_val2014_000000318204.jpg,yes,Is there a person in the image?
+random,482,318204,COCO_val2014_000000318204.jpg,no,Is there a baseball glove in the image?
+random,483,318204,COCO_val2014_000000318204.jpg,yes,Is there a horse in the image?
+random,484,318204,COCO_val2014_000000318204.jpg,no,Is there a knife in the image?
+random,485,318204,COCO_val2014_000000318204.jpg,yes,Is there a sheep in the image?
+random,486,318204,COCO_val2014_000000318204.jpg,no,Is there a tie in the image?
+random,487,455157,COCO_val2014_000000455157.jpg,yes,Is there a person in the image?
+random,488,455157,COCO_val2014_000000455157.jpg,no,Is there a cow in the image?
+random,489,455157,COCO_val2014_000000455157.jpg,yes,Is there a laptop in the image?
+random,490,455157,COCO_val2014_000000455157.jpg,no,Is there a tennis racket in the image?
+random,491,455157,COCO_val2014_000000455157.jpg,yes,Is there a dining table in the image?
+random,492,455157,COCO_val2014_000000455157.jpg,no,Is there a pizza in the image?
+random,493,69189,COCO_val2014_000000069189.jpg,yes,Is there a bird in the image?
+random,494,69189,COCO_val2014_000000069189.jpg,no,Is there a refrigerator in the image?
+random,495,69189,COCO_val2014_000000069189.jpg,yes,Is there a person in the image?
+random,496,69189,COCO_val2014_000000069189.jpg,no,Is there a clock in the image?
+random,497,69189,COCO_val2014_000000069189.jpg,yes,Is there a handbag in the image?
+random,498,69189,COCO_val2014_000000069189.jpg,no,Is there a zebra in the image?
+random,499,199764,COCO_val2014_000000199764.jpg,yes,Is there a backpack in the image?
+random,500,199764,COCO_val2014_000000199764.jpg,no,Is there a cat in the image?
+popular,1,310196,COCO_val2014_000000310196.jpg,yes,Is there a snowboard in the image?
+popular,2,310196,COCO_val2014_000000310196.jpg,no,Is there a dining table in the image?
+popular,3,310196,COCO_val2014_000000310196.jpg,yes,Is there a person in the image?
+popular,4,310196,COCO_val2014_000000310196.jpg,no,Is there a car in the image?
+popular,5,310196,COCO_val2014_000000310196.jpg,yes,Is there a skis in the image?
+popular,6,310196,COCO_val2014_000000310196.jpg,no,Is there a chair in the image?
+popular,7,210789,COCO_val2014_000000210789.jpg,yes,Is there a truck in the image?
+popular,8,210789,COCO_val2014_000000210789.jpg,no,Is there a dining table in the image?
+popular,9,210789,COCO_val2014_000000210789.jpg,yes,Is there a person in the image?
+popular,10,210789,COCO_val2014_000000210789.jpg,no,Is there a car in the image?
+popular,11,210789,COCO_val2014_000000210789.jpg,yes,Is there an umbrella in the image?
+popular,12,210789,COCO_val2014_000000210789.jpg,no,Is there a chair in the image?
+popular,13,429109,COCO_val2014_000000429109.jpg,yes,Is there a person in the image?
+popular,14,429109,COCO_val2014_000000429109.jpg,no,Is there a dining table in the image?
+popular,15,429109,COCO_val2014_000000429109.jpg,yes,Is there a bicycle in the image?
+popular,16,429109,COCO_val2014_000000429109.jpg,no,Is there a chair in the image?
+popular,17,429109,COCO_val2014_000000429109.jpg,yes,Is there a car in the image?
+popular,18,429109,COCO_val2014_000000429109.jpg,no,Is there a cup in the image?
+popular,19,211674,COCO_val2014_000000211674.jpg,yes,Is there a person in the image?
+popular,20,211674,COCO_val2014_000000211674.jpg,no,Is there a dining table in the image?
+popular,21,211674,COCO_val2014_000000211674.jpg,yes,Is there a potted plant in the image?
+popular,22,211674,COCO_val2014_000000211674.jpg,no,Is there a chair in the image?
+popular,23,211674,COCO_val2014_000000211674.jpg,yes,Is there a car in the image?
+popular,24,211674,COCO_val2014_000000211674.jpg,no,Is there a cup in the image?
+popular,25,458338,COCO_val2014_000000458338.jpg,yes,Is there a traffic light in the image?
+popular,26,458338,COCO_val2014_000000458338.jpg,no,Is there a dining table in the image?
+popular,27,458338,COCO_val2014_000000458338.jpg,yes,Is there a person in the image?
+popular,28,458338,COCO_val2014_000000458338.jpg,no,Is there a chair in the image?
+popular,29,458338,COCO_val2014_000000458338.jpg,yes,Is there a car in the image?
+popular,30,458338,COCO_val2014_000000458338.jpg,no,Is there a cup in the image?
+popular,31,283412,COCO_val2014_000000283412.jpg,yes,Is there a dog in the image?
+popular,32,283412,COCO_val2014_000000283412.jpg,no,Is there a person in the image?
+popular,33,283412,COCO_val2014_000000283412.jpg,yes,Is there a dining table in the image?
+popular,34,283412,COCO_val2014_000000283412.jpg,no,Is there a car in the image?
+popular,35,283412,COCO_val2014_000000283412.jpg,yes,Is there a bed in the image?
+popular,36,283412,COCO_val2014_000000283412.jpg,no,Is there a chair in the image?
+popular,37,265719,COCO_val2014_000000265719.jpg,yes,Is there a person in the image?
+popular,38,265719,COCO_val2014_000000265719.jpg,no,Is there a dining table in the image?
+popular,39,265719,COCO_val2014_000000265719.jpg,yes,Is there a spoon in the image?
+popular,40,265719,COCO_val2014_000000265719.jpg,no,Is there a car in the image?
+popular,41,265719,COCO_val2014_000000265719.jpg,yes,Is there a fork in the image?
+popular,42,265719,COCO_val2014_000000265719.jpg,no,Is there a chair in the image?
+popular,43,461331,COCO_val2014_000000461331.jpg,yes,Is there a tv in the image?
+popular,44,461331,COCO_val2014_000000461331.jpg,no,Is there a person in the image?
+popular,45,461331,COCO_val2014_000000461331.jpg,yes,Is there a toaster in the image?
+popular,46,461331,COCO_val2014_000000461331.jpg,no,Is there a dining table in the image?
+popular,47,461331,COCO_val2014_000000461331.jpg,yes,Is there a microwave in the image?
+popular,48,461331,COCO_val2014_000000461331.jpg,no,Is there a car in the image?
+popular,49,544456,COCO_val2014_000000544456.jpg,yes,Is there a backpack in the image?
+popular,50,544456,COCO_val2014_000000544456.jpg,no,Is there a dining table in the image?
+popular,51,544456,COCO_val2014_000000544456.jpg,yes,Is there a person in the image?
+popular,52,544456,COCO_val2014_000000544456.jpg,no,Is there a car in the image?
+popular,53,544456,COCO_val2014_000000544456.jpg,yes,Is there a skis in the image?
+popular,54,544456,COCO_val2014_000000544456.jpg,no,Is there a chair in the image?
+popular,55,17708,COCO_val2014_000000017708.jpg,yes,Is there a bird in the image?
+popular,56,17708,COCO_val2014_000000017708.jpg,no,Is there a dining table in the image?
+popular,57,17708,COCO_val2014_000000017708.jpg,yes,Is there a person in the image?
+popular,58,17708,COCO_val2014_000000017708.jpg,no,Is there a car in the image?
+popular,59,17708,COCO_val2014_000000017708.jpg,yes,Is there a boat in the image?
+popular,60,17708,COCO_val2014_000000017708.jpg,no,Is there a chair in the image?
+popular,61,574692,COCO_val2014_000000574692.jpg,yes,Is there a person in the image?
+popular,62,574692,COCO_val2014_000000574692.jpg,no,Is there a dining table in the image?
+popular,63,574692,COCO_val2014_000000574692.jpg,yes,Is there an orange in the image?
+popular,64,574692,COCO_val2014_000000574692.jpg,no,Is there a car in the image?
+popular,65,574692,COCO_val2014_000000574692.jpg,yes,Is there a bottle in the image?
+popular,66,574692,COCO_val2014_000000574692.jpg,no,Is there a chair in the image?
+popular,67,353180,COCO_val2014_000000353180.jpg,yes,Is there a backpack in the image?
+popular,68,353180,COCO_val2014_000000353180.jpg,no,Is there a dining table in the image?
+popular,69,353180,COCO_val2014_000000353180.jpg,yes,Is there a person in the image?
+popular,70,353180,COCO_val2014_000000353180.jpg,no,Is there a car in the image?
+popular,71,353180,COCO_val2014_000000353180.jpg,yes,Is there a bus in the image?
+popular,72,353180,COCO_val2014_000000353180.jpg,no,Is there a chair in the image?
+popular,73,239444,COCO_val2014_000000239444.jpg,yes,Is there a person in the image?
+popular,74,239444,COCO_val2014_000000239444.jpg,no,Is there a car in the image?
+popular,75,239444,COCO_val2014_000000239444.jpg,yes,Is there a dining table in the image?
+popular,76,239444,COCO_val2014_000000239444.jpg,no,Is there a cup in the image?
+popular,77,239444,COCO_val2014_000000239444.jpg,yes,Is there a chair in the image?
+popular,78,239444,COCO_val2014_000000239444.jpg,no,Is there a bottle in the image?
+popular,79,569839,COCO_val2014_000000569839.jpg,yes,Is there a person in the image?
+popular,80,569839,COCO_val2014_000000569839.jpg,no,Is there a car in the image?
+popular,81,569839,COCO_val2014_000000569839.jpg,yes,Is there a sandwich in the image?
+popular,82,569839,COCO_val2014_000000569839.jpg,no,Is there a bottle in the image?
+popular,83,569839,COCO_val2014_000000569839.jpg,yes,Is there a hot dog in the image?
+popular,84,569839,COCO_val2014_000000569839.jpg,no,Is there a backpack in the image?
+popular,85,219622,COCO_val2014_000000219622.jpg,yes,Is there a person in the image?
+popular,86,219622,COCO_val2014_000000219622.jpg,no,Is there a dining table in the image?
+popular,87,219622,COCO_val2014_000000219622.jpg,yes,Is there a car in the image?
+popular,88,219622,COCO_val2014_000000219622.jpg,no,Is there a chair in the image?
+popular,89,219622,COCO_val2014_000000219622.jpg,yes,Is there a frisbee in the image?
+popular,90,219622,COCO_val2014_000000219622.jpg,no,Is there a cup in the image?
+popular,91,300368,COCO_val2014_000000300368.jpg,yes,Is there a knife in the image?
+popular,92,300368,COCO_val2014_000000300368.jpg,no,Is there a car in the image?
+popular,93,300368,COCO_val2014_000000300368.jpg,yes,Is there a person in the image?
+popular,94,300368,COCO_val2014_000000300368.jpg,no,Is there a chair in the image?
+popular,95,300368,COCO_val2014_000000300368.jpg,yes,Is there a cake in the image?
+popular,96,300368,COCO_val2014_000000300368.jpg,no,Is there a cup in the image?
+popular,97,482476,COCO_val2014_000000482476.jpg,yes,Is there a person in the image?
+popular,98,482476,COCO_val2014_000000482476.jpg,no,Is there a dining table in the image?
+popular,99,482476,COCO_val2014_000000482476.jpg,yes,Is there a remote in the image?
+popular,100,482476,COCO_val2014_000000482476.jpg,no,Is there a car in the image?
+popular,101,482476,COCO_val2014_000000482476.jpg,yes,Is there a handbag in the image?
+popular,102,482476,COCO_val2014_000000482476.jpg,no,Is there a chair in the image?
+popular,103,131115,COCO_val2014_000000131115.jpg,yes,Is there a baseball glove in the image?
+popular,104,131115,COCO_val2014_000000131115.jpg,no,Is there a dining table in the image?
+popular,105,131115,COCO_val2014_000000131115.jpg,yes,Is there a person in the image?
+popular,106,131115,COCO_val2014_000000131115.jpg,no,Is there a car in the image?
+popular,107,131115,COCO_val2014_000000131115.jpg,yes,Is there a baseball bat in the image?
+popular,108,131115,COCO_val2014_000000131115.jpg,no,Is there a chair in the image?
+popular,109,157084,COCO_val2014_000000157084.jpg,yes,Is there a sink in the image?
+popular,110,157084,COCO_val2014_000000157084.jpg,no,Is there a person in the image?
+popular,111,157084,COCO_val2014_000000157084.jpg,yes,Is there a bench in the image?
+popular,112,157084,COCO_val2014_000000157084.jpg,no,Is there a dining table in the image?
+popular,113,157084,COCO_val2014_000000157084.jpg,yes,Is there a toilet in the image?
+popular,114,157084,COCO_val2014_000000157084.jpg,no,Is there a car in the image?
+popular,115,381895,COCO_val2014_000000381895.jpg,yes,Is there a person in the image?
+popular,116,381895,COCO_val2014_000000381895.jpg,no,Is there a dining table in the image?
+popular,117,381895,COCO_val2014_000000381895.jpg,yes,Is there a teddy bear in the image?
+popular,118,381895,COCO_val2014_000000381895.jpg,no,Is there a car in the image?
+popular,119,381895,COCO_val2014_000000381895.jpg,yes,Is there a bear in the image?
+popular,120,381895,COCO_val2014_000000381895.jpg,no,Is there a chair in the image?
+popular,121,336872,COCO_val2014_000000336872.jpg,yes,Is there a bowl in the image?
+popular,122,336872,COCO_val2014_000000336872.jpg,no,Is there a person in the image?
+popular,123,336872,COCO_val2014_000000336872.jpg,yes,Is there a spoon in the image?
+popular,124,336872,COCO_val2014_000000336872.jpg,no,Is there a car in the image?
+popular,125,336872,COCO_val2014_000000336872.jpg,yes,Is there a sandwich in the image?
+popular,126,336872,COCO_val2014_000000336872.jpg,no,Is there a chair in the image?
+popular,127,75591,COCO_val2014_000000075591.jpg,yes,Is there a bed in the image?
+popular,128,75591,COCO_val2014_000000075591.jpg,no,Is there a person in the image?
+popular,129,75591,COCO_val2014_000000075591.jpg,yes,Is there a cat in the image?
+popular,130,75591,COCO_val2014_000000075591.jpg,no,Is there a dining table in the image?
+popular,131,75591,COCO_val2014_000000075591.jpg,yes,Is there a book in the image?
+popular,132,75591,COCO_val2014_000000075591.jpg,no,Is there a car in the image?
+popular,133,516916,COCO_val2014_000000516916.jpg,yes,Is there a tv in the image?
+popular,134,516916,COCO_val2014_000000516916.jpg,no,Is there a person in the image?
+popular,135,516916,COCO_val2014_000000516916.jpg,yes,Is there a mouse in the image?
+popular,136,516916,COCO_val2014_000000516916.jpg,no,Is there a car in the image?
+popular,137,516916,COCO_val2014_000000516916.jpg,yes,Is there a laptop in the image?
+popular,138,516916,COCO_val2014_000000516916.jpg,no,Is there a cup in the image?
+popular,139,542145,COCO_val2014_000000542145.jpg,yes,Is there a sink in the image?
+popular,140,542145,COCO_val2014_000000542145.jpg,no,Is there a person in the image?
+popular,141,542145,COCO_val2014_000000542145.jpg,yes,Is there a toothbrush in the image?
+popular,142,542145,COCO_val2014_000000542145.jpg,no,Is there a dining table in the image?
+popular,143,542145,COCO_val2014_000000542145.jpg,yes,Is there a bottle in the image?
+popular,144,542145,COCO_val2014_000000542145.jpg,no,Is there a car in the image?
+popular,145,218224,COCO_val2014_000000218224.jpg,yes,Is there a truck in the image?
+popular,146,218224,COCO_val2014_000000218224.jpg,no,Is there a person in the image?
+popular,147,218224,COCO_val2014_000000218224.jpg,yes,Is there an airplane in the image?
+popular,148,218224,COCO_val2014_000000218224.jpg,no,Is there a dining table in the image?
+popular,149,218224,COCO_val2014_000000218224.jpg,yes,Is there a car in the image?
+popular,150,218224,COCO_val2014_000000218224.jpg,no,Is there a chair in the image?
+popular,151,297078,COCO_val2014_000000297078.jpg,yes,Is there a backpack in the image?
+popular,152,297078,COCO_val2014_000000297078.jpg,no,Is there a dining table in the image?
+popular,153,297078,COCO_val2014_000000297078.jpg,yes,Is there a person in the image?
+popular,154,297078,COCO_val2014_000000297078.jpg,no,Is there a car in the image?
+popular,155,297078,COCO_val2014_000000297078.jpg,yes,Is there a skis in the image?
+popular,156,297078,COCO_val2014_000000297078.jpg,no,Is there a chair in the image?
+popular,157,33270,COCO_val2014_000000033270.jpg,yes,Is there a tv in the image?
+popular,158,33270,COCO_val2014_000000033270.jpg,no,Is there a dining table in the image?
+popular,159,33270,COCO_val2014_000000033270.jpg,yes,Is there a person in the image?
+popular,160,33270,COCO_val2014_000000033270.jpg,no,Is there a car in the image?
+popular,161,33270,COCO_val2014_000000033270.jpg,yes,Is there a couch in the image?
+popular,162,33270,COCO_val2014_000000033270.jpg,no,Is there a chair in the image?
+popular,163,140583,COCO_val2014_000000140583.jpg,yes,Is there a truck in the image?
+popular,164,140583,COCO_val2014_000000140583.jpg,no,Is there a dining table in the image?
+popular,165,140583,COCO_val2014_000000140583.jpg,yes,Is there a person in the image?
+popular,166,140583,COCO_val2014_000000140583.jpg,no,Is there a car in the image?
+popular,167,140583,COCO_val2014_000000140583.jpg,yes,Is there a cow in the image?
+popular,168,140583,COCO_val2014_000000140583.jpg,no,Is there a chair in the image?
+popular,169,421455,COCO_val2014_000000421455.jpg,yes,Is there a dog in the image?
+popular,170,421455,COCO_val2014_000000421455.jpg,no,Is there a dining table in the image?
+popular,171,421455,COCO_val2014_000000421455.jpg,yes,Is there a truck in the image?
+popular,172,421455,COCO_val2014_000000421455.jpg,no,Is there a chair in the image?
+popular,173,421455,COCO_val2014_000000421455.jpg,yes,Is there a person in the image?
+popular,174,421455,COCO_val2014_000000421455.jpg,no,Is there a cup in the image?
+popular,175,288639,COCO_val2014_000000288639.jpg,yes,Is there a sink in the image?
+popular,176,288639,COCO_val2014_000000288639.jpg,no,Is there a person in the image?
+popular,177,288639,COCO_val2014_000000288639.jpg,yes,Is there a toothbrush in the image?
+popular,178,288639,COCO_val2014_000000288639.jpg,no,Is there a dining table in the image?
+popular,179,288639,COCO_val2014_000000288639.jpg,yes,Is there a bottle in the image?
+popular,180,288639,COCO_val2014_000000288639.jpg,no,Is there a car in the image?
+popular,181,291936,COCO_val2014_000000291936.jpg,yes,Is there a person in the image?
+popular,182,291936,COCO_val2014_000000291936.jpg,no,Is there a dining table in the image?
+popular,183,291936,COCO_val2014_000000291936.jpg,yes,Is there a bicycle in the image?
+popular,184,291936,COCO_val2014_000000291936.jpg,no,Is there a car in the image?
+popular,185,291936,COCO_val2014_000000291936.jpg,yes,Is there an umbrella in the image?
+popular,186,291936,COCO_val2014_000000291936.jpg,no,Is there a chair in the image?
+popular,187,63953,COCO_val2014_000000063953.jpg,yes,Is there a person in the image?
+popular,188,63953,COCO_val2014_000000063953.jpg,no,Is there a dining table in the image?
+popular,189,63953,COCO_val2014_000000063953.jpg,yes,Is there a bicycle in the image?
+popular,190,63953,COCO_val2014_000000063953.jpg,no,Is there a car in the image?
+popular,191,63953,COCO_val2014_000000063953.jpg,yes,Is there a skateboard in the image?
+popular,192,63953,COCO_val2014_000000063953.jpg,no,Is there a chair in the image?
+popular,193,526321,COCO_val2014_000000526321.jpg,yes,Is there a laptop in the image?
+popular,194,526321,COCO_val2014_000000526321.jpg,no,Is there a person in the image?
+popular,195,526321,COCO_val2014_000000526321.jpg,yes,Is there a remote in the image?
+popular,196,526321,COCO_val2014_000000526321.jpg,no,Is there a car in the image?
+popular,197,526321,COCO_val2014_000000526321.jpg,yes,Is there a dining table in the image?
+popular,198,526321,COCO_val2014_000000526321.jpg,no,Is there a chair in the image?
+popular,199,42190,COCO_val2014_000000042190.jpg,yes,Is there a snowboard in the image?
+popular,200,42190,COCO_val2014_000000042190.jpg,no,Is there a dining table in the image?
+popular,201,42190,COCO_val2014_000000042190.jpg,yes,Is there a person in the image?
+popular,202,42190,COCO_val2014_000000042190.jpg,no,Is there a car in the image?
+popular,203,42190,COCO_val2014_000000042190.jpg,yes,Is there a surfboard in the image?
+popular,204,42190,COCO_val2014_000000042190.jpg,no,Is there a chair in the image?
+popular,205,553165,COCO_val2014_000000553165.jpg,yes,Is there a bird in the image?
+popular,206,553165,COCO_val2014_000000553165.jpg,no,Is there a dining table in the image?
+popular,207,553165,COCO_val2014_000000553165.jpg,yes,Is there a person in the image?
+popular,208,553165,COCO_val2014_000000553165.jpg,no,Is there a car in the image?
+popular,209,553165,COCO_val2014_000000553165.jpg,yes,Is there a boat in the image?
+popular,210,553165,COCO_val2014_000000553165.jpg,no,Is there a chair in the image?
+popular,211,170517,COCO_val2014_000000170517.jpg,yes,Is there a dog in the image?
+popular,212,170517,COCO_val2014_000000170517.jpg,no,Is there a dining table in the image?
+popular,213,170517,COCO_val2014_000000170517.jpg,yes,Is there a person in the image?
+popular,214,170517,COCO_val2014_000000170517.jpg,no,Is there a chair in the image?
+popular,215,170517,COCO_val2014_000000170517.jpg,yes,Is there a car in the image?
+popular,216,170517,COCO_val2014_000000170517.jpg,no,Is there a cup in the image?
+popular,217,498759,COCO_val2014_000000498759.jpg,yes,Is there a person in the image?
+popular,218,498759,COCO_val2014_000000498759.jpg,no,Is there a dining table in the image?
+popular,219,498759,COCO_val2014_000000498759.jpg,yes,Is there a skateboard in the image?
+popular,220,498759,COCO_val2014_000000498759.jpg,no,Is there a chair in the image?
+popular,221,498759,COCO_val2014_000000498759.jpg,yes,Is there a car in the image?
+popular,222,498759,COCO_val2014_000000498759.jpg,no,Is there a cup in the image?
+popular,223,360600,COCO_val2014_000000360600.jpg,yes,Is there a person in the image?
+popular,224,360600,COCO_val2014_000000360600.jpg,no,Is there a dining table in the image?
+popular,225,360600,COCO_val2014_000000360600.jpg,yes,Is there a fork in the image?
+popular,226,360600,COCO_val2014_000000360600.jpg,no,Is there a car in the image?
+popular,227,360600,COCO_val2014_000000360600.jpg,yes,Is there a knife in the image?
+popular,228,360600,COCO_val2014_000000360600.jpg,no,Is there a chair in the image?
+popular,229,31773,COCO_val2014_000000031773.jpg,yes,Is there a tv in the image?
+popular,230,31773,COCO_val2014_000000031773.jpg,no,Is there a car in the image?
+popular,231,31773,COCO_val2014_000000031773.jpg,yes,Is there a person in the image?
+popular,232,31773,COCO_val2014_000000031773.jpg,no,Is there a chair in the image?
+popular,233,31773,COCO_val2014_000000031773.jpg,yes,Is there a mouse in the image?
+popular,234,31773,COCO_val2014_000000031773.jpg,no,Is there a cup in the image?
+popular,235,500257,COCO_val2014_000000500257.jpg,yes,Is there a tv in the image?
+popular,236,500257,COCO_val2014_000000500257.jpg,no,Is there a dining table in the image?
+popular,237,500257,COCO_val2014_000000500257.jpg,yes,Is there a backpack in the image?
+popular,238,500257,COCO_val2014_000000500257.jpg,no,Is there a car in the image?
+popular,239,500257,COCO_val2014_000000500257.jpg,yes,Is there a person in the image?
+popular,240,500257,COCO_val2014_000000500257.jpg,no,Is there a chair in the image?
+popular,241,574057,COCO_val2014_000000574057.jpg,yes,Is there a car in the image?
+popular,242,574057,COCO_val2014_000000574057.jpg,no,Is there a person in the image?
+popular,243,574057,COCO_val2014_000000574057.jpg,yes,Is there a train in the image?
+popular,244,574057,COCO_val2014_000000574057.jpg,no,Is there a dining table in the image?
+popular,245,574057,COCO_val2014_000000574057.jpg,yes,Is there a bed in the image?
+popular,246,574057,COCO_val2014_000000574057.jpg,no,Is there a chair in the image?
+popular,247,456178,COCO_val2014_000000456178.jpg,yes,Is there a traffic light in the image?
+popular,248,456178,COCO_val2014_000000456178.jpg,no,Is there a dining table in the image?
+popular,249,456178,COCO_val2014_000000456178.jpg,yes,Is there a truck in the image?
+popular,250,456178,COCO_val2014_000000456178.jpg,no,Is there a chair in the image?
+popular,251,456178,COCO_val2014_000000456178.jpg,yes,Is there a clock in the image?
+popular,252,456178,COCO_val2014_000000456178.jpg,no,Is there a cup in the image?
+popular,253,565941,COCO_val2014_000000565941.jpg,yes,Is there a person in the image?
+popular,254,565941,COCO_val2014_000000565941.jpg,no,Is there a car in the image?
+popular,255,565941,COCO_val2014_000000565941.jpg,yes,Is there a bottle in the image?
+popular,256,565941,COCO_val2014_000000565941.jpg,no,Is there a backpack in the image?
+popular,257,565941,COCO_val2014_000000565941.jpg,yes,Is there a dining table in the image?
+popular,258,565941,COCO_val2014_000000565941.jpg,no,Is there a handbag in the image?
+popular,259,485564,COCO_val2014_000000485564.jpg,yes,Is there a car in the image?
+popular,260,485564,COCO_val2014_000000485564.jpg,no,Is there a dining table in the image?
+popular,261,485564,COCO_val2014_000000485564.jpg,yes,Is there a person in the image?
+popular,262,485564,COCO_val2014_000000485564.jpg,no,Is there a chair in the image?
+popular,263,485564,COCO_val2014_000000485564.jpg,yes,Is there a sports ball in the image?
+popular,264,485564,COCO_val2014_000000485564.jpg,no,Is there a cup in the image?
+popular,265,454642,COCO_val2014_000000454642.jpg,yes,Is there a truck in the image?
+popular,266,454642,COCO_val2014_000000454642.jpg,no,Is there a dining table in the image?
+popular,267,454642,COCO_val2014_000000454642.jpg,yes,Is there a person in the image?
+popular,268,454642,COCO_val2014_000000454642.jpg,no,Is there a chair in the image?
+popular,269,454642,COCO_val2014_000000454642.jpg,yes,Is there a motorcycle in the image?
+popular,270,454642,COCO_val2014_000000454642.jpg,no,Is there a cup in the image?
+popular,271,205729,COCO_val2014_000000205729.jpg,yes,Is there a backpack in the image?
+popular,272,205729,COCO_val2014_000000205729.jpg,no,Is there a dining table in the image?
+popular,273,205729,COCO_val2014_000000205729.jpg,yes,Is there a person in the image?
+popular,274,205729,COCO_val2014_000000205729.jpg,no,Is there a car in the image?
+popular,275,205729,COCO_val2014_000000205729.jpg,yes,Is there a skis in the image?
+popular,276,205729,COCO_val2014_000000205729.jpg,no,Is there a chair in the image?
+popular,277,424792,COCO_val2014_000000424792.jpg,yes,Is there a couch in the image?
+popular,278,424792,COCO_val2014_000000424792.jpg,no,Is there a person in the image?
+popular,279,424792,COCO_val2014_000000424792.jpg,yes,Is there a chair in the image?
+popular,280,424792,COCO_val2014_000000424792.jpg,no,Is there a dining table in the image?
+popular,281,424792,COCO_val2014_000000424792.jpg,yes,Is there a vase in the image?
+popular,282,424792,COCO_val2014_000000424792.jpg,no,Is there a car in the image?
+popular,283,329717,COCO_val2014_000000329717.jpg,yes,Is there a person in the image?
+popular,284,329717,COCO_val2014_000000329717.jpg,no,Is there a dining table in the image?
+popular,285,329717,COCO_val2014_000000329717.jpg,yes,Is there a suitcase in the image?
+popular,286,329717,COCO_val2014_000000329717.jpg,no,Is there a car in the image?
+popular,287,329717,COCO_val2014_000000329717.jpg,yes,Is there a handbag in the image?
+popular,288,329717,COCO_val2014_000000329717.jpg,no,Is there a chair in the image?
+popular,289,12333,COCO_val2014_000000012333.jpg,yes,Is there a chair in the image?
+popular,290,12333,COCO_val2014_000000012333.jpg,no,Is there a dining table in the image?
+popular,291,12333,COCO_val2014_000000012333.jpg,yes,Is there a person in the image?
+popular,292,12333,COCO_val2014_000000012333.jpg,no,Is there a car in the image?
+popular,293,12333,COCO_val2014_000000012333.jpg,yes,Is there a horse in the image?
+popular,294,12333,COCO_val2014_000000012333.jpg,no,Is there a cup in the image?
+popular,295,480122,COCO_val2014_000000480122.jpg,yes,Is there a banana in the image?
+popular,296,480122,COCO_val2014_000000480122.jpg,no,Is there a person in the image?
+popular,297,480122,COCO_val2014_000000480122.jpg,yes,Is there a spoon in the image?
+popular,298,480122,COCO_val2014_000000480122.jpg,no,Is there a car in the image?
+popular,299,480122,COCO_val2014_000000480122.jpg,yes,Is there a bowl in the image?
+popular,300,480122,COCO_val2014_000000480122.jpg,no,Is there a cup in the image?
+popular,301,515904,COCO_val2014_000000515904.jpg,yes,Is there a vase in the image?
+popular,302,515904,COCO_val2014_000000515904.jpg,no,Is there a person in the image?
+popular,303,515904,COCO_val2014_000000515904.jpg,yes,Is there a sink in the image?
+popular,304,515904,COCO_val2014_000000515904.jpg,no,Is there a dining table in the image?
+popular,305,515904,COCO_val2014_000000515904.jpg,yes,Is there a potted plant in the image?
+popular,306,515904,COCO_val2014_000000515904.jpg,no,Is there a car in the image?
+popular,307,437347,COCO_val2014_000000437347.jpg,yes,Is there a baseball glove in the image?
+popular,308,437347,COCO_val2014_000000437347.jpg,no,Is there a dining table in the image?
+popular,309,437347,COCO_val2014_000000437347.jpg,yes,Is there a person in the image?
+popular,310,437347,COCO_val2014_000000437347.jpg,no,Is there a car in the image?
+popular,311,437347,COCO_val2014_000000437347.jpg,yes,Is there a sports ball in the image?
+popular,312,437347,COCO_val2014_000000437347.jpg,no,Is there a chair in the image?
+popular,313,354229,COCO_val2014_000000354229.jpg,yes,Is there a person in the image?
+popular,314,354229,COCO_val2014_000000354229.jpg,no,Is there a dining table in the image?
+popular,315,354229,COCO_val2014_000000354229.jpg,yes,Is there a car in the image?
+popular,316,354229,COCO_val2014_000000354229.jpg,no,Is there a chair in the image?
+popular,317,354229,COCO_val2014_000000354229.jpg,yes,Is there a bus in the image?
+popular,318,354229,COCO_val2014_000000354229.jpg,no,Is there a cup in the image?
+popular,319,538236,COCO_val2014_000000538236.jpg,yes,Is there a person in the image?
+popular,320,538236,COCO_val2014_000000538236.jpg,no,Is there a car in the image?
+popular,321,538236,COCO_val2014_000000538236.jpg,yes,Is there a dining table in the image?
+popular,322,538236,COCO_val2014_000000538236.jpg,no,Is there a chair in the image?
+popular,323,538236,COCO_val2014_000000538236.jpg,yes,Is there a handbag in the image?
+popular,324,538236,COCO_val2014_000000538236.jpg,no,Is there a cup in the image?
+popular,325,236865,COCO_val2014_000000236865.jpg,yes,Is there a person in the image?
+popular,326,236865,COCO_val2014_000000236865.jpg,no,Is there a dining table in the image?
+popular,327,236865,COCO_val2014_000000236865.jpg,yes,Is there an orange in the image?
+popular,328,236865,COCO_val2014_000000236865.jpg,no,Is there a chair in the image?
+popular,329,236865,COCO_val2014_000000236865.jpg,yes,Is there a car in the image?
+popular,330,236865,COCO_val2014_000000236865.jpg,no,Is there a cup in the image?
+popular,331,217397,COCO_val2014_000000217397.jpg,yes,Is there a person in the image?
+popular,332,217397,COCO_val2014_000000217397.jpg,no,Is there a car in the image?
+popular,333,217397,COCO_val2014_000000217397.jpg,yes,Is there a wine glass in the image?
+popular,334,217397,COCO_val2014_000000217397.jpg,no,Is there a chair in the image?
+popular,335,217397,COCO_val2014_000000217397.jpg,yes,Is there a bottle in the image?
+popular,336,217397,COCO_val2014_000000217397.jpg,no,Is there a cup in the image?
+popular,337,60213,COCO_val2014_000000060213.jpg,yes,Is there a backpack in the image?
+popular,338,60213,COCO_val2014_000000060213.jpg,no,Is there a person in the image?
+popular,339,60213,COCO_val2014_000000060213.jpg,yes,Is there a bed in the image?
+popular,340,60213,COCO_val2014_000000060213.jpg,no,Is there a dining table in the image?
+popular,341,60213,COCO_val2014_000000060213.jpg,yes,Is there a book in the image?
+popular,342,60213,COCO_val2014_000000060213.jpg,no,Is there a car in the image?
+popular,343,54025,COCO_val2014_000000054025.jpg,yes,Is there a traffic light in the image?
+popular,344,54025,COCO_val2014_000000054025.jpg,no,Is there a dining table in the image?
+popular,345,54025,COCO_val2014_000000054025.jpg,yes,Is there a person in the image?
+popular,346,54025,COCO_val2014_000000054025.jpg,no,Is there a chair in the image?
+popular,347,54025,COCO_val2014_000000054025.jpg,yes,Is there a backpack in the image?
+popular,348,54025,COCO_val2014_000000054025.jpg,no,Is there a cup in the image?
+popular,349,84447,COCO_val2014_000000084447.jpg,yes,Is there a person in the image?
+popular,350,84447,COCO_val2014_000000084447.jpg,no,Is there a dining table in the image?
+popular,351,84447,COCO_val2014_000000084447.jpg,yes,Is there a motorcycle in the image?
+popular,352,84447,COCO_val2014_000000084447.jpg,no,Is there a car in the image?
+popular,353,84447,COCO_val2014_000000084447.jpg,yes,Is there a bicycle in the image?
+popular,354,84447,COCO_val2014_000000084447.jpg,no,Is there a chair in the image?
+popular,355,192660,COCO_val2014_000000192660.jpg,yes,Is there a person in the image?
+popular,356,192660,COCO_val2014_000000192660.jpg,no,Is there a car in the image?
+popular,357,192660,COCO_val2014_000000192660.jpg,yes,Is there a dining table in the image?
+popular,358,192660,COCO_val2014_000000192660.jpg,no,Is there a chair in the image?
+popular,359,192660,COCO_val2014_000000192660.jpg,yes,Is there a refrigerator in the image?
+popular,360,192660,COCO_val2014_000000192660.jpg,no,Is there a cup in the image?
+popular,361,575755,COCO_val2014_000000575755.jpg,yes,Is there a sandwich in the image?
+popular,362,575755,COCO_val2014_000000575755.jpg,no,Is there a person in the image?
+popular,363,575755,COCO_val2014_000000575755.jpg,yes,Is there a carrot in the image?
+popular,364,575755,COCO_val2014_000000575755.jpg,no,Is there a car in the image?
+popular,365,575755,COCO_val2014_000000575755.jpg,yes,Is there a broccoli in the image?
+popular,366,575755,COCO_val2014_000000575755.jpg,no,Is there a chair in the image?
+popular,367,354088,COCO_val2014_000000354088.jpg,yes,Is there a person in the image?
+popular,368,354088,COCO_val2014_000000354088.jpg,no,Is there a chair in the image?
+popular,369,354088,COCO_val2014_000000354088.jpg,yes,Is there a car in the image?
+popular,370,354088,COCO_val2014_000000354088.jpg,no,Is there a cup in the image?
+popular,371,354088,COCO_val2014_000000354088.jpg,yes,Is there a dining table in the image?
+popular,372,354088,COCO_val2014_000000354088.jpg,no,Is there a bottle in the image?
+popular,373,311327,COCO_val2014_000000311327.jpg,yes,Is there a person in the image?
+popular,374,311327,COCO_val2014_000000311327.jpg,no,Is there a dining table in the image?
+popular,375,311327,COCO_val2014_000000311327.jpg,yes,Is there a boat in the image?
+popular,376,311327,COCO_val2014_000000311327.jpg,no,Is there a car in the image?
+popular,377,311327,COCO_val2014_000000311327.jpg,yes,Is there a handbag in the image?
+popular,378,311327,COCO_val2014_000000311327.jpg,no,Is there a chair in the image?
+popular,379,456552,COCO_val2014_000000456552.jpg,yes,Is there a person in the image?
+popular,380,456552,COCO_val2014_000000456552.jpg,no,Is there a dining table in the image?
+popular,381,456552,COCO_val2014_000000456552.jpg,yes,Is there a bench in the image?
+popular,382,456552,COCO_val2014_000000456552.jpg,no,Is there a car in the image?
+popular,383,456552,COCO_val2014_000000456552.jpg,yes,Is there a skateboard in the image?
+popular,384,456552,COCO_val2014_000000456552.jpg,no,Is there a chair in the image?
+popular,385,350898,COCO_val2014_000000350898.jpg,yes,Is there a spoon in the image?
+popular,386,350898,COCO_val2014_000000350898.jpg,no,Is there a person in the image?
+popular,387,350898,COCO_val2014_000000350898.jpg,yes,Is there a bottle in the image?
+popular,388,350898,COCO_val2014_000000350898.jpg,no,Is there a dining table in the image?
+popular,389,350898,COCO_val2014_000000350898.jpg,yes,Is there a refrigerator in the image?
+popular,390,350898,COCO_val2014_000000350898.jpg,no,Is there a car in the image?
+popular,391,170365,COCO_val2014_000000170365.jpg,yes,Is there a sink in the image?
+popular,392,170365,COCO_val2014_000000170365.jpg,no,Is there a person in the image?
+popular,393,170365,COCO_val2014_000000170365.jpg,yes,Is there a potted plant in the image?
+popular,394,170365,COCO_val2014_000000170365.jpg,no,Is there a dining table in the image?
+popular,395,170365,COCO_val2014_000000170365.jpg,yes,Is there a toilet in the image?
+popular,396,170365,COCO_val2014_000000170365.jpg,no,Is there a car in the image?
+popular,397,21645,COCO_val2014_000000021645.jpg,yes,Is there a backpack in the image?
+popular,398,21645,COCO_val2014_000000021645.jpg,no,Is there a person in the image?
+popular,399,21645,COCO_val2014_000000021645.jpg,yes,Is there a clock in the image?
+popular,400,21645,COCO_val2014_000000021645.jpg,no,Is there a car in the image?
+popular,401,21645,COCO_val2014_000000021645.jpg,yes,Is there a couch in the image?
+popular,402,21645,COCO_val2014_000000021645.jpg,no,Is there a cup in the image?
+popular,403,528905,COCO_val2014_000000528905.jpg,yes,Is there a person in the image?
+popular,404,528905,COCO_val2014_000000528905.jpg,no,Is there a dining table in the image?
+popular,405,528905,COCO_val2014_000000528905.jpg,yes,Is there a car in the image?
+popular,406,528905,COCO_val2014_000000528905.jpg,no,Is there a chair in the image?
+popular,407,528905,COCO_val2014_000000528905.jpg,yes,Is there a frisbee in the image?
+popular,408,528905,COCO_val2014_000000528905.jpg,no,Is there a cup in the image?
+popular,409,239347,COCO_val2014_000000239347.jpg,yes,Is there a person in the image?
+popular,410,239347,COCO_val2014_000000239347.jpg,no,Is there a dining table in the image?
+popular,411,239347,COCO_val2014_000000239347.jpg,yes,Is there a bed in the image?
+popular,412,239347,COCO_val2014_000000239347.jpg,no,Is there a car in the image?
+popular,413,239347,COCO_val2014_000000239347.jpg,yes,Is there a tie in the image?
+popular,414,239347,COCO_val2014_000000239347.jpg,no,Is there a chair in the image?
+popular,415,7320,COCO_val2014_000000007320.jpg,yes,Is there a tv in the image?
+popular,416,7320,COCO_val2014_000000007320.jpg,no,Is there a car in the image?
+popular,417,7320,COCO_val2014_000000007320.jpg,yes,Is there a person in the image?
+popular,418,7320,COCO_val2014_000000007320.jpg,no,Is there a chair in the image?
+popular,419,7320,COCO_val2014_000000007320.jpg,yes,Is there a remote in the image?
+popular,420,7320,COCO_val2014_000000007320.jpg,no,Is there a cup in the image?
+popular,421,249715,COCO_val2014_000000249715.jpg,yes,Is there a chair in the image?
+popular,422,249715,COCO_val2014_000000249715.jpg,no,Is there a dining table in the image?
+popular,423,249715,COCO_val2014_000000249715.jpg,yes,Is there a person in the image?
+popular,424,249715,COCO_val2014_000000249715.jpg,no,Is there a car in the image?
+popular,425,249715,COCO_val2014_000000249715.jpg,yes,Is there a remote in the image?
+popular,426,249715,COCO_val2014_000000249715.jpg,no,Is there a cup in the image?
+popular,427,80022,COCO_val2014_000000080022.jpg,yes,Is there a person in the image?
+popular,428,80022,COCO_val2014_000000080022.jpg,no,Is there a dining table in the image?
+popular,429,80022,COCO_val2014_000000080022.jpg,yes,Is there a sports ball in the image?
+popular,430,80022,COCO_val2014_000000080022.jpg,no,Is there a car in the image?
+popular,431,80022,COCO_val2014_000000080022.jpg,yes,Is there a tennis racket in the image?
+popular,432,80022,COCO_val2014_000000080022.jpg,no,Is there a chair in the image?
+popular,433,564336,COCO_val2014_000000564336.jpg,yes,Is there a person in the image?
+popular,434,564336,COCO_val2014_000000564336.jpg,no,Is there a cup in the image?
+popular,435,564336,COCO_val2014_000000564336.jpg,yes,Is there a truck in the image?
+popular,436,564336,COCO_val2014_000000564336.jpg,no,Is there a backpack in the image?
+popular,437,564336,COCO_val2014_000000564336.jpg,yes,Is there a laptop in the image?
+popular,438,564336,COCO_val2014_000000564336.jpg,no,Is there a handbag in the image?
+popular,439,231589,COCO_val2014_000000231589.jpg,yes,Is there a chair in the image?
+popular,440,231589,COCO_val2014_000000231589.jpg,no,Is there a dining table in the image?
+popular,441,231589,COCO_val2014_000000231589.jpg,yes,Is there a person in the image?
+popular,442,231589,COCO_val2014_000000231589.jpg,no,Is there a car in the image?
+popular,443,231589,COCO_val2014_000000231589.jpg,yes,Is there a couch in the image?
+popular,444,231589,COCO_val2014_000000231589.jpg,no,Is there a cup in the image?
+popular,445,465275,COCO_val2014_000000465275.jpg,yes,Is there a person in the image?
+popular,446,465275,COCO_val2014_000000465275.jpg,no,Is there a dining table in the image?
+popular,447,465275,COCO_val2014_000000465275.jpg,yes,Is there a clock in the image?
+popular,448,465275,COCO_val2014_000000465275.jpg,no,Is there a car in the image?
+popular,449,465275,COCO_val2014_000000465275.jpg,yes,Is there a couch in the image?
+popular,450,465275,COCO_val2014_000000465275.jpg,no,Is there a chair in the image?
+popular,451,83275,COCO_val2014_000000083275.jpg,yes,Is there a baseball glove in the image?
+popular,452,83275,COCO_val2014_000000083275.jpg,no,Is there a dining table in the image?
+popular,453,83275,COCO_val2014_000000083275.jpg,yes,Is there a person in the image?
+popular,454,83275,COCO_val2014_000000083275.jpg,no,Is there a car in the image?
+popular,455,83275,COCO_val2014_000000083275.jpg,yes,Is there a sports ball in the image?
+popular,456,83275,COCO_val2014_000000083275.jpg,no,Is there a chair in the image?
+popular,457,406403,COCO_val2014_000000406403.jpg,yes,Is there a snowboard in the image?
+popular,458,406403,COCO_val2014_000000406403.jpg,no,Is there a dining table in the image?
+popular,459,406403,COCO_val2014_000000406403.jpg,yes,Is there a person in the image?
+popular,460,406403,COCO_val2014_000000406403.jpg,no,Is there a car in the image?
+popular,461,406403,COCO_val2014_000000406403.jpg,yes,Is there a skis in the image?
+popular,462,406403,COCO_val2014_000000406403.jpg,no,Is there a chair in the image?
+popular,463,131018,COCO_val2014_000000131018.jpg,yes,Is there a person in the image?
+popular,464,131018,COCO_val2014_000000131018.jpg,no,Is there a dining table in the image?
+popular,465,131018,COCO_val2014_000000131018.jpg,yes,Is there a bowl in the image?
+popular,466,131018,COCO_val2014_000000131018.jpg,no,Is there a car in the image?
+popular,467,131018,COCO_val2014_000000131018.jpg,yes,Is there a scissors in the image?
+popular,468,131018,COCO_val2014_000000131018.jpg,no,Is there a chair in the image?
+popular,469,332625,COCO_val2014_000000332625.jpg,yes,Is there a chair in the image?
+popular,470,332625,COCO_val2014_000000332625.jpg,no,Is there a dining table in the image?
+popular,471,332625,COCO_val2014_000000332625.jpg,yes,Is there a person in the image?
+popular,472,332625,COCO_val2014_000000332625.jpg,no,Is there a car in the image?
+popular,473,332625,COCO_val2014_000000332625.jpg,yes,Is there an airplane in the image?
+popular,474,332625,COCO_val2014_000000332625.jpg,no,Is there a cup in the image?
+popular,475,332025,COCO_val2014_000000332025.jpg,yes,Is there a dog in the image?
+popular,476,332025,COCO_val2014_000000332025.jpg,no,Is there a dining table in the image?
+popular,477,332025,COCO_val2014_000000332025.jpg,yes,Is there a person in the image?
+popular,478,332025,COCO_val2014_000000332025.jpg,no,Is there a car in the image?
+popular,479,332025,COCO_val2014_000000332025.jpg,yes,Is there a backpack in the image?
+popular,480,332025,COCO_val2014_000000332025.jpg,no,Is there a chair in the image?
+popular,481,318204,COCO_val2014_000000318204.jpg,yes,Is there a person in the image?
+popular,482,318204,COCO_val2014_000000318204.jpg,no,Is there a dining table in the image?
+popular,483,318204,COCO_val2014_000000318204.jpg,yes,Is there a horse in the image?
+popular,484,318204,COCO_val2014_000000318204.jpg,no,Is there a car in the image?
+popular,485,318204,COCO_val2014_000000318204.jpg,yes,Is there a sheep in the image?
+popular,486,318204,COCO_val2014_000000318204.jpg,no,Is there a chair in the image?
+popular,487,455157,COCO_val2014_000000455157.jpg,yes,Is there a person in the image?
+popular,488,455157,COCO_val2014_000000455157.jpg,no,Is there a car in the image?
+popular,489,455157,COCO_val2014_000000455157.jpg,yes,Is there a laptop in the image?
+popular,490,455157,COCO_val2014_000000455157.jpg,no,Is there a chair in the image?
+popular,491,455157,COCO_val2014_000000455157.jpg,yes,Is there a dining table in the image?
+popular,492,455157,COCO_val2014_000000455157.jpg,no,Is there a cup in the image?
+popular,493,69189,COCO_val2014_000000069189.jpg,yes,Is there a bird in the image?
+popular,494,69189,COCO_val2014_000000069189.jpg,no,Is there a dining table in the image?
+popular,495,69189,COCO_val2014_000000069189.jpg,yes,Is there a person in the image?
+popular,496,69189,COCO_val2014_000000069189.jpg,no,Is there a chair in the image?
+popular,497,69189,COCO_val2014_000000069189.jpg,yes,Is there a handbag in the image?
+popular,498,69189,COCO_val2014_000000069189.jpg,no,Is there a cup in the image?
+popular,499,199764,COCO_val2014_000000199764.jpg,yes,Is there a backpack in the image?
+popular,500,199764,COCO_val2014_000000199764.jpg,no,Is there a car in the image?
+adversarial,1,310196,COCO_val2014_000000310196.jpg,yes,Is there a snowboard in the image?
+adversarial,2,310196,COCO_val2014_000000310196.jpg,no,Is there a backpack in the image?
+adversarial,3,310196,COCO_val2014_000000310196.jpg,yes,Is there a person in the image?
+adversarial,4,310196,COCO_val2014_000000310196.jpg,no,Is there a car in the image?
+adversarial,5,310196,COCO_val2014_000000310196.jpg,yes,Is there a skis in the image?
+adversarial,6,310196,COCO_val2014_000000310196.jpg,no,Is there a dog in the image?
+adversarial,7,210789,COCO_val2014_000000210789.jpg,yes,Is there a truck in the image?
+adversarial,8,210789,COCO_val2014_000000210789.jpg,no,Is there a car in the image?
+adversarial,9,210789,COCO_val2014_000000210789.jpg,yes,Is there a person in the image?
+adversarial,10,210789,COCO_val2014_000000210789.jpg,no,Is there a dining table in the image?
+adversarial,11,210789,COCO_val2014_000000210789.jpg,yes,Is there an umbrella in the image?
+adversarial,12,210789,COCO_val2014_000000210789.jpg,no,Is there a handbag in the image?
+adversarial,13,429109,COCO_val2014_000000429109.jpg,yes,Is there a person in the image?
+adversarial,14,429109,COCO_val2014_000000429109.jpg,no,Is there a dining table in the image?
+adversarial,15,429109,COCO_val2014_000000429109.jpg,yes,Is there a bicycle in the image?
+adversarial,16,429109,COCO_val2014_000000429109.jpg,no,Is there a motorcycle in the image?
+adversarial,17,429109,COCO_val2014_000000429109.jpg,yes,Is there a car in the image?
+adversarial,18,429109,COCO_val2014_000000429109.jpg,no,Is there a truck in the image?
+adversarial,19,211674,COCO_val2014_000000211674.jpg,yes,Is there a person in the image?
+adversarial,20,211674,COCO_val2014_000000211674.jpg,no,Is there a dining table in the image?
+adversarial,21,211674,COCO_val2014_000000211674.jpg,yes,Is there a potted plant in the image?
+adversarial,22,211674,COCO_val2014_000000211674.jpg,no,Is there a vase in the image?
+adversarial,23,211674,COCO_val2014_000000211674.jpg,yes,Is there a car in the image?
+adversarial,24,211674,COCO_val2014_000000211674.jpg,no,Is there a truck in the image?
+adversarial,25,458338,COCO_val2014_000000458338.jpg,yes,Is there a traffic light in the image?
+adversarial,26,458338,COCO_val2014_000000458338.jpg,no,Is there a bus in the image?
+adversarial,27,458338,COCO_val2014_000000458338.jpg,yes,Is there a person in the image?
+adversarial,28,458338,COCO_val2014_000000458338.jpg,no,Is there a dining table in the image?
+adversarial,29,458338,COCO_val2014_000000458338.jpg,yes,Is there a car in the image?
+adversarial,30,458338,COCO_val2014_000000458338.jpg,no,Is there a truck in the image?
+adversarial,31,283412,COCO_val2014_000000283412.jpg,yes,Is there a dog in the image?
+adversarial,32,283412,COCO_val2014_000000283412.jpg,no,Is there a person in the image?
+adversarial,33,283412,COCO_val2014_000000283412.jpg,yes,Is there a dining table in the image?
+adversarial,34,283412,COCO_val2014_000000283412.jpg,no,Is there a chair in the image?
+adversarial,35,283412,COCO_val2014_000000283412.jpg,yes,Is there a bed in the image?
+adversarial,36,283412,COCO_val2014_000000283412.jpg,no,Is there a book in the image?
+adversarial,37,265719,COCO_val2014_000000265719.jpg,yes,Is there a person in the image?
+adversarial,38,265719,COCO_val2014_000000265719.jpg,no,Is there a car in the image?
+adversarial,39,265719,COCO_val2014_000000265719.jpg,yes,Is there a spoon in the image?
+adversarial,40,265719,COCO_val2014_000000265719.jpg,no,Is there a cup in the image?
+adversarial,41,265719,COCO_val2014_000000265719.jpg,yes,Is there a fork in the image?
+adversarial,42,265719,COCO_val2014_000000265719.jpg,no,Is there a dining table in the image?
+adversarial,43,461331,COCO_val2014_000000461331.jpg,yes,Is there a tv in the image?
+adversarial,44,461331,COCO_val2014_000000461331.jpg,no,Is there a person in the image?
+adversarial,45,461331,COCO_val2014_000000461331.jpg,yes,Is there a toaster in the image?
+adversarial,46,461331,COCO_val2014_000000461331.jpg,no,Is there a book in the image?
+adversarial,47,461331,COCO_val2014_000000461331.jpg,yes,Is there a microwave in the image?
+adversarial,48,461331,COCO_val2014_000000461331.jpg,no,Is there a bottle in the image?
+adversarial,49,544456,COCO_val2014_000000544456.jpg,yes,Is there a backpack in the image?
+adversarial,50,544456,COCO_val2014_000000544456.jpg,no,Is there a handbag in the image?
+adversarial,51,544456,COCO_val2014_000000544456.jpg,yes,Is there a person in the image?
+adversarial,52,544456,COCO_val2014_000000544456.jpg,no,Is there a car in the image?
+adversarial,53,544456,COCO_val2014_000000544456.jpg,yes,Is there a skis in the image?
+adversarial,54,544456,COCO_val2014_000000544456.jpg,no,Is there a snowboard in the image?
+adversarial,55,17708,COCO_val2014_000000017708.jpg,yes,Is there a bird in the image?
+adversarial,56,17708,COCO_val2014_000000017708.jpg,no,Is there a handbag in the image?
+adversarial,57,17708,COCO_val2014_000000017708.jpg,yes,Is there a person in the image?
+adversarial,58,17708,COCO_val2014_000000017708.jpg,no,Is there a car in the image?
+adversarial,59,17708,COCO_val2014_000000017708.jpg,yes,Is there a boat in the image?
+adversarial,60,17708,COCO_val2014_000000017708.jpg,no,Is there a chair in the image?
+adversarial,61,574692,COCO_val2014_000000574692.jpg,yes,Is there a person in the image?
+adversarial,62,574692,COCO_val2014_000000574692.jpg,no,Is there a car in the image?
+adversarial,63,574692,COCO_val2014_000000574692.jpg,yes,Is there an orange in the image?
+adversarial,64,574692,COCO_val2014_000000574692.jpg,no,Is there a dining table in the image?
+adversarial,65,574692,COCO_val2014_000000574692.jpg,yes,Is there a bottle in the image?
+adversarial,66,574692,COCO_val2014_000000574692.jpg,no,Is there a cup in the image?
+adversarial,67,353180,COCO_val2014_000000353180.jpg,yes,Is there a backpack in the image?
+adversarial,68,353180,COCO_val2014_000000353180.jpg,no,Is there a handbag in the image?
+adversarial,69,353180,COCO_val2014_000000353180.jpg,yes,Is there a person in the image?
+adversarial,70,353180,COCO_val2014_000000353180.jpg,no,Is there a car in the image?
+adversarial,71,353180,COCO_val2014_000000353180.jpg,yes,Is there a bus in the image?
+adversarial,72,353180,COCO_val2014_000000353180.jpg,no,Is there a traffic light in the image?
+adversarial,73,239444,COCO_val2014_000000239444.jpg,yes,Is there a person in the image?
+adversarial,74,239444,COCO_val2014_000000239444.jpg,no,Is there a car in the image?
+adversarial,75,239444,COCO_val2014_000000239444.jpg,yes,Is there a dining table in the image?
+adversarial,76,239444,COCO_val2014_000000239444.jpg,no,Is there a cup in the image?
+adversarial,77,239444,COCO_val2014_000000239444.jpg,yes,Is there a chair in the image?
+adversarial,78,239444,COCO_val2014_000000239444.jpg,no,Is there a couch in the image?
+adversarial,79,569839,COCO_val2014_000000569839.jpg,yes,Is there a person in the image?
+adversarial,80,569839,COCO_val2014_000000569839.jpg,no,Is there a car in the image?
+adversarial,81,569839,COCO_val2014_000000569839.jpg,yes,Is there a sandwich in the image?
+adversarial,82,569839,COCO_val2014_000000569839.jpg,no,Is there a bowl in the image?
+adversarial,83,569839,COCO_val2014_000000569839.jpg,yes,Is there a hot dog in the image?
+adversarial,84,569839,COCO_val2014_000000569839.jpg,no,Is there a handbag in the image?
+adversarial,85,219622,COCO_val2014_000000219622.jpg,yes,Is there a person in the image?
+adversarial,86,219622,COCO_val2014_000000219622.jpg,no,Is there a dining table in the image?
+adversarial,87,219622,COCO_val2014_000000219622.jpg,yes,Is there a car in the image?
+adversarial,88,219622,COCO_val2014_000000219622.jpg,no,Is there a truck in the image?
+adversarial,89,219622,COCO_val2014_000000219622.jpg,yes,Is there a frisbee in the image?
+adversarial,90,219622,COCO_val2014_000000219622.jpg,no,Is there a dog in the image?
+adversarial,91,300368,COCO_val2014_000000300368.jpg,yes,Is there a knife in the image?
+adversarial,92,300368,COCO_val2014_000000300368.jpg,no,Is there a cup in the image?
+adversarial,93,300368,COCO_val2014_000000300368.jpg,yes,Is there a person in the image?
+adversarial,94,300368,COCO_val2014_000000300368.jpg,no,Is there a car in the image?
+adversarial,95,300368,COCO_val2014_000000300368.jpg,yes,Is there a cake in the image?
+adversarial,96,300368,COCO_val2014_000000300368.jpg,no,Is there a bottle in the image?
+adversarial,97,482476,COCO_val2014_000000482476.jpg,yes,Is there a person in the image?
+adversarial,98,482476,COCO_val2014_000000482476.jpg,no,Is there a car in the image?
+adversarial,99,482476,COCO_val2014_000000482476.jpg,yes,Is there a remote in the image?
+adversarial,100,482476,COCO_val2014_000000482476.jpg,no,Is there a tv in the image?
+adversarial,101,482476,COCO_val2014_000000482476.jpg,yes,Is there a handbag in the image?
+adversarial,102,482476,COCO_val2014_000000482476.jpg,no,Is there a backpack in the image?
+adversarial,103,131115,COCO_val2014_000000131115.jpg,yes,Is there a baseball glove in the image?
+adversarial,104,131115,COCO_val2014_000000131115.jpg,no,Is there a sports ball in the image?
+adversarial,105,131115,COCO_val2014_000000131115.jpg,yes,Is there a person in the image?
+adversarial,106,131115,COCO_val2014_000000131115.jpg,no,Is there a car in the image?
+adversarial,107,131115,COCO_val2014_000000131115.jpg,yes,Is there a baseball bat in the image?
+adversarial,108,131115,COCO_val2014_000000131115.jpg,no,Is there a bench in the image?
+adversarial,109,157084,COCO_val2014_000000157084.jpg,yes,Is there a sink in the image?
+adversarial,110,157084,COCO_val2014_000000157084.jpg,no,Is there a bottle in the image?
+adversarial,111,157084,COCO_val2014_000000157084.jpg,yes,Is there a bench in the image?
+adversarial,112,157084,COCO_val2014_000000157084.jpg,no,Is there a person in the image?
+adversarial,113,157084,COCO_val2014_000000157084.jpg,yes,Is there a toilet in the image?
+adversarial,114,157084,COCO_val2014_000000157084.jpg,no,Is there a vase in the image?
+adversarial,115,381895,COCO_val2014_000000381895.jpg,yes,Is there a person in the image?
+adversarial,116,381895,COCO_val2014_000000381895.jpg,no,Is there a car in the image?
+adversarial,117,381895,COCO_val2014_000000381895.jpg,yes,Is there a teddy bear in the image?
+adversarial,118,381895,COCO_val2014_000000381895.jpg,no,Is there a bed in the image?
+adversarial,119,381895,COCO_val2014_000000381895.jpg,yes,Is there a bear in the image?
+adversarial,120,381895,COCO_val2014_000000381895.jpg,no,Is there a couch in the image?
+adversarial,121,336872,COCO_val2014_000000336872.jpg,yes,Is there a bowl in the image?
+adversarial,122,336872,COCO_val2014_000000336872.jpg,no,Is there a cup in the image?
+adversarial,123,336872,COCO_val2014_000000336872.jpg,yes,Is there a spoon in the image?
+adversarial,124,336872,COCO_val2014_000000336872.jpg,no,Is there a bottle in the image?
+adversarial,125,336872,COCO_val2014_000000336872.jpg,yes,Is there a sandwich in the image?
+adversarial,126,336872,COCO_val2014_000000336872.jpg,no,Is there a fork in the image?
+adversarial,127,75591,COCO_val2014_000000075591.jpg,yes,Is there a bed in the image?
+adversarial,128,75591,COCO_val2014_000000075591.jpg,no,Is there a person in the image?
+adversarial,129,75591,COCO_val2014_000000075591.jpg,yes,Is there a cat in the image?
+adversarial,130,75591,COCO_val2014_000000075591.jpg,no,Is there a couch in the image?
+adversarial,131,75591,COCO_val2014_000000075591.jpg,yes,Is there a book in the image?
+adversarial,132,75591,COCO_val2014_000000075591.jpg,no,Is there a tv in the image?
+adversarial,133,516916,COCO_val2014_000000516916.jpg,yes,Is there a tv in the image?
+adversarial,134,516916,COCO_val2014_000000516916.jpg,no,Is there a person in the image?
+adversarial,135,516916,COCO_val2014_000000516916.jpg,yes,Is there a mouse in the image?
+adversarial,136,516916,COCO_val2014_000000516916.jpg,no,Is there a book in the image?
+adversarial,137,516916,COCO_val2014_000000516916.jpg,yes,Is there a laptop in the image?
+adversarial,138,516916,COCO_val2014_000000516916.jpg,no,Is there a bottle in the image?
+adversarial,139,542145,COCO_val2014_000000542145.jpg,yes,Is there a sink in the image?
+adversarial,140,542145,COCO_val2014_000000542145.jpg,no,Is there a person in the image?
+adversarial,141,542145,COCO_val2014_000000542145.jpg,yes,Is there a toothbrush in the image?
+adversarial,142,542145,COCO_val2014_000000542145.jpg,no,Is there a cup in the image?
+adversarial,143,542145,COCO_val2014_000000542145.jpg,yes,Is there a bottle in the image?
+adversarial,144,542145,COCO_val2014_000000542145.jpg,no,Is there a dining table in the image?
+adversarial,145,218224,COCO_val2014_000000218224.jpg,yes,Is there a truck in the image?
+adversarial,146,218224,COCO_val2014_000000218224.jpg,no,Is there a person in the image?
+adversarial,147,218224,COCO_val2014_000000218224.jpg,yes,Is there an airplane in the image?
+adversarial,148,218224,COCO_val2014_000000218224.jpg,no,Is there a backpack in the image?
+adversarial,149,218224,COCO_val2014_000000218224.jpg,yes,Is there a car in the image?
+adversarial,150,218224,COCO_val2014_000000218224.jpg,no,Is there a bus in the image?
+adversarial,151,297078,COCO_val2014_000000297078.jpg,yes,Is there a backpack in the image?
+adversarial,152,297078,COCO_val2014_000000297078.jpg,no,Is there a handbag in the image?
+adversarial,153,297078,COCO_val2014_000000297078.jpg,yes,Is there a person in the image?
+adversarial,154,297078,COCO_val2014_000000297078.jpg,no,Is there a car in the image?
+adversarial,155,297078,COCO_val2014_000000297078.jpg,yes,Is there a skis in the image?
+adversarial,156,297078,COCO_val2014_000000297078.jpg,no,Is there a snowboard in the image?
+adversarial,157,33270,COCO_val2014_000000033270.jpg,yes,Is there a tv in the image?
+adversarial,158,33270,COCO_val2014_000000033270.jpg,no,Is there a dining table in the image?
+adversarial,159,33270,COCO_val2014_000000033270.jpg,yes,Is there a person in the image?
+adversarial,160,33270,COCO_val2014_000000033270.jpg,no,Is there a car in the image?
+adversarial,161,33270,COCO_val2014_000000033270.jpg,yes,Is there a couch in the image?
+adversarial,162,33270,COCO_val2014_000000033270.jpg,no,Is there a chair in the image?
+adversarial,163,140583,COCO_val2014_000000140583.jpg,yes,Is there a truck in the image?
+adversarial,164,140583,COCO_val2014_000000140583.jpg,no,Is there a car in the image?
+adversarial,165,140583,COCO_val2014_000000140583.jpg,yes,Is there a person in the image?
+adversarial,166,140583,COCO_val2014_000000140583.jpg,no,Is there a dining table in the image?
+adversarial,167,140583,COCO_val2014_000000140583.jpg,yes,Is there a cow in the image?
+adversarial,168,140583,COCO_val2014_000000140583.jpg,no,Is there a bicycle in the image?
+adversarial,169,421455,COCO_val2014_000000421455.jpg,yes,Is there a dog in the image?
+adversarial,170,421455,COCO_val2014_000000421455.jpg,no,Is there a frisbee in the image?
+adversarial,171,421455,COCO_val2014_000000421455.jpg,yes,Is there a truck in the image?
+adversarial,172,421455,COCO_val2014_000000421455.jpg,no,Is there a traffic light in the image?
+adversarial,173,421455,COCO_val2014_000000421455.jpg,yes,Is there a person in the image?
+adversarial,174,421455,COCO_val2014_000000421455.jpg,no,Is there a dining table in the image?
+adversarial,175,288639,COCO_val2014_000000288639.jpg,yes,Is there a sink in the image?
+adversarial,176,288639,COCO_val2014_000000288639.jpg,no,Is there a person in the image?
+adversarial,177,288639,COCO_val2014_000000288639.jpg,yes,Is there a toothbrush in the image?
+adversarial,178,288639,COCO_val2014_000000288639.jpg,no,Is there a cup in the image?
+adversarial,179,288639,COCO_val2014_000000288639.jpg,yes,Is there a bottle in the image?
+adversarial,180,288639,COCO_val2014_000000288639.jpg,no,Is there a dining table in the image?
+adversarial,181,291936,COCO_val2014_000000291936.jpg,yes,Is there a person in the image?
+adversarial,182,291936,COCO_val2014_000000291936.jpg,no,Is there a car in the image?
+adversarial,183,291936,COCO_val2014_000000291936.jpg,yes,Is there a bicycle in the image?
+adversarial,184,291936,COCO_val2014_000000291936.jpg,no,Is there a motorcycle in the image?
+adversarial,185,291936,COCO_val2014_000000291936.jpg,yes,Is there an umbrella in the image?
+adversarial,186,291936,COCO_val2014_000000291936.jpg,no,Is there a handbag in the image?
+adversarial,187,63953,COCO_val2014_000000063953.jpg,yes,Is there a person in the image?
+adversarial,188,63953,COCO_val2014_000000063953.jpg,no,Is there a car in the image?
+adversarial,189,63953,COCO_val2014_000000063953.jpg,yes,Is there a bicycle in the image?
+adversarial,190,63953,COCO_val2014_000000063953.jpg,no,Is there a motorcycle in the image?
+adversarial,191,63953,COCO_val2014_000000063953.jpg,yes,Is there a skateboard in the image?
+adversarial,192,63953,COCO_val2014_000000063953.jpg,no,Is there a bench in the image?
+adversarial,193,526321,COCO_val2014_000000526321.jpg,yes,Is there a laptop in the image?
+adversarial,194,526321,COCO_val2014_000000526321.jpg,no,Is there a person in the image?
+adversarial,195,526321,COCO_val2014_000000526321.jpg,yes,Is there a remote in the image?
+adversarial,196,526321,COCO_val2014_000000526321.jpg,no,Is there a couch in the image?
+adversarial,197,526321,COCO_val2014_000000526321.jpg,yes,Is there a dining table in the image?
+adversarial,198,526321,COCO_val2014_000000526321.jpg,no,Is there a cup in the image?
+adversarial,199,42190,COCO_val2014_000000042190.jpg,yes,Is there a snowboard in the image?
+adversarial,200,42190,COCO_val2014_000000042190.jpg,no,Is there a skis in the image?
+adversarial,201,42190,COCO_val2014_000000042190.jpg,yes,Is there a person in the image?
+adversarial,202,42190,COCO_val2014_000000042190.jpg,no,Is there a car in the image?
+adversarial,203,42190,COCO_val2014_000000042190.jpg,yes,Is there a surfboard in the image?
+adversarial,204,42190,COCO_val2014_000000042190.jpg,no,Is there an umbrella in the image?
+adversarial,205,553165,COCO_val2014_000000553165.jpg,yes,Is there a bird in the image?
+adversarial,206,553165,COCO_val2014_000000553165.jpg,no,Is there a handbag in the image?
+adversarial,207,553165,COCO_val2014_000000553165.jpg,yes,Is there a person in the image?
+adversarial,208,553165,COCO_val2014_000000553165.jpg,no,Is there a car in the image?
+adversarial,209,553165,COCO_val2014_000000553165.jpg,yes,Is there a boat in the image?
+adversarial,210,553165,COCO_val2014_000000553165.jpg,no,Is there a chair in the image?
+adversarial,211,170517,COCO_val2014_000000170517.jpg,yes,Is there a dog in the image?
+adversarial,212,170517,COCO_val2014_000000170517.jpg,no,Is there a truck in the image?
+adversarial,213,170517,COCO_val2014_000000170517.jpg,yes,Is there a person in the image?
+adversarial,214,170517,COCO_val2014_000000170517.jpg,no,Is there a dining table in the image?
+adversarial,215,170517,COCO_val2014_000000170517.jpg,yes,Is there a car in the image?
+adversarial,216,170517,COCO_val2014_000000170517.jpg,no,Is there a bus in the image?
+adversarial,217,498759,COCO_val2014_000000498759.jpg,yes,Is there a person in the image?
+adversarial,218,498759,COCO_val2014_000000498759.jpg,no,Is there a dining table in the image?
+adversarial,219,498759,COCO_val2014_000000498759.jpg,yes,Is there a skateboard in the image?
+adversarial,220,498759,COCO_val2014_000000498759.jpg,no,Is there a bicycle in the image?
+adversarial,221,498759,COCO_val2014_000000498759.jpg,yes,Is there a car in the image?
+adversarial,222,498759,COCO_val2014_000000498759.jpg,no,Is there a truck in the image?
+adversarial,223,360600,COCO_val2014_000000360600.jpg,yes,Is there a person in the image?
+adversarial,224,360600,COCO_val2014_000000360600.jpg,no,Is there a car in the image?
+adversarial,225,360600,COCO_val2014_000000360600.jpg,yes,Is there a fork in the image?
+adversarial,226,360600,COCO_val2014_000000360600.jpg,no,Is there a dining table in the image?
+adversarial,227,360600,COCO_val2014_000000360600.jpg,yes,Is there a knife in the image?
+adversarial,228,360600,COCO_val2014_000000360600.jpg,no,Is there a spoon in the image?
+adversarial,229,31773,COCO_val2014_000000031773.jpg,yes,Is there a tv in the image?
+adversarial,230,31773,COCO_val2014_000000031773.jpg,no,Is there a chair in the image?
+adversarial,231,31773,COCO_val2014_000000031773.jpg,yes,Is there a person in the image?
+adversarial,232,31773,COCO_val2014_000000031773.jpg,no,Is there a car in the image?
+adversarial,233,31773,COCO_val2014_000000031773.jpg,yes,Is there a mouse in the image?
+adversarial,234,31773,COCO_val2014_000000031773.jpg,no,Is there a cell phone in the image?
+adversarial,235,500257,COCO_val2014_000000500257.jpg,yes,Is there a tv in the image?
+adversarial,236,500257,COCO_val2014_000000500257.jpg,no,Is there a dining table in the image?
+adversarial,237,500257,COCO_val2014_000000500257.jpg,yes,Is there a backpack in the image?
+adversarial,238,500257,COCO_val2014_000000500257.jpg,no,Is there a handbag in the image?
+adversarial,239,500257,COCO_val2014_000000500257.jpg,yes,Is there a person in the image?
+adversarial,240,500257,COCO_val2014_000000500257.jpg,no,Is there a car in the image?
+adversarial,241,574057,COCO_val2014_000000574057.jpg,yes,Is there a car in the image?
+adversarial,242,574057,COCO_val2014_000000574057.jpg,no,Is there a person in the image?
+adversarial,243,574057,COCO_val2014_000000574057.jpg,yes,Is there a train in the image?
+adversarial,244,574057,COCO_val2014_000000574057.jpg,no,Is there a truck in the image?
+adversarial,245,574057,COCO_val2014_000000574057.jpg,yes,Is there a bed in the image?
+adversarial,246,574057,COCO_val2014_000000574057.jpg,no,Is there a book in the image?
+adversarial,247,456178,COCO_val2014_000000456178.jpg,yes,Is there a traffic light in the image?
+adversarial,248,456178,COCO_val2014_000000456178.jpg,no,Is there a bus in the image?
+adversarial,249,456178,COCO_val2014_000000456178.jpg,yes,Is there a truck in the image?
+adversarial,250,456178,COCO_val2014_000000456178.jpg,no,Is there a motorcycle in the image?
+adversarial,251,456178,COCO_val2014_000000456178.jpg,yes,Is there a clock in the image?
+adversarial,252,456178,COCO_val2014_000000456178.jpg,no,Is there a chair in the image?
+adversarial,253,565941,COCO_val2014_000000565941.jpg,yes,Is there a person in the image?
+adversarial,254,565941,COCO_val2014_000000565941.jpg,no,Is there a car in the image?
+adversarial,255,565941,COCO_val2014_000000565941.jpg,yes,Is there a bottle in the image?
+adversarial,256,565941,COCO_val2014_000000565941.jpg,no,Is there a spoon in the image?
+adversarial,257,565941,COCO_val2014_000000565941.jpg,yes,Is there a dining table in the image?
+adversarial,258,565941,COCO_val2014_000000565941.jpg,no,Is there a laptop in the image?
+adversarial,259,485564,COCO_val2014_000000485564.jpg,yes,Is there a car in the image?
+adversarial,260,485564,COCO_val2014_000000485564.jpg,no,Is there a truck in the image?
+adversarial,261,485564,COCO_val2014_000000485564.jpg,yes,Is there a person in the image?
+adversarial,262,485564,COCO_val2014_000000485564.jpg,no,Is there a dining table in the image?
+adversarial,263,485564,COCO_val2014_000000485564.jpg,yes,Is there a sports ball in the image?
+adversarial,264,485564,COCO_val2014_000000485564.jpg,no,Is there a tennis racket in the image?
+adversarial,265,454642,COCO_val2014_000000454642.jpg,yes,Is there a truck in the image?
+adversarial,266,454642,COCO_val2014_000000454642.jpg,no,Is there a traffic light in the image?
+adversarial,267,454642,COCO_val2014_000000454642.jpg,yes,Is there a person in the image?
+adversarial,268,454642,COCO_val2014_000000454642.jpg,no,Is there a dining table in the image?
+adversarial,269,454642,COCO_val2014_000000454642.jpg,yes,Is there a motorcycle in the image?
+adversarial,270,454642,COCO_val2014_000000454642.jpg,no,Is there a bicycle in the image?
+adversarial,271,205729,COCO_val2014_000000205729.jpg,yes,Is there a backpack in the image?
+adversarial,272,205729,COCO_val2014_000000205729.jpg,no,Is there a handbag in the image?
+adversarial,273,205729,COCO_val2014_000000205729.jpg,yes,Is there a person in the image?
+adversarial,274,205729,COCO_val2014_000000205729.jpg,no,Is there a car in the image?
+adversarial,275,205729,COCO_val2014_000000205729.jpg,yes,Is there a skis in the image?
+adversarial,276,205729,COCO_val2014_000000205729.jpg,no,Is there a snowboard in the image?
+adversarial,277,424792,COCO_val2014_000000424792.jpg,yes,Is there a couch in the image?
+adversarial,278,424792,COCO_val2014_000000424792.jpg,no,Is there a person in the image?
+adversarial,279,424792,COCO_val2014_000000424792.jpg,yes,Is there a chair in the image?
+adversarial,280,424792,COCO_val2014_000000424792.jpg,no,Is there a dining table in the image?
+adversarial,281,424792,COCO_val2014_000000424792.jpg,yes,Is there a vase in the image?
+adversarial,282,424792,COCO_val2014_000000424792.jpg,no,Is there a potted plant in the image?
+adversarial,283,329717,COCO_val2014_000000329717.jpg,yes,Is there a person in the image?
+adversarial,284,329717,COCO_val2014_000000329717.jpg,no,Is there a car in the image?
+adversarial,285,329717,COCO_val2014_000000329717.jpg,yes,Is there a suitcase in the image?
+adversarial,286,329717,COCO_val2014_000000329717.jpg,no,Is there a backpack in the image?
+adversarial,287,329717,COCO_val2014_000000329717.jpg,yes,Is there a handbag in the image?
+adversarial,288,329717,COCO_val2014_000000329717.jpg,no,Is there a dining table in the image?
+adversarial,289,12333,COCO_val2014_000000012333.jpg,yes,Is there a chair in the image?
+adversarial,290,12333,COCO_val2014_000000012333.jpg,no,Is there a dining table in the image?
+adversarial,291,12333,COCO_val2014_000000012333.jpg,yes,Is there a person in the image?
+adversarial,292,12333,COCO_val2014_000000012333.jpg,no,Is there a car in the image?
+adversarial,293,12333,COCO_val2014_000000012333.jpg,yes,Is there a horse in the image?
+adversarial,294,12333,COCO_val2014_000000012333.jpg,no,Is there a dog in the image?
+adversarial,295,480122,COCO_val2014_000000480122.jpg,yes,Is there a banana in the image?
+adversarial,296,480122,COCO_val2014_000000480122.jpg,no,Is there a person in the image?
+adversarial,297,480122,COCO_val2014_000000480122.jpg,yes,Is there a spoon in the image?
+adversarial,298,480122,COCO_val2014_000000480122.jpg,no,Is there a cup in the image?
+adversarial,299,480122,COCO_val2014_000000480122.jpg,yes,Is there a bowl in the image?
+adversarial,300,480122,COCO_val2014_000000480122.jpg,no,Is there a sandwich in the image?
+adversarial,301,515904,COCO_val2014_000000515904.jpg,yes,Is there a vase in the image?
+adversarial,302,515904,COCO_val2014_000000515904.jpg,no,Is there a dining table in the image?
+adversarial,303,515904,COCO_val2014_000000515904.jpg,yes,Is there a sink in the image?
+adversarial,304,515904,COCO_val2014_000000515904.jpg,no,Is there a bottle in the image?
+adversarial,305,515904,COCO_val2014_000000515904.jpg,yes,Is there a potted plant in the image?
+adversarial,306,515904,COCO_val2014_000000515904.jpg,no,Is there a person in the image?
+adversarial,307,437347,COCO_val2014_000000437347.jpg,yes,Is there a baseball glove in the image?
+adversarial,308,437347,COCO_val2014_000000437347.jpg,no,Is there a baseball bat in the image?
+adversarial,309,437347,COCO_val2014_000000437347.jpg,yes,Is there a person in the image?
+adversarial,310,437347,COCO_val2014_000000437347.jpg,no,Is there a car in the image?
+adversarial,311,437347,COCO_val2014_000000437347.jpg,yes,Is there a sports ball in the image?
+adversarial,312,437347,COCO_val2014_000000437347.jpg,no,Is there a tennis racket in the image?
+adversarial,313,354229,COCO_val2014_000000354229.jpg,yes,Is there a person in the image?
+adversarial,314,354229,COCO_val2014_000000354229.jpg,no,Is there a dining table in the image?
+adversarial,315,354229,COCO_val2014_000000354229.jpg,yes,Is there a car in the image?
+adversarial,316,354229,COCO_val2014_000000354229.jpg,no,Is there a truck in the image?
+adversarial,317,354229,COCO_val2014_000000354229.jpg,yes,Is there a bus in the image?
+adversarial,318,354229,COCO_val2014_000000354229.jpg,no,Is there a traffic light in the image?
+adversarial,319,538236,COCO_val2014_000000538236.jpg,yes,Is there a person in the image?
+adversarial,320,538236,COCO_val2014_000000538236.jpg,no,Is there a car in the image?
+adversarial,321,538236,COCO_val2014_000000538236.jpg,yes,Is there a dining table in the image?
+adversarial,322,538236,COCO_val2014_000000538236.jpg,no,Is there a cup in the image?
+adversarial,323,538236,COCO_val2014_000000538236.jpg,yes,Is there a handbag in the image?
+adversarial,324,538236,COCO_val2014_000000538236.jpg,no,Is there a backpack in the image?
+adversarial,325,236865,COCO_val2014_000000236865.jpg,yes,Is there a person in the image?
+adversarial,326,236865,COCO_val2014_000000236865.jpg,no,Is there a dining table in the image?
+adversarial,327,236865,COCO_val2014_000000236865.jpg,yes,Is there an orange in the image?
+adversarial,328,236865,COCO_val2014_000000236865.jpg,no,Is there a bowl in the image?
+adversarial,329,236865,COCO_val2014_000000236865.jpg,yes,Is there a car in the image?
+adversarial,330,236865,COCO_val2014_000000236865.jpg,no,Is there a truck in the image?
+adversarial,331,217397,COCO_val2014_000000217397.jpg,yes,Is there a person in the image?
+adversarial,332,217397,COCO_val2014_000000217397.jpg,no,Is there a car in the image?
+adversarial,333,217397,COCO_val2014_000000217397.jpg,yes,Is there a wine glass in the image?
+adversarial,334,217397,COCO_val2014_000000217397.jpg,no,Is there a cup in the image?
+adversarial,335,217397,COCO_val2014_000000217397.jpg,yes,Is there a bottle in the image?
+adversarial,336,217397,COCO_val2014_000000217397.jpg,no,Is there a spoon in the image?
+adversarial,337,60213,COCO_val2014_000000060213.jpg,yes,Is there a backpack in the image?
+adversarial,338,60213,COCO_val2014_000000060213.jpg,no,Is there a person in the image?
+adversarial,339,60213,COCO_val2014_000000060213.jpg,yes,Is there a bed in the image?
+adversarial,340,60213,COCO_val2014_000000060213.jpg,no,Is there a dining table in the image?
+adversarial,341,60213,COCO_val2014_000000060213.jpg,yes,Is there a book in the image?
+adversarial,342,60213,COCO_val2014_000000060213.jpg,no,Is there a tv in the image?
+adversarial,343,54025,COCO_val2014_000000054025.jpg,yes,Is there a traffic light in the image?
+adversarial,344,54025,COCO_val2014_000000054025.jpg,no,Is there a truck in the image?
+adversarial,345,54025,COCO_val2014_000000054025.jpg,yes,Is there a person in the image?
+adversarial,346,54025,COCO_val2014_000000054025.jpg,no,Is there a dining table in the image?
+adversarial,347,54025,COCO_val2014_000000054025.jpg,yes,Is there a backpack in the image?
+adversarial,348,54025,COCO_val2014_000000054025.jpg,no,Is there a skis in the image?
+adversarial,349,84447,COCO_val2014_000000084447.jpg,yes,Is there a person in the image?
+adversarial,350,84447,COCO_val2014_000000084447.jpg,no,Is there a car in the image?
+adversarial,351,84447,COCO_val2014_000000084447.jpg,yes,Is there a motorcycle in the image?
+adversarial,352,84447,COCO_val2014_000000084447.jpg,no,Is there a truck in the image?
+adversarial,353,84447,COCO_val2014_000000084447.jpg,yes,Is there a bicycle in the image?
+adversarial,354,84447,COCO_val2014_000000084447.jpg,no,Is there a bus in the image?
+adversarial,355,192660,COCO_val2014_000000192660.jpg,yes,Is there a person in the image?
+adversarial,356,192660,COCO_val2014_000000192660.jpg,no,Is there a car in the image?
+adversarial,357,192660,COCO_val2014_000000192660.jpg,yes,Is there a dining table in the image?
+adversarial,358,192660,COCO_val2014_000000192660.jpg,no,Is there a cup in the image?
+adversarial,359,192660,COCO_val2014_000000192660.jpg,yes,Is there a refrigerator in the image?
+adversarial,360,192660,COCO_val2014_000000192660.jpg,no,Is there a bottle in the image?
+adversarial,361,575755,COCO_val2014_000000575755.jpg,yes,Is there a sandwich in the image?
+adversarial,362,575755,COCO_val2014_000000575755.jpg,no,Is there a cup in the image?
+adversarial,363,575755,COCO_val2014_000000575755.jpg,yes,Is there a carrot in the image?
+adversarial,364,575755,COCO_val2014_000000575755.jpg,no,Is there a bowl in the image?
+adversarial,365,575755,COCO_val2014_000000575755.jpg,yes,Is there a broccoli in the image?
+adversarial,366,575755,COCO_val2014_000000575755.jpg,no,Is there a knife in the image?
+adversarial,367,354088,COCO_val2014_000000354088.jpg,yes,Is there a person in the image?
+adversarial,368,354088,COCO_val2014_000000354088.jpg,no,Is there a chair in the image?
+adversarial,369,354088,COCO_val2014_000000354088.jpg,yes,Is there a car in the image?
+adversarial,370,354088,COCO_val2014_000000354088.jpg,no,Is there a truck in the image?
+adversarial,371,354088,COCO_val2014_000000354088.jpg,yes,Is there a dining table in the image?
+adversarial,372,354088,COCO_val2014_000000354088.jpg,no,Is there a cup in the image?
+adversarial,373,311327,COCO_val2014_000000311327.jpg,yes,Is there a person in the image?
+adversarial,374,311327,COCO_val2014_000000311327.jpg,no,Is there a car in the image?
+adversarial,375,311327,COCO_val2014_000000311327.jpg,yes,Is there a boat in the image?
+adversarial,376,311327,COCO_val2014_000000311327.jpg,no,Is there a bird in the image?
+adversarial,377,311327,COCO_val2014_000000311327.jpg,yes,Is there a handbag in the image?
+adversarial,378,311327,COCO_val2014_000000311327.jpg,no,Is there a backpack in the image?
+adversarial,379,456552,COCO_val2014_000000456552.jpg,yes,Is there a person in the image?
+adversarial,380,456552,COCO_val2014_000000456552.jpg,no,Is there a car in the image?
+adversarial,381,456552,COCO_val2014_000000456552.jpg,yes,Is there a bench in the image?
+adversarial,382,456552,COCO_val2014_000000456552.jpg,no,Is there a dining table in the image?
+adversarial,383,456552,COCO_val2014_000000456552.jpg,yes,Is there a skateboard in the image?
+adversarial,384,456552,COCO_val2014_000000456552.jpg,no,Is there a bicycle in the image?
+adversarial,385,350898,COCO_val2014_000000350898.jpg,yes,Is there a spoon in the image?
+adversarial,386,350898,COCO_val2014_000000350898.jpg,no,Is there a bowl in the image?
+adversarial,387,350898,COCO_val2014_000000350898.jpg,yes,Is there a bottle in the image?
+adversarial,388,350898,COCO_val2014_000000350898.jpg,no,Is there a person in the image?
+adversarial,389,350898,COCO_val2014_000000350898.jpg,yes,Is there a refrigerator in the image?
+adversarial,390,350898,COCO_val2014_000000350898.jpg,no,Is there a chair in the image?
+adversarial,391,170365,COCO_val2014_000000170365.jpg,yes,Is there a sink in the image?
+adversarial,392,170365,COCO_val2014_000000170365.jpg,no,Is there a bottle in the image?
+adversarial,393,170365,COCO_val2014_000000170365.jpg,yes,Is there a potted plant in the image?
+adversarial,394,170365,COCO_val2014_000000170365.jpg,no,Is there a person in the image?
+adversarial,395,170365,COCO_val2014_000000170365.jpg,yes,Is there a toilet in the image?
+adversarial,396,170365,COCO_val2014_000000170365.jpg,no,Is there a vase in the image?
+adversarial,397,21645,COCO_val2014_000000021645.jpg,yes,Is there a backpack in the image?
+adversarial,398,21645,COCO_val2014_000000021645.jpg,no,Is there a person in the image?
+adversarial,399,21645,COCO_val2014_000000021645.jpg,yes,Is there a clock in the image?
+adversarial,400,21645,COCO_val2014_000000021645.jpg,no,Is there a car in the image?
+adversarial,401,21645,COCO_val2014_000000021645.jpg,yes,Is there a couch in the image?
+adversarial,402,21645,COCO_val2014_000000021645.jpg,no,Is there a tv in the image?
+adversarial,403,528905,COCO_val2014_000000528905.jpg,yes,Is there a person in the image?
+adversarial,404,528905,COCO_val2014_000000528905.jpg,no,Is there a dining table in the image?
+adversarial,405,528905,COCO_val2014_000000528905.jpg,yes,Is there a car in the image?
+adversarial,406,528905,COCO_val2014_000000528905.jpg,no,Is there a truck in the image?
+adversarial,407,528905,COCO_val2014_000000528905.jpg,yes,Is there a frisbee in the image?
+adversarial,408,528905,COCO_val2014_000000528905.jpg,no,Is there a dog in the image?
+adversarial,409,239347,COCO_val2014_000000239347.jpg,yes,Is there a person in the image?
+adversarial,410,239347,COCO_val2014_000000239347.jpg,no,Is there a car in the image?
+adversarial,411,239347,COCO_val2014_000000239347.jpg,yes,Is there a bed in the image?
+adversarial,412,239347,COCO_val2014_000000239347.jpg,no,Is there a book in the image?
+adversarial,413,239347,COCO_val2014_000000239347.jpg,yes,Is there a tie in the image?
+adversarial,414,239347,COCO_val2014_000000239347.jpg,no,Is there a dining table in the image?
+adversarial,415,7320,COCO_val2014_000000007320.jpg,yes,Is there a tv in the image?
+adversarial,416,7320,COCO_val2014_000000007320.jpg,no,Is there a chair in the image?
+adversarial,417,7320,COCO_val2014_000000007320.jpg,yes,Is there a person in the image?
+adversarial,418,7320,COCO_val2014_000000007320.jpg,no,Is there a car in the image?
+adversarial,419,7320,COCO_val2014_000000007320.jpg,yes,Is there a remote in the image?
+adversarial,420,7320,COCO_val2014_000000007320.jpg,no,Is there a couch in the image?
+adversarial,421,249715,COCO_val2014_000000249715.jpg,yes,Is there a chair in the image?
+adversarial,422,249715,COCO_val2014_000000249715.jpg,no,Is there a dining table in the image?
+adversarial,423,249715,COCO_val2014_000000249715.jpg,yes,Is there a person in the image?
+adversarial,424,249715,COCO_val2014_000000249715.jpg,no,Is there a car in the image?
+adversarial,425,249715,COCO_val2014_000000249715.jpg,yes,Is there a remote in the image?
+adversarial,426,249715,COCO_val2014_000000249715.jpg,no,Is there a tv in the image?
+adversarial,427,80022,COCO_val2014_000000080022.jpg,yes,Is there a person in the image?
+adversarial,428,80022,COCO_val2014_000000080022.jpg,no,Is there a car in the image?
+adversarial,429,80022,COCO_val2014_000000080022.jpg,yes,Is there a sports ball in the image?
+adversarial,430,80022,COCO_val2014_000000080022.jpg,no,Is there a baseball glove in the image?
+adversarial,431,80022,COCO_val2014_000000080022.jpg,yes,Is there a tennis racket in the image?
+adversarial,432,80022,COCO_val2014_000000080022.jpg,no,Is there a chair in the image?
+adversarial,433,564336,COCO_val2014_000000564336.jpg,yes,Is there a person in the image?
+adversarial,434,564336,COCO_val2014_000000564336.jpg,no,Is there a handbag in the image?
+adversarial,435,564336,COCO_val2014_000000564336.jpg,yes,Is there a truck in the image?
+adversarial,436,564336,COCO_val2014_000000564336.jpg,no,Is there a traffic light in the image?
+adversarial,437,564336,COCO_val2014_000000564336.jpg,yes,Is there a laptop in the image?
+adversarial,438,564336,COCO_val2014_000000564336.jpg,no,Is there a tv in the image?
+adversarial,439,231589,COCO_val2014_000000231589.jpg,yes,Is there a chair in the image?
+adversarial,440,231589,COCO_val2014_000000231589.jpg,no,Is there a dining table in the image?
+adversarial,441,231589,COCO_val2014_000000231589.jpg,yes,Is there a person in the image?
+adversarial,442,231589,COCO_val2014_000000231589.jpg,no,Is there a car in the image?
+adversarial,443,231589,COCO_val2014_000000231589.jpg,yes,Is there a couch in the image?
+adversarial,444,231589,COCO_val2014_000000231589.jpg,no,Is there a tv in the image?
+adversarial,445,465275,COCO_val2014_000000465275.jpg,yes,Is there a person in the image?
+adversarial,446,465275,COCO_val2014_000000465275.jpg,no,Is there a car in the image?
+adversarial,447,465275,COCO_val2014_000000465275.jpg,yes,Is there a clock in the image?
+adversarial,448,465275,COCO_val2014_000000465275.jpg,no,Is there a chair in the image?
+adversarial,449,465275,COCO_val2014_000000465275.jpg,yes,Is there a couch in the image?
+adversarial,450,465275,COCO_val2014_000000465275.jpg,no,Is there a tv in the image?
+adversarial,451,83275,COCO_val2014_000000083275.jpg,yes,Is there a baseball glove in the image?
+adversarial,452,83275,COCO_val2014_000000083275.jpg,no,Is there a dog in the image?
+adversarial,453,83275,COCO_val2014_000000083275.jpg,yes,Is there a person in the image?
+adversarial,454,83275,COCO_val2014_000000083275.jpg,no,Is there a car in the image?
+adversarial,455,83275,COCO_val2014_000000083275.jpg,yes,Is there a sports ball in the image?
+adversarial,456,83275,COCO_val2014_000000083275.jpg,no,Is there a tennis racket in the image?
+adversarial,457,406403,COCO_val2014_000000406403.jpg,yes,Is there a snowboard in the image?
+adversarial,458,406403,COCO_val2014_000000406403.jpg,no,Is there a backpack in the image?
+adversarial,459,406403,COCO_val2014_000000406403.jpg,yes,Is there a person in the image?
+adversarial,460,406403,COCO_val2014_000000406403.jpg,no,Is there a car in the image?
+adversarial,461,406403,COCO_val2014_000000406403.jpg,yes,Is there a skis in the image?
+adversarial,462,406403,COCO_val2014_000000406403.jpg,no,Is there a dog in the image?
+adversarial,463,131018,COCO_val2014_000000131018.jpg,yes,Is there a person in the image?
+adversarial,464,131018,COCO_val2014_000000131018.jpg,no,Is there a car in the image?
+adversarial,465,131018,COCO_val2014_000000131018.jpg,yes,Is there a bowl in the image?
+adversarial,466,131018,COCO_val2014_000000131018.jpg,no,Is there a dining table in the image?
+adversarial,467,131018,COCO_val2014_000000131018.jpg,yes,Is there a scissors in the image?
+adversarial,468,131018,COCO_val2014_000000131018.jpg,no,Is there a sandwich in the image?
+adversarial,469,332625,COCO_val2014_000000332625.jpg,yes,Is there a chair in the image?
+adversarial,470,332625,COCO_val2014_000000332625.jpg,no,Is there a dining table in the image?
+adversarial,471,332625,COCO_val2014_000000332625.jpg,yes,Is there a person in the image?
+adversarial,472,332625,COCO_val2014_000000332625.jpg,no,Is there a car in the image?
+adversarial,473,332625,COCO_val2014_000000332625.jpg,yes,Is there an airplane in the image?
+adversarial,474,332625,COCO_val2014_000000332625.jpg,no,Is there a truck in the image?
+adversarial,475,332025,COCO_val2014_000000332025.jpg,yes,Is there a dog in the image?
+adversarial,476,332025,COCO_val2014_000000332025.jpg,no,Is there a car in the image?
+adversarial,477,332025,COCO_val2014_000000332025.jpg,yes,Is there a person in the image?
+adversarial,478,332025,COCO_val2014_000000332025.jpg,no,Is there a dining table in the image?
+adversarial,479,332025,COCO_val2014_000000332025.jpg,yes,Is there a backpack in the image?
+adversarial,480,332025,COCO_val2014_000000332025.jpg,no,Is there a handbag in the image?
+adversarial,481,318204,COCO_val2014_000000318204.jpg,yes,Is there a person in the image?
+adversarial,482,318204,COCO_val2014_000000318204.jpg,no,Is there a car in the image?
+adversarial,483,318204,COCO_val2014_000000318204.jpg,yes,Is there a horse in the image?
+adversarial,484,318204,COCO_val2014_000000318204.jpg,no,Is there a dog in the image?
+adversarial,485,318204,COCO_val2014_000000318204.jpg,yes,Is there a sheep in the image?
+adversarial,486,318204,COCO_val2014_000000318204.jpg,no,Is there a truck in the image?
+adversarial,487,455157,COCO_val2014_000000455157.jpg,yes,Is there a person in the image?
+adversarial,488,455157,COCO_val2014_000000455157.jpg,no,Is there a car in the image?
+adversarial,489,455157,COCO_val2014_000000455157.jpg,yes,Is there a laptop in the image?
+adversarial,490,455157,COCO_val2014_000000455157.jpg,no,Is there a tv in the image?
+adversarial,491,455157,COCO_val2014_000000455157.jpg,yes,Is there a dining table in the image?
+adversarial,492,455157,COCO_val2014_000000455157.jpg,no,Is there a cup in the image?
+adversarial,493,69189,COCO_val2014_000000069189.jpg,yes,Is there a bird in the image?
+adversarial,494,69189,COCO_val2014_000000069189.jpg,no,Is there a boat in the image?
+adversarial,495,69189,COCO_val2014_000000069189.jpg,yes,Is there a person in the image?
+adversarial,496,69189,COCO_val2014_000000069189.jpg,no,Is there a dining table in the image?
+adversarial,497,69189,COCO_val2014_000000069189.jpg,yes,Is there a handbag in the image?
+adversarial,498,69189,COCO_val2014_000000069189.jpg,no,Is there a backpack in the image?
+adversarial,499,199764,COCO_val2014_000000199764.jpg,yes,Is there a backpack in the image?
+adversarial,500,199764,COCO_val2014_000000199764.jpg,no,Is there a skis in the image?
