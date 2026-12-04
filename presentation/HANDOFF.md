@@ -72,6 +72,6 @@ Speaker notes for both slides are written in `build.py`.
 
 ## Status (2026-12-04, UMich PC)
 
-- Rendered and checked with Carlito (Calibri widths). `build.py` here is the fixed copy of `first_attempt/build.py`: the "+ question and words so far" arrow no longer crosses its label, callouts wrap inside the panel, bullets are 16 pt and shortened to 5-7 words so each fits on one line.
+- Rendered and checked with Carlito (Calibri widths). `build.py` here is the fixed copy of `first_attempt/build.py`: the "+ question and words so far" arrow no longer crosses its label, callouts wrap inside the panel, bullets are 15 pt full sentences (An found fragments hard to read), and the figure callouts are sentences too.
 - Output: `presentation_pai_opera.pptx` and its PDF `presentation_pai_opera.pdf`. Rebuild: `python build.py presentation_draft.pptx presentation_pai_opera.pptx`.
 - Preview sent to An; waiting for his OK before it is final.

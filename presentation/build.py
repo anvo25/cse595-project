@@ -164,7 +164,7 @@ class Slide:
         for gi, (head, items) in enumerate(groups):
             paras.append({'runs': [(head, 14, 'accent1', True)], 'aft': 5, 'bef': 12 if gi else 0})
             for it in items:
-                paras.append({'runs': [(it, 16, 'lt1', False)], 'bullet': True, 'aft': 8, 'ls': 1.0})
+                paras.append({'runs': [(it, 15, 'lt1', False)], 'bullet': True, 'aft': 7, 'ls': 1.0})
         self.text('Plain-words bullets', x, y, w, h, paras)
 
     def pipeline(self, highlights, callouts):
@@ -202,16 +202,16 @@ s = Slide(pai_s, pic_part)
 s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'In plain words')
 s.bullets(0.85, 2.05, 3.7, 4.65, [
     ('How it works', [
-        'LLaVA forgets the image as it writes',
-        'So we make it look at the image more',
-        'Then we ask again with no image',
-        'Words it still says come from habit',
-        'We subtract those habit words',
+        'LLaVA slowly forgets the image as it writes.',
+        'PAI makes it pay more attention to the image.',
+        'PAI also asks the same question with no image.',
+        'Words that still show up come from habit.',
+        'PAI subtracts those habit words.',
     ]),
     ('Our extension', [
-        'The original skips the very first word',
-        'We boost that first word too',
-        'On POPE, that word is the Yes or No',
+        'The original code skips the first word.',
+        'We boost the first word too.',
+        'On POPE, the first word is the Yes or No answer.',
     ]),
 ])
 
@@ -257,7 +257,7 @@ s.bar('F ball bar', 11.93, 3.3, 0.08, 'accent2', track=0.6)
 s.label('Winner', 11.43, 3.6, 1.3, 0.28, '“dog” wins', 11, 'accent3', True)
 
 s.panel(4.98, 4.38, 7.75, 2.48, 'c', 'Where we step in')
-s.pipeline({2, 3}, {2: '① look at the\nimage more', 3: '② subtract the\nno-image scores'})
+s.pipeline({2, 3}, {2: '① It looks at the\nimage more.', 3: '② It subtracts the\nno-image scores.'})
 credit(s)
 pai_s.notes_slide.notes_text_frame.text = (
     "PAI means Paying More Attention to Image. As LLaVA writes a long answer, it slowly stops looking at the image. "
@@ -270,15 +270,15 @@ s = Slide(opera_s, pic_part)
 s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'In plain words')
 s.bullets(0.85, 2.05, 3.7, 4.65, [
     ('How it works', [
-        'Before a mistake, LLaVA looks away',
-        'It stares at an old word, like “.”',
-        'We try a few sentences at once',
-        'Staring sentences get a penalty',
-        'Still staring? Go back and retry',
+        'Before a mistake, LLaVA stops looking at the image.',
+        'Instead, it stares at an earlier word, like a period.',
+        'OPERA keeps a few possible sentences at once.',
+        'Sentences with this stare get a penalty.',
+        'If the stare keeps coming back, OPERA goes back and tries again.',
     ]),
     ('Our extension', [
-        'Score all sentences on one scale',
-        'Fade out the image bonus slowly',
+        'We score all sentences on the same scale.',
+        'We lower the image bonus slowly, not all at once.',
     ]),
 ])
 
@@ -319,10 +319,10 @@ s.shape('Cand good', 10.1, 2.96, 2.43, 0.74, 'roundRect', fill='accent5', line='
 s.text('Cand good text', 10.22, 3.0, 2.2, 0.66, [
     {'runs': [('“…a yellow collar.”', 12, 'lt1', False)], 'aft': 2},
     {'runs': [('✓ looks at the image → kept', 11, 'accent3', True)]}], anchor='ctr')
-s.label('Rollback note', 10.1, 3.76, 2.43, 0.3, 'Keeps staring? Go back and retry.', 10, 'lt2', False, 'ctr')
+s.label('Rollback note', 10.1, 3.76, 2.43, 0.3, 'If it keeps staring, OPERA goes back.', 10, 'lt2', False, 'ctr')
 
 s.panel(4.98, 4.38, 7.75, 2.48, 'c', 'Where we step in')
-s.pipeline({2, 4}, {2: '① watch where\nit looks', 4: '② penalty, or\ngo back'})
+s.pipeline({2, 4}, {2: '① OPERA watches\nwhere it looks.', 4: '② It adds a penalty\nor goes back.'})
 credit(s)
 opera_s.notes_slide.notes_text_frame.text = (
     "OPERA watches where the model looks while it writes. Right before a hallucination, new words often stop looking at the image "
