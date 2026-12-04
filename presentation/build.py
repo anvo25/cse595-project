@@ -205,8 +205,8 @@ s.bullets(0.85, 2.05, 3.7, 4.65, [
         'LLaVA slowly forgets the image as it writes.',
         'PAI makes it pay more attention to the image.',
         'PAI also asks the same question with no image.',
-        'Words that still show up come from habit.',
-        'PAI subtracts those habit words.',
+        'Words it still picks are just guesses.',
+        'PAI lowers the scores of those guesses.',
     ]),
     ('Our extension', [
         'The original code skips the first word.',
@@ -246,7 +246,7 @@ s.text('Subtract text', 9.6, 2.7, 1.41, 1.1, [
     {'runs': [('Subtract', 13, 'accent1', True)], 'align': 'ctr', 'aft': 3},
     {'runs': [('look harder', 11, 'lt1', False)], 'align': 'ctr'},
     {'runs': [('− words only', 11, 'lt1', False)], 'align': 'ctr', 'aft': 3},
-    {'runs': [('habit words drop', 11, 'lt2', False)], 'align': 'ctr'},
+    {'runs': [('guesses drop', 11, 'lt2', False)], 'align': 'ctr'},
 ], anchor='ctr')
 s.arrow('To final', 11.13, 3.25, 11.38, 3.25)
 s.label('Final label', 11.43, 2.6, 1.2, 0.28, 'Final scores', 11, 'lt2')
@@ -262,7 +262,7 @@ credit(s)
 pai_s.notes_slide.notes_text_frame.text = (
     "PAI means Paying More Attention to Image. As LLaVA writes a long answer, it slowly stops looking at the image. "
     "So at every word, PAI turns up the attention to the image. Then it asks the same question with no image. "
-    "Words the model would say even without the image come from habit, so PAI subtracts them. "
+    "Words the model would say even without the image are just guesses, so PAI lowers their scores. "
     "Our extension: the original code skips the boost on the very first word. On POPE that first word is the Yes or No answer, so we boost it too.")
 
 # ======================= OPERA =======================
