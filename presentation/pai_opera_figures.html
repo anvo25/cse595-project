@@ -1,0 +1,226 @@
+<title>PAI and OPERA Figures</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+  /* Layout: one narrow reading column; each method is a wide figure (scrolls on phones) with a short caption under it */
+  :root {
+    --bg: #f5f6f9; --panel: #ffffff; --fg: #1a2031; --muted: #5a6478; --line: #d3d8e3;
+    --attn: #2f5fd0; --good: #1d7a57; --bad: #c2462c; --soft: #e9edf5;
+    --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+    --body: "Inter", "Segoe UI", system-ui, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg: #11141b; --panel: #191e28; --fg: #e6e9f0; --muted: #9aa3b6; --line: #2d3443;
+    --attn: #7ea4ff; --good: #4cc49b; --bad: #f2795d; --soft: #222838; color-scheme: dark } }
+  :root[data-theme="dark"] {
+    --bg: #11141b; --panel: #191e28; --fg: #e6e9f0; --muted: #9aa3b6; --line: #2d3443;
+    --attn: #7ea4ff; --good: #4cc49b; --bad: #f2795d; --soft: #222838; color-scheme: dark }
+  body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.55; }
+  main { max-width: 1000px; margin: 0 auto; padding-block: 32px 56px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid; gap: 40px; }
+  header { display: grid; gap: 6px; }
+  h1, h2 { font-family: var(--display); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+  h1 { font-size: 30px; }
+  h2 { font-size: 22px; }
+  p { margin: 0; max-width: 68ch; }
+  .lede { color: var(--muted); }
+  section { display: grid; gap: 12px; }
+  .idea { font-size: 16px; }
+  .idea b { font-weight: 600; }
+  .fig { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; }
+  .fig svg { display: block; width: 100%; min-width: 760px; height: auto; }
+  .result { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: var(--muted); }
+  .result strong { color: var(--fg); font-variant-numeric: tabular-nums; }
+  .note { font-size: 13px; color: var(--muted); }
+  /* SVG roles */
+  svg text { font-family: var(--body); fill: var(--fg); }
+  svg .t-step { font-family: var(--display); font-weight: 700; font-size: 15px; }
+  svg .t-sub { fill: var(--muted); font-size: 12px; }
+  svg .t-small { font-size: 12.5px; }
+  svg .t-mono { font-family: var(--mono); font-size: 13px; }
+  svg .t-good { fill: var(--good); font-weight: 600; }
+  svg .t-bad { fill: var(--bad); font-weight: 600; }
+  svg .t-num { font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+  svg .box { fill: var(--panel); stroke: var(--line); stroke-width: 1.2; }
+  svg .lane { fill: var(--soft); stroke: none; }
+  svg .wire { stroke: var(--muted); stroke-width: 1.6; fill: none; }
+  svg .head { fill: var(--muted); }
+  svg .b-good { fill: var(--good); }
+  svg .b-bad { fill: var(--bad); }
+  svg .b-mid { fill: var(--muted); opacity: .55; }
+  svg .ink { fill: var(--fg); }
+  svg .ink-line { stroke: var(--fg); stroke-width: 3; stroke-linecap: round; fill: none; }
+  svg .faint { fill: var(--muted); opacity: .35; }
+  svg .attn { fill: var(--attn); }
+  svg .cell-edge { fill: none; stroke: var(--line); stroke-width: 1; }
+  svg .flag { fill: none; stroke: var(--bad); stroke-width: 2.5; }
+  svg .dash { fill: none; stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 5 4; }
+  svg .bad-wire { stroke: var(--bad); stroke-width: 1.8; fill: none; stroke-dasharray: 6 4; }
+  svg .bad-head { fill: var(--bad); }
+</style>
+
+<main>
+  <header>
+    <h1>PAI and OPERA</h1>
+    <p class="lede">Two ways to stop LLaVA from naming objects that are not in the photo. Both only change how the next word is picked while the caption is written. The model is not retrained.</p>
+  </header>
+
+  <section>
+    <h2>PAI: make the model look at the photo</h2>
+    <p class="idea"><b>Idea:</b> boost attention to the photo, then subtract what the model would guess from the words alone.</p>
+    <div class="fig">
+      <svg viewBox="0 0 960 360" role="img" aria-label="PAI example. A photo of a cat and a pillow on a couch. With the photo and boosted attention the model scores pillow 40 percent and dog 35 percent. With text only it scores dog 55 percent. After subtracting the text-only guess, pillow rises to 56 percent and dog falls to 18 percent.">
+        <defs>
+          <marker id="pai-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker>
+        </defs>
+
+        <!-- 1. Input -->
+        <text class="t-step" x="20" y="30">Input</text>
+        <rect class="box" x="20" y="42" width="210" height="130" rx="10"/>
+        <rect class="faint" x="48" y="92" width="154" height="30" rx="8"/>
+        <rect class="faint" x="48" y="116" width="154" height="34" rx="8"/>
+        <ellipse class="ink" cx="112" cy="113" rx="28" ry="11"/>
+        <circle class="ink" cx="86" cy="104" r="12"/>
+        <path class="ink" d="M77 96 L80 84 L87 93 z M89 93 L95 84 L96 97 z"/>
+        <rect class="b-good" x="160" y="97" width="32" height="20" rx="6" opacity=".8"/>
+        <text class="t-sub" x="125" y="160" text-anchor="middle">cat + pillow on a couch, no dog</text>
+        <text class="t-small" x="20" y="200">Prompt: “Describe this image.”</text>
+        <text class="t-sub" x="20" y="228">Caption so far</text>
+        <text class="t-small" x="20" y="247">“A cat sleeping on a couch</text>
+        <text class="t-small" x="20" y="265">next to a ___”</text>
+
+        <!-- wires -->
+        <path class="wire" d="M232 107 H262" marker-end="url(#pai-arrow)"/>
+        <path class="wire" d="M175 256 H246 V262 H262" marker-end="url(#pai-arrow)"/>
+        <text class="t-sub" x="236" y="248">text only</text>
+
+        <!-- A. with photo -->
+        <rect class="lane" x="268" y="42" width="330" height="130" rx="10"/>
+        <text class="t-step" x="284" y="66">A · Photo + words, look harder</text>
+        <text class="t-sub" x="284" y="84">attention to the photo boosted</text>
+        <text class="t-small" x="284" y="112">pillow</text><rect class="b-good" x="350" y="101" width="136" height="15" rx="3"/><text class="t-num" x="492" y="113">40%</text>
+        <text class="t-small" x="284" y="136">dog</text><rect class="b-bad" x="350" y="125" width="119" height="15" rx="3"/><text class="t-num" x="475" y="137">35%</text>
+        <text class="t-small" x="284" y="160">blanket</text><rect class="b-mid" x="350" y="149" width="85" height="15" rx="3"/><text class="t-num" x="441" y="161">25%</text>
+
+        <!-- B. text only -->
+        <rect class="lane" x="268" y="196" width="330" height="130" rx="10"/>
+        <text class="t-step" x="284" y="220">B · Same words, no photo</text>
+        <text class="t-sub" x="284" y="238">what language habit alone guesses</text>
+        <text class="t-small" x="284" y="266">pillow</text><rect class="b-good" x="350" y="255" width="85" height="15" rx="3"/><text class="t-num" x="441" y="267">25%</text>
+        <text class="t-small" x="284" y="290">dog</text><rect class="b-bad" x="350" y="279" width="187" height="15" rx="3"/><text class="t-num" x="543" y="291">55%</text>
+        <text class="t-small" x="284" y="314">blanket</text><rect class="b-mid" x="350" y="303" width="68" height="15" rx="3"/><text class="t-num" x="424" y="315">20%</text>
+
+        <!-- wires to C -->
+        <path class="wire" d="M600 107 H624 V150 H644" marker-end="url(#pai-arrow)"/>
+        <path class="wire" d="M600 261 H624 V190 H644" marker-end="url(#pai-arrow)"/>
+        <text class="t-sub" x="606" y="174">A − B</text>
+
+        <!-- C. final -->
+        <rect class="box" x="650" y="42" width="290" height="284" rx="10"/>
+        <text class="t-step" x="666" y="66">C · Final choice</text>
+        <text class="t-sub" x="666" y="84">keep what the photo supports, remove the habit</text>
+        <text class="t-small" x="666" y="118">pillow</text><rect class="b-good" x="730" y="107" width="168" height="15" rx="3"/><text class="t-num" x="904" y="119">56%</text>
+        <text class="t-small" x="666" y="142">dog</text><rect class="b-bad" x="730" y="131" width="54" height="15" rx="3"/><text class="t-num" x="790" y="143">18%</text>
+        <text class="t-small" x="666" y="166">blanket</text><rect class="b-mid" x="730" y="155" width="81" height="15" rx="3"/><text class="t-num" x="817" y="167">27%</text>
+        <text class="t-good" x="666" y="202">Next word: “pillow” ✓</text>
+        <text class="t-small" x="666" y="222">“dog” drops from 35% to 18%</text>
+        <line x1="666" y1="244" x2="924" y2="244" stroke="var(--line)"/>
+        <text class="t-step" x="666" y="270" style="font-size:13.5px">Our extension</text>
+        <text class="t-small" x="666" y="290">Also boost on the very first word.</text>
+        <text class="t-sub" x="666" y="308">On POPE that word is the Yes/No answer.</text>
+      </svg>
+    </div>
+    <div class="result">
+      <span>Our 50 images, captions with an invented object:</span>
+      <span>baseline <strong>64%</strong></span>
+      <span>PAI original <strong>54%</strong></span>
+      <span>PAI + our fix <strong>50%</strong></span>
+    </div>
+  </section>
+
+  <section>
+    <h2>OPERA: catch the model trusting its own words</h2>
+    <p class="idea"><b>Idea:</b> before a hallucination, new words stop looking at the photo and pile their attention onto one earlier word. OPERA penalizes that pattern and backs up when it repeats.</p>
+    <div class="fig">
+      <svg viewBox="0 0 960 360" role="img" aria-label="OPERA example. A photo of a man skateboarding, no dog. After the caption reaches a period, every new word puts most of its attention on the period instead of the photo. The candidate ending in dog follows this pattern and gets a penalty. The candidate ending in helmet looks at the photo and is kept. If the pattern repeats, OPERA rolls back to the period and picks a different next word.">
+        <defs>
+          <marker id="op-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker>
+          <marker id="op-arrow-bad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="bad-head" d="M0,0 L10,5 L0,10 z"/></marker>
+        </defs>
+
+        <!-- Input -->
+        <text class="t-step" x="20" y="30">Input</text>
+        <rect class="box" x="20" y="42" width="210" height="130" rx="10"/>
+        <line x1="34" y1="146" x2="216" y2="146" stroke="var(--line)" stroke-width="2"/>
+        <path class="b-good" d="M100 74 A12 12 0 0 1 124 74 z" opacity=".9"/>
+        <circle class="ink" cx="112" cy="80" r="9"/>
+        <path class="ink-line" d="M112 90 V114 M112 98 L96 108 M112 98 L128 104 M112 114 L101 130 M112 114 L123 130"/>
+        <rect class="ink" x="90" y="131" width="44" height="5" rx="2.5"/>
+        <circle class="ink" cx="97" cy="140" r="3"/><circle class="ink" cx="127" cy="140" r="3"/>
+        <text class="t-sub" x="125" y="163" text-anchor="middle">man on a skateboard, helmet, no dog</text>
+        <text class="t-sub" x="20" y="200">Caption so far</text>
+        <text class="t-small" x="20" y="219">“A man riding a skateboard</text>
+        <text class="t-small" x="20" y="237">down a street. There is</text>
+        <text class="t-small" x="20" y="255">also a ___”</text>
+
+        <path class="wire" d="M232 107 H262" marker-end="url(#op-arrow)"/>
+
+        <!-- A. attention grid -->
+        <rect class="lane" x="268" y="42" width="350" height="284" rx="10"/>
+        <text class="t-step" x="284" y="66">A · Where each new word looks</text>
+        <text class="t-sub" x="284" y="84">darker = more attention</text>
+        <g class="t-num" text-anchor="middle">
+          <text x="346" y="108">photo</text><text x="378" y="108">man</text><text x="410" y="108">board</text><text x="442" y="108">street</text>
+          <text x="474" y="108" style="font-weight:700;fill:var(--bad)">.</text><text x="506" y="108">There</text><text x="538" y="108">is</text><text x="570" y="108">also</text>
+        </g>
+        <g class="t-small" text-anchor="end">
+          <text x="324" y="134">There</text><text x="324" y="166">is</text><text x="324" y="198">also</text><text x="324" y="230">a</text>
+        </g>
+        <!-- row There: cols 0..4 -->
+        <g class="attn">
+          <rect x="330" y="114" width="32" height="32" opacity=".28"/><rect x="362" y="114" width="32" height="32" opacity=".12"/><rect x="394" y="114" width="32" height="32" opacity=".12"/><rect x="426" y="114" width="32" height="32" opacity=".12"/><rect x="458" y="114" width="32" height="32" opacity=".85"/>
+          <rect x="330" y="146" width="32" height="32" opacity=".18"/><rect x="362" y="146" width="32" height="32" opacity=".08"/><rect x="394" y="146" width="32" height="32" opacity=".08"/><rect x="426" y="146" width="32" height="32" opacity=".1"/><rect x="458" y="146" width="32" height="32" opacity=".85"/><rect x="490" y="146" width="32" height="32" opacity=".2"/>
+          <rect x="330" y="178" width="32" height="32" opacity=".12"/><rect x="362" y="178" width="32" height="32" opacity=".08"/><rect x="394" y="178" width="32" height="32" opacity=".08"/><rect x="426" y="178" width="32" height="32" opacity=".08"/><rect x="458" y="178" width="32" height="32" opacity=".9"/><rect x="490" y="178" width="32" height="32" opacity=".12"/><rect x="522" y="178" width="32" height="32" opacity=".18"/>
+          <rect x="330" y="210" width="32" height="32" opacity=".08"/><rect x="362" y="210" width="32" height="32" opacity=".06"/><rect x="394" y="210" width="32" height="32" opacity=".06"/><rect x="426" y="210" width="32" height="32" opacity=".06"/><rect x="458" y="210" width="32" height="32" opacity=".92"/><rect x="490" y="210" width="32" height="32" opacity=".1"/><rect x="522" y="210" width="32" height="32" opacity=".1"/><rect x="554" y="210" width="32" height="32" opacity=".16"/>
+        </g>
+        <g class="cell-edge">
+          <rect x="330" y="114" width="160" height="32"/><rect x="330" y="146" width="192" height="32"/><rect x="330" y="178" width="224" height="32"/><rect x="330" y="210" width="256" height="32"/>
+        </g>
+        <rect class="flag" x="458" y="112" width="32" height="132" rx="3"/>
+        <text class="t-small" x="284" y="272">Every new word stares at “.”,</text>
+        <text class="t-small" x="284" y="290">and the photo column fades.</text>
+        <text class="t-bad" x="284" y="312">Warning sign: a hallucination often comes next.</text>
+
+        <path class="wire" d="M620 115 H644" marker-end="url(#op-arrow)"/>
+
+        <!-- B. candidates -->
+        <text class="t-step" x="650" y="30">B · Beam search with a penalty</text>
+        <rect class="box" x="650" y="42" width="290" height="64" rx="10"/>
+        <text class="t-small" x="666" y="68">“…There is also a <tspan class="t-bad">dog</tspan> nearby.”</text>
+        <text class="t-bad" x="666" y="90" style="font-size:12.5px">✕ follows the “.” pattern → penalty</text>
+        <rect class="box" x="650" y="118" width="290" height="64" rx="10"/>
+        <text class="t-small" x="666" y="144">“…He is also wearing a <tspan class="t-good">helmet</tspan>.”</text>
+        <text class="t-good" x="666" y="166" style="font-size:12.5px">✓ still looks at the photo → kept</text>
+
+        <!-- C. rollback -->
+        <rect class="box" x="650" y="206" width="290" height="96" rx="10" style="stroke-dasharray:5 4"/>
+        <text class="t-step" x="666" y="232">C · Roll back</text>
+        <text class="t-small" x="666" y="254">If the pattern keeps coming back,</text>
+        <text class="t-small" x="666" y="272">go back to “.” and pick a</text>
+        <text class="t-small" x="666" y="290">different next word.</text>
+        <path class="bad-wire" d="M650 254 C 600 254, 520 270, 482 250" marker-end="url(#op-arrow-bad)"/>
+      </svg>
+    </div>
+    <div class="result">
+      <span>Our 50 images, captions with an invented object:</span>
+      <span>baseline <strong>62%</strong></span>
+      <span>OPERA <strong>46%</strong></span>
+      <span>about 6× slower (44 s vs. 7 s per caption)</span>
+    </div>
+  </section>
+
+  <p class="note">The photos, captions and percentages inside the figures are made-up examples that show the idea. The numbers under each figure are our real results on the shared 50-image CHAIR subset (5-beam decoding, LLaVA-1.5-7B).</p>
+</main>
