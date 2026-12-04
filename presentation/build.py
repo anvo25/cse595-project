@@ -163,6 +163,9 @@ class Slide:
         paras = []
         for gi, (head, items) in enumerate(groups):
             paras.append({'runs': [(head, 14, 'accent1', True)], 'aft': 5, 'bef': 12 if gi else 0})
+            if isinstance(items, str):  # one plain sentence, no bullet
+                paras.append({'runs': [(items, 15, 'lt1', False)], 'aft': 4, 'ls': 1.0})
+                continue
             for it in items:
                 paras.append({'runs': [(it, 15, 'lt1', False)], 'bullet': True, 'aft': 7, 'ls': 1.0})
         self.text('Plain-words bullets', x, y, w, h, paras)
@@ -199,19 +202,19 @@ pic_part = vcd.part.related_part(pic._element.blipFill.blip.rEmbed)
 
 # ======================= PAI =======================
 s = Slide(pai_s, pic_part)
-s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'In plain words')
+s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'What is PAI?')
 s.bullets(0.85, 2.05, 3.7, 4.65, [
+    ('Main idea', 'LLaVA makes things up when it ignores the image, so PAI makes it look again.'),
     ('How it works', [
-        'LLaVA slowly forgets the image as it writes.',
-        'PAI makes it pay more attention to the image.',
-        'PAI also asks the same question with no image.',
+        'PAI makes LLaVA pay more attention to the image.',
+        'It also asks again with no image.',
         'Words it still picks are just guesses.',
         'PAI lowers the scores of those guesses.',
     ]),
     ('Our extension', [
         'The original code skips the first word.',
         'We boost the first word too.',
-        'On POPE, the first word is the Yes or No answer.',
+        'On POPE, that word is the Yes or No.',
     ]),
 ])
 
@@ -267,18 +270,18 @@ pai_s.notes_slide.notes_text_frame.text = (
 
 # ======================= OPERA =======================
 s = Slide(opera_s, pic_part)
-s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'In plain words')
+s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'What is OPERA?')
 s.bullets(0.85, 2.05, 3.7, 4.65, [
+    ('Main idea', 'LLaVA makes mistakes right after it stops looking at the image, so OPERA catches that moment.'),
     ('How it works', [
-        'Before a mistake, LLaVA stops looking at the image.',
-        'Instead, it stares at an earlier word, like a period.',
-        'OPERA keeps a few possible sentences at once.',
+        'Instead, LLaVA stares at an earlier word, like a period.',
+        'OPERA tries a few sentences at once.',
         'Sentences with this stare get a penalty.',
-        'If the stare keeps coming back, OPERA goes back and tries again.',
+        'If it keeps staring, OPERA goes back.',
     ]),
     ('Our extension', [
-        'We score all sentences on the same scale.',
-        'We lower the image bonus slowly, not all at once.',
+        'We score all sentences on one scale.',
+        'We lower the image bonus slowly.',
     ]),
 ])
 
