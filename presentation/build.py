@@ -219,45 +219,49 @@ s.bullets(0.85, 2.05, 3.7, 4.65, [
 ])
 
 s.panel(4.98, 1.4, 7.75, 2.75, 'b', 'Example: picking the next word')
-# row 1: image + words, look harder
-s.picture('Example image', 5.28, 2.15, 0.8, 0.8, 'Beagle puppy sitting on grass')
-s.label('Row 1 label', 6.18, 2.17, 1.3, 0.28, 'Look harder', 11, 'accent1', True)
-s.arrow('Row 1 in', 6.18, 2.65, 6.48, 2.65)
-s.pill('LLaVA 1', 6.53, 2.43, 0.9, 0.44, 'LLaVA')
-s.arrow('Row 1 out', 7.48, 2.65, 7.76, 2.65)
-s.label('R1 dog', 7.83, 2.27, 0.5, 0.28, 'dog', 11, 'lt2')
-s.bar('R1 dog bar', 8.33, 2.31, 0.85, 'accent1')
-s.label('R1 ball', 7.83, 2.61, 0.5, 0.28, 'ball', 11, 'lt2')
-s.bar('R1 ball bar', 8.33, 2.65, 0.45, 'accent1')
-# row 2: same words, no image
-s.shape('No image box', 5.28, 3.15, 0.8, 0.8, 'rect', line='accent4', lw=1, dash='dash')
-s.label('No image box text', 5.28, 3.15, 0.8, 0.8, 'no image', 10, 'lt2', False, 'ctr', 'ctr')
-s.label('Row 2 label', 6.18, 3.17, 1.3, 0.28, 'Words only', 11, 'lt2')
-s.arrow('Row 2 in', 6.18, 3.65, 6.48, 3.65)
-s.pill('LLaVA 2', 6.53, 3.43, 0.9, 0.44, 'LLaVA')
-s.arrow('Row 2 out', 7.48, 3.65, 7.76, 3.65)
-s.label('R2 dog', 7.83, 3.27, 0.5, 0.28, 'dog', 11, 'lt2')
-s.bar('R2 dog bar', 8.33, 3.31, 0.35, 'lt2')
-s.label('R2 ball', 7.83, 3.61, 0.5, 0.28, 'ball', 11, 'lt2')
-s.bar('R2 ball bar', 8.33, 3.65, 0.6, 'lt2')
-s.label('Scores caption', 7.83, 3.92, 1.6, 0.22, 'next-word scores', 10, 'lt2')
+s.text('Prompt line', 5.28, 2.0, 7.2, 0.24, [{'runs': [
+    ('Prompt: ', 11, 'lt2', False), ('“Describe this image.”', 11, 'lt1', False),
+    ('      Answer so far: ', 11, 'lt2', False), ('“A puppy sits on the grass. There is also a ___”', 11, 'lt1', False)]}])
+# row 1: image + prompt, attention to the image turned up
+s.picture('Example image', 5.28, 2.36, 0.62, 0.62, 'Beagle puppy sitting on grass')
+s.label('Row 1 label', 6.05, 2.3, 1.75, 0.24, 'Image + prompt', 11, 'accent1', True)
+s.arrow('Row 1 in', 5.97, 2.77, 6.48, 2.77)
+s.pill('LLaVA 1', 6.53, 2.57, 0.9, 0.4, 'LLaVA')
+s.label('Row 1 note', 6.08, 2.99, 1.8, 0.2, 'image gets more attention', 9, 'accent1', True, 'ctr')
+s.arrow('Row 1 out', 7.48, 2.77, 7.76, 2.77)
+s.label('R1 collar', 7.83, 2.47, 0.55, 0.28, 'collar', 11, 'lt2')
+s.bar('R1 collar bar', 8.38, 2.51, 0.8, 'accent1')
+s.label('R1 ball', 7.83, 2.81, 0.55, 0.28, 'ball', 11, 'lt2')
+s.bar('R1 ball bar', 8.38, 2.85, 0.45, 'accent1')
+# row 2: same prompt, no image
+s.shape('No image box', 5.28, 3.3, 0.62, 0.62, 'rect', line='accent4', lw=1, dash='dash')
+s.label('No image box text', 5.28, 3.3, 0.62, 0.62, 'no image', 9, 'lt2', False, 'ctr', 'ctr')
+s.label('Row 2 label', 6.05, 3.24, 1.75, 0.24, 'Prompt only', 11, 'lt2', True)
+s.arrow('Row 2 in', 5.97, 3.7, 6.48, 3.7)
+s.pill('LLaVA 2', 6.53, 3.5, 0.9, 0.4, 'LLaVA')
+s.arrow('Row 2 out', 7.48, 3.7, 7.76, 3.7)
+s.label('R2 collar', 7.83, 3.4, 0.55, 0.28, 'collar', 11, 'lt2')
+s.bar('R2 collar bar', 8.38, 3.44, 0.25, 'lt2')
+s.label('R2 ball', 7.83, 3.74, 0.55, 0.28, 'ball', 11, 'lt2')
+s.bar('R2 ball bar', 8.38, 3.78, 0.7, 'lt2')
+s.label('Scores caption', 7.83, 3.99, 1.6, 0.16, 'next-word scores', 9, 'lt2')
 # subtract
-s.arrow('To subtract 1', 9.38, 2.66, 9.5, 2.95)
-s.arrow('To subtract 2', 9.38, 3.66, 9.5, 3.45)
-s.shape('Subtract box', 9.53, 2.65, 1.55, 1.2, 'roundRect', fill='accent6', line='accent1', lw=1, adj=6667)
-s.text('Subtract text', 9.6, 2.7, 1.41, 1.1, [
+s.arrow('To subtract 1', 9.43, 2.8, 9.53, 2.95)
+s.arrow('To subtract 2', 9.43, 3.7, 9.53, 3.5)
+s.shape('Subtract box', 9.58, 2.62, 1.55, 1.2, 'roundRect', fill='accent6', line='accent1', lw=1, adj=6667)
+s.text('Subtract text', 9.65, 2.67, 1.41, 1.1, [
     {'runs': [('Subtract', 13, 'accent1', True)], 'align': 'ctr', 'aft': 3},
-    {'runs': [('look harder', 11, 'lt1', False)], 'align': 'ctr'},
-    {'runs': [('− words only', 11, 'lt1', False)], 'align': 'ctr', 'aft': 3},
+    {'runs': [('image + prompt', 11, 'lt1', False)], 'align': 'ctr'},
+    {'runs': [('− prompt only', 11, 'lt1', False)], 'align': 'ctr', 'aft': 3},
     {'runs': [('guesses drop', 11, 'lt2', False)], 'align': 'ctr'},
 ], anchor='ctr')
-s.arrow('To final', 11.13, 3.25, 11.38, 3.25)
-s.label('Final label', 11.43, 2.6, 1.2, 0.28, 'Final scores', 11, 'lt2')
-s.label('F dog', 11.43, 2.92, 0.5, 0.28, 'dog', 11, 'lt2')
-s.bar('F dog bar', 11.93, 2.96, 0.95, 'accent3', track=0.6)
-s.label('F ball', 11.43, 3.26, 0.5, 0.28, 'ball', 11, 'lt2')
-s.bar('F ball bar', 11.93, 3.3, 0.08, 'accent2', track=0.6)
-s.label('Winner', 11.43, 3.6, 1.3, 0.28, '“dog” wins', 11, 'accent3', True)
+s.arrow('To final', 11.18, 3.22, 11.38, 3.22)
+s.label('Final label', 11.43, 2.57, 1.2, 0.28, 'Final scores', 11, 'lt2')
+s.label('F collar', 11.43, 2.89, 0.5, 0.28, 'collar', 11, 'lt2')
+s.bar('F collar bar', 11.95, 2.93, 0.95, 'accent3', track=0.6)
+s.label('F ball', 11.43, 3.23, 0.5, 0.28, 'ball', 11, 'lt2')
+s.bar('F ball bar', 11.95, 3.27, 0.08, 'accent2', track=0.6)
+s.label('Winner', 11.43, 3.57, 1.3, 0.28, '“collar” wins', 11, 'accent3', True)
 
 s.panel(4.98, 4.38, 7.75, 2.48, 'c', 'Where we step in')
 s.pipeline({2, 3}, {2: '① It looks at the\nimage more.', 3: '② It subtracts the\nno-image scores.'})
@@ -265,7 +269,7 @@ credit(s)
 pai_s.notes_slide.notes_text_frame.text = (
     "PAI means Paying More Attention to Image. As LLaVA writes a long answer, it slowly stops looking at the image. "
     "So at every word, PAI turns up the attention to the image. Then it asks the same question with no image. "
-    "Words the model would say even without the image are just guesses, so PAI lowers their scores. "
+    "Words the model would say even without the image are just guesses, so PAI lowers their scores. In the example, the prompt is Describe this image and the answer so far ends with There is also a. With the image, collar is the top word, because the puppy wears a yellow collar. Without the image, ball is the top word, which is a guess. After the subtraction, collar wins. "
     "Our extension: the original code skips the boost on the very first word. On POPE that first word is the Yes or No answer, so we boost it too.")
 
 # ======================= OPERA =======================
