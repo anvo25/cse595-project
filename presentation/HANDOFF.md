@@ -69,3 +69,9 @@ Speaker notes for both slides are written in `build.py`.
 
 1. Render to PDF (`soffice --headless --convert-to pdf`), then look at slides 5 and 6: no overflow or overlap, the same title position as slide 4, everything readable on the dark background.
 2. Send An the PDF preview first, and wait for an OK before calling it final.
+
+## Status (2026-12-04, UMich PC)
+
+- Rendered and checked with Carlito (Calibri widths). `build.py` here is the fixed copy of `first_attempt/build.py`: the "+ question and words so far" arrow no longer crosses its label, callouts wrap inside the panel, bullets are 16 pt and shortened to 5-7 words so each fits on one line.
+- Output: `presentation_pai_opera.pptx` and its PDF `presentation_pai_opera.pdf`. Rebuild: `python build.py presentation_draft.pptx presentation_pai_opera.pptx`.
+- Preview sent to An; waiting for his OK before it is final.

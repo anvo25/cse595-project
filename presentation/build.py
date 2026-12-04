@@ -1,0 +1,335 @@
+"""Fill slides 5 (PAI) and 6 (OPERA) of the draft deck in the style of slide 4 (VCD)."""
+import copy, sys
+from xml.sax.saxutils import escape
+from lxml import etree
+from pptx import Presentation
+from pptx.opc.constants import RELATIONSHIP_TYPE as RT
+from PIL import ImageFont
+
+SRC, OUT = sys.argv[1], sys.argv[2]
+import os
+FONTS = os.path.expanduser('~/.local/share/fonts')  # Carlito-*.ttf (same widths as Calibri)
+NS = ('xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" '
+      'xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" '
+      'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"')
+E = lambda inch: int(round(inch * 914400))
+WARN = []
+
+
+# ---------- text fit check with Carlito (same widths as Calibri) ----------
+_font_cache = {}
+def font(pt, bold):
+    k = (pt, bold)
+    if k not in _font_cache:
+        _font_cache[k] = ImageFont.truetype(f"{FONTS}/Carlito-{'Bold' if bold else 'Regular'}.ttf", int(pt * 10))
+    return _font_cache[k]
+
+def lines_needed(text, pt, bold, width_in):
+    f = font(pt, bold)
+    width_px = width_in * 72 * 10  # font loaded at 10x pt; 1 pt = 1/72 in
+    n, cur = 0, ''
+    for para in text.split('\n'):
+        cur, n = '', n + 1
+        for w in para.split(' '):
+            trial = (cur + ' ' + w).strip()
+            if f.getlength(trial) <= width_px:
+                cur = trial
+            else:
+                if cur:
+                    n += 1
+                cur = w
+                if f.getlength(w) > width_px:
+                    WARN.append(f'word too wide: {w!r} at {pt}pt in {width_in:.2f}in')
+    return n
+
+def check(name, paras, w, h):
+    """paras: list of (text, pt, bold, space_after_pt, line_spacing). Warn if they need more height than h."""
+    total = 0
+    for text, pt, bold, aft, ls in paras:
+        total += lines_needed(text, pt, bold, w) * pt * 1.2 * ls / 72 + aft / 72
+    if total > h + 0.01:
+        WARN.append(f'{name}: needs {total:.2f}in, box {h:.2f}in')
+    return total
+
+
+# ---------- XML builders ----------
+class Slide:
+    def __init__(self, slide, pic_part):
+        self.s = slide
+        self.tree = slide.shapes._spTree
+        self.nid = 1000
+        self.pic_rid = slide.part.relate_to(pic_part, RT.IMAGE)
+
+    def _add(self, xml):
+        el = etree.fromstring(f'<root {NS}>{xml}</root>')[0]
+        self.tree.append(el)
+
+    def _id(self, name):
+        self.nid += 1
+        return f'<p:cNvPr id="{self.nid}" name="{escape(name)}"/>'
+
+    @staticmethod
+    def clr(c, alpha=None):
+        a = f'<a:alpha val="{int(alpha * 1000)}"/>' if alpha is not None else ''
+        return f'<a:schemeClr val="{c}">{a}</a:schemeClr>'
+
+    def shape(self, name, x, y, w, h, geom='rect', fill=None, fill_alpha=None, line=None, lw=1.0, dash=None, adj=None):
+        av = f'<a:gd name="adj" fmla="val {adj}"/>' if adj is not None else ''
+        f = f'<a:solidFill>{self.clr(fill, fill_alpha)}</a:solidFill>' if fill else '<a:noFill/>'
+        d = f'<a:prstDash val="{dash}"/>' if dash else ''
+        ln = (f'<a:ln w="{int(lw * 12700)}"><a:solidFill>{self.clr(line)}</a:solidFill>{d}</a:ln>' if line else '<a:ln><a:noFill/></a:ln>')
+        self._add(f'<p:sp><p:nvSpPr>{self._id(name)}<p:cNvSpPr/><p:nvPr/></p:nvSpPr><p:spPr>'
+                  f'<a:xfrm><a:off x="{E(x)}" y="{E(y)}"/><a:ext cx="{E(w)}" cy="{E(h)}"/></a:xfrm>'
+                  f'<a:prstGeom prst="{geom}"><a:avLst>{av}</a:avLst></a:prstGeom>{f}{ln}</p:spPr>'
+                  f'<p:txBody><a:bodyPr/><a:lstStyle/><a:p><a:endParaRPr lang="en-US"/></a:p></p:txBody></p:sp>')
+
+    @staticmethod
+    def run(text, pt, color, bold=False, italic=False):
+        return (f'<a:r><a:rPr lang="en-US" sz="{int(pt * 100)}" b="{1 if bold else 0}" i="{1 if italic else 0}" dirty="0">'
+                f'<a:solidFill>{Slide.clr(color)}</a:solidFill>'
+                f'<a:latin typeface="Calibri"/><a:ea typeface="Calibri"/><a:cs typeface="Calibri"/><a:sym typeface="Calibri"/>'
+                f'</a:rPr><a:t>{escape(text)}</a:t></a:r>')
+
+    def text(self, name, x, y, w, h, paras, anchor='t', align='l', fit=True):
+        """paras: list of dicts {runs:[(text,pt,color,bold)], bullet:bool, aft:pt, align, ls}"""
+        ps, chk = [], []
+        for p in paras:
+            al = p.get('align', align)
+            ls = p.get('ls', 1.0)
+            aft = p.get('aft', 0)
+            bef = p.get('bef', 0)
+            if p.get('bullet'):
+                ppr = (f'<a:pPr marL="228600" indent="-228600" algn="{al}"><a:lnSpc><a:spcPct val="{int(ls * 100000)}"/></a:lnSpc>'
+                       f'<a:spcBef><a:spcPts val="{int(bef * 100)}"/></a:spcBef><a:spcAft><a:spcPts val="{int(aft * 100)}"/></a:spcAft>'
+                       f'<a:buClr>{self.clr(p.get("buclr", "accent1"))}</a:buClr><a:buSzPct val="100000"/><a:buFont typeface="Arial"/><a:buChar char="•"/></a:pPr>')
+            else:
+                ppr = (f'<a:pPr marL="0" indent="0" algn="{al}"><a:lnSpc><a:spcPct val="{int(ls * 100000)}"/></a:lnSpc>'
+                       f'<a:spcBef><a:spcPts val="{int(bef * 100)}"/></a:spcBef><a:spcAft><a:spcPts val="{int(aft * 100)}"/></a:spcAft><a:buNone/></a:pPr>')
+            runs = ''.join(self.run(t, pt, c, b) for t, pt, c, b in p['runs'])
+            ps.append(f'<a:p>{ppr}{runs}</a:p>')
+            txt = ''.join(t for t, *_ in p['runs'])
+            pt = max(r[1] for r in p['runs'])
+            bold = all(r[3] for r in p['runs'])
+            chk.append((txt, pt, bold, aft + bef, ls))
+        if fit:
+            check(name, chk, w - (0.25 if any(p.get('bullet') for p in paras) else 0), h)
+        self._add(f'<p:sp><p:nvSpPr>{self._id(name)}<p:cNvSpPr txBox="1"/><p:nvPr/></p:nvSpPr><p:spPr>'
+                  f'<a:xfrm><a:off x="{E(x)}" y="{E(y)}"/><a:ext cx="{E(w)}" cy="{E(h)}"/></a:xfrm>'
+                  f'<a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:noFill/><a:ln><a:noFill/></a:ln></p:spPr>'
+                  f'<p:txBody><a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" anchor="{anchor}"><a:noAutofit/></a:bodyPr>'
+                  f'<a:lstStyle/>{"".join(ps)}</p:txBody></p:sp>')
+
+    def label(self, name, x, y, w, h, text, pt, color, bold=False, align='l', anchor='t'):
+        self.text(name, x, y, w, h, [{'runs': [(t, pt, color, bold)]} for t in text.split('\n')], anchor=anchor, align=align)
+
+    def arrow(self, name, x1, y1, x2, y2, color='lt2', lw=1.25, head=True, dash=None):
+        fx = ' flipH="1"' if x2 < x1 else ''
+        fy = ' flipV="1"' if y2 < y1 else ''
+        d = f'<a:prstDash val="{dash}"/>' if dash else ''
+        tail = '<a:tailEnd type="triangle" w="med" len="med"/>' if head else ''
+        self._add(f'<p:cxnSp><p:nvCxnSpPr>{self._id(name)}<p:cNvCxnSpPr/><p:nvPr/></p:nvCxnSpPr><p:spPr>'
+                  f'<a:xfrm{fx}{fy}><a:off x="{E(min(x1, x2))}" y="{E(min(y1, y2))}"/><a:ext cx="{E(abs(x2 - x1))}" cy="{E(abs(y2 - y1))}"/></a:xfrm>'
+                  f'<a:prstGeom prst="straightConnector1"><a:avLst/></a:prstGeom><a:noFill/>'
+                  f'<a:ln w="{int(lw * 12700)}"><a:solidFill>{self.clr(color)}</a:solidFill>{d}{tail}</a:ln></p:spPr></p:cxnSp>')
+
+    def picture(self, name, x, y, w, h, descr):
+        self._add(f'<p:pic><p:nvPicPr><p:cNvPr id="{self._next()}" name="{escape(name)}" descr="{escape(descr)}"/>'
+                  f'<p:cNvPicPr><a:picLocks noChangeAspect="1"/></p:cNvPicPr><p:nvPr/></p:nvPicPr>'
+                  f'<p:blipFill><a:blip r:embed="{self.pic_rid}"/><a:stretch><a:fillRect/></a:stretch></p:blipFill>'
+                  f'<p:spPr><a:xfrm><a:off x="{E(x)}" y="{E(y)}"/><a:ext cx="{E(w)}" cy="{E(h)}"/></a:xfrm>'
+                  f'<a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:ln w="9525"><a:solidFill>{self.clr("accent4")}</a:solidFill></a:ln></p:spPr></p:pic>')
+
+    def _next(self):
+        self.nid += 1
+        return self.nid
+
+    # ---- deck-specific pieces (copied from the VCD slide's look) ----
+    def panel(self, x, y, w, h, letter, title):
+        self.shape(f'Panel {letter}', x, y, w, h, 'roundRect', fill='dk2', line='accent4', lw=1, adj=2909)
+        self.shape(f'Badge {letter}', x + 0.25, y + 0.22, 0.36, 0.36, 'ellipse', fill='accent6', line='accent1', lw=1)
+        self.label(f'Badge {letter} text', x + 0.25, y + 0.22, 0.36, 0.36, letter, 13, 'accent1', True, 'ctr', 'ctr')
+        self.label(f'Panel {letter} title', x + 0.75, y + 0.2, w - 1.0, 0.4, title, 16, 'lt1', True, 'l', 'ctr')
+
+    def pill(self, name, x, y, w, h, text, active=True):
+        self.shape(name, x, y, w, h, 'roundRect', fill='accent5', line='accent1' if active else 'accent4', lw=1, adj=50000)
+        self.label(name + ' text', x, y, w, h, text, 12, 'lt1', True, 'ctr', 'ctr')
+
+    def bar(self, name, x, y, frac, color, track=1.0):
+        self.shape(name + ' track', x, y, track, 0.2, 'rect', fill='accent5')
+        if frac > 0:
+            self.shape(name + ' fill', x, y, track * frac, 0.2, 'rect', fill=color)
+
+    def bullets(self, x, y, w, h, groups):
+        paras = []
+        for gi, (head, items) in enumerate(groups):
+            paras.append({'runs': [(head, 14, 'accent1', True)], 'aft': 5, 'bef': 12 if gi else 0})
+            for it in items:
+                paras.append({'runs': [(it, 16, 'lt1', False)], 'bullet': True, 'aft': 8, 'ls': 1.0})
+        self.text('Plain-words bullets', x, y, w, h, paras)
+
+    def pipeline(self, highlights, callouts):
+        """Panel c: Image -> Vision encoder -> Language model -> Next-word scores -> Pick the word."""
+        names = ['Image', 'Vision encoder', 'Language model', 'Next-word scores', 'Pick the word']
+        x0, y, w, h, gap = 5.23, 5.42, 1.15, 0.56, 0.38
+        xs = [x0 + i * (w + gap) for i in range(5)]
+        self.label('Words in', xs[2] - 0.55, 4.96, w + 1.1, 0.24, '+ question and words so far', 10, 'lt2', False, 'ctr', 'b')
+        self.arrow('Words in arrow', xs[2] + w / 2, 5.22, xs[2] + w / 2, y - 0.02)
+        for i, (nx, nm) in enumerate(zip(xs, names)):
+            on = i in highlights
+            self.shape(f'Stage {nm}', nx, y, w, h, 'roundRect', fill='accent6' if on else 'accent5',
+                       line='accent1' if on else 'accent4', lw=1.75 if on else 1, adj=16667)
+            self.label(f'Stage {nm} text', nx + 0.05, y, w - 0.1, h, nm, 12, 'lt1' if on else 'lt2', on, 'ctr', 'ctr')
+            if i < 4:
+                self.arrow(f'Stage arrow {i}', nx + w + 0.04, y + h / 2, xs[i + 1] - 0.04, y + h / 2)
+        for i, txt in callouts.items():
+            self.label(f'Callout {i}', xs[i] - 0.15, y + h + 0.08, w + 0.3, 0.5, txt, 12, 'accent1', True, 'ctr', 't')
+        self.label('Weights note', 5.23, 6.52, 7.0, 0.24, 'The model itself never changes. No retraining.', 11, 'lt2')
+
+
+def credit(sl):
+    sl.label('Photo credit', 6.9, 7.02, 5.2, 0.3, 'Puppy photo: “Beagle puppy sitting on grass”, Wikimedia Commons, CC BY-SA 3.0',
+             9, 'lt2', False, 'r', 'ctr')
+
+
+prs = Presentation(SRC)
+vcd, pai_s, opera_s = prs.slides[3], prs.slides[4], prs.slides[5]
+# the puppy image used on the VCD slide (336x336, "Real image")
+pic = [sh for sh in vcd.shapes if sh.name == 'Google Shape;208;p5'][0]
+pic_part = vcd.part.related_part(pic._element.blipFill.blip.rEmbed)
+
+# ======================= PAI =======================
+s = Slide(pai_s, pic_part)
+s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'In plain words')
+s.bullets(0.85, 2.05, 3.7, 4.65, [
+    ('How it works', [
+        'LLaVA forgets the image as it writes',
+        'So we make it look at the image more',
+        'Then we ask again with no image',
+        'Words it still says come from habit',
+        'We subtract those habit words',
+    ]),
+    ('Our extension', [
+        'The original skips the very first word',
+        'We boost that first word too',
+        'On POPE, that word is the Yes or No',
+    ]),
+])
+
+s.panel(4.98, 1.4, 7.75, 2.75, 'b', 'Example: picking the next word')
+# row 1: image + words, look harder
+s.picture('Example image', 5.28, 2.15, 0.8, 0.8, 'Beagle puppy sitting on grass')
+s.label('Row 1 label', 6.18, 2.17, 1.3, 0.28, 'Look harder', 11, 'accent1', True)
+s.arrow('Row 1 in', 6.18, 2.65, 6.48, 2.65)
+s.pill('LLaVA 1', 6.53, 2.43, 0.9, 0.44, 'LLaVA')
+s.arrow('Row 1 out', 7.48, 2.65, 7.76, 2.65)
+s.label('R1 dog', 7.83, 2.27, 0.5, 0.28, 'dog', 11, 'lt2')
+s.bar('R1 dog bar', 8.33, 2.31, 0.85, 'accent1')
+s.label('R1 ball', 7.83, 2.61, 0.5, 0.28, 'ball', 11, 'lt2')
+s.bar('R1 ball bar', 8.33, 2.65, 0.45, 'accent1')
+# row 2: same words, no image
+s.shape('No image box', 5.28, 3.15, 0.8, 0.8, 'rect', line='accent4', lw=1, dash='dash')
+s.label('No image box text', 5.28, 3.15, 0.8, 0.8, 'no image', 10, 'lt2', False, 'ctr', 'ctr')
+s.label('Row 2 label', 6.18, 3.17, 1.3, 0.28, 'Words only', 11, 'lt2')
+s.arrow('Row 2 in', 6.18, 3.65, 6.48, 3.65)
+s.pill('LLaVA 2', 6.53, 3.43, 0.9, 0.44, 'LLaVA')
+s.arrow('Row 2 out', 7.48, 3.65, 7.76, 3.65)
+s.label('R2 dog', 7.83, 3.27, 0.5, 0.28, 'dog', 11, 'lt2')
+s.bar('R2 dog bar', 8.33, 3.31, 0.35, 'lt2')
+s.label('R2 ball', 7.83, 3.61, 0.5, 0.28, 'ball', 11, 'lt2')
+s.bar('R2 ball bar', 8.33, 3.65, 0.6, 'lt2')
+s.label('Scores caption', 7.83, 3.92, 1.6, 0.22, 'next-word scores', 10, 'lt2')
+# subtract
+s.arrow('To subtract 1', 9.38, 2.66, 9.5, 2.95)
+s.arrow('To subtract 2', 9.38, 3.66, 9.5, 3.45)
+s.shape('Subtract box', 9.53, 2.65, 1.55, 1.2, 'roundRect', fill='accent6', line='accent1', lw=1, adj=6667)
+s.text('Subtract text', 9.6, 2.7, 1.41, 1.1, [
+    {'runs': [('Subtract', 13, 'accent1', True)], 'align': 'ctr', 'aft': 3},
+    {'runs': [('look harder', 11, 'lt1', False)], 'align': 'ctr'},
+    {'runs': [('− words only', 11, 'lt1', False)], 'align': 'ctr', 'aft': 3},
+    {'runs': [('habit words drop', 11, 'lt2', False)], 'align': 'ctr'},
+], anchor='ctr')
+s.arrow('To final', 11.13, 3.25, 11.38, 3.25)
+s.label('Final label', 11.43, 2.6, 1.2, 0.28, 'Final scores', 11, 'lt2')
+s.label('F dog', 11.43, 2.92, 0.5, 0.28, 'dog', 11, 'lt2')
+s.bar('F dog bar', 11.93, 2.96, 0.95, 'accent3', track=0.6)
+s.label('F ball', 11.43, 3.26, 0.5, 0.28, 'ball', 11, 'lt2')
+s.bar('F ball bar', 11.93, 3.3, 0.08, 'accent2', track=0.6)
+s.label('Winner', 11.43, 3.6, 1.3, 0.28, '“dog” wins', 11, 'accent3', True)
+
+s.panel(4.98, 4.38, 7.75, 2.48, 'c', 'Where we step in')
+s.pipeline({2, 3}, {2: '① look at the\nimage more', 3: '② subtract the\nno-image scores'})
+credit(s)
+pai_s.notes_slide.notes_text_frame.text = (
+    "PAI means Paying More Attention to Image. As LLaVA writes a long answer, it slowly stops looking at the image. "
+    "So at every word, PAI turns up the attention to the image. Then it asks the same question with no image. "
+    "Words the model would say even without the image come from habit, so PAI subtracts them. "
+    "Our extension: the original code skips the boost on the very first word. On POPE that first word is the Yes or No answer, so we boost it too.")
+
+# ======================= OPERA =======================
+s = Slide(opera_s, pic_part)
+s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'In plain words')
+s.bullets(0.85, 2.05, 3.7, 4.65, [
+    ('How it works', [
+        'Before a mistake, LLaVA looks away',
+        'It stares at an old word, like “.”',
+        'We try a few sentences at once',
+        'Staring sentences get a penalty',
+        'Still staring? Go back and retry',
+    ]),
+    ('Our extension', [
+        'Score all sentences on one scale',
+        'Fade out the image bonus slowly',
+    ]),
+])
+
+s.panel(4.98, 1.4, 7.75, 2.75, 'b', 'Example: catching the stare')
+s.picture('Example image', 5.28, 2.15, 0.8, 0.8, 'Beagle puppy sitting on grass')
+s.label('Caption so far label', 5.28, 3.03, 1.8, 0.22, 'Caption so far', 10, 'lt2')
+s.text('Caption so far', 5.28, 3.25, 1.8, 0.8, [
+    {'runs': [('“A puppy sits on the grass. There is also a ___”', 11, 'lt1', False)]}])
+# attention grid
+s.label('Grid title', 7.25, 2.08, 2.5, 0.24, 'Where each new word looks', 11, 'lt2')
+cols = ['image', 'puppy', 'grass', '“.”', 'new']
+rows = ['There', 'is', 'also', 'a']
+gx, gy, cw, ch = 7.75, 2.58, 0.4, 0.27
+vals = [  # attention share, made up to show the pattern
+    [0.45, 0.15, 0.15, 0.80, 0.10],
+    [0.30, 0.10, 0.10, 0.85, 0.20],
+    [0.20, 0.10, 0.10, 0.90, 0.20],
+    [0.12, 0.08, 0.08, 0.92, 0.25],
+]
+for j, c in enumerate(cols):
+    s.label(f'Col {c}', gx + j * cw - 0.05, gy - 0.25, cw + 0.1, 0.22, c, 10,
+            'accent2' if c == '“.”' else 'lt2', c == '“.”', 'ctr', 'b')
+for i, r in enumerate(rows):
+    s.label(f'Row {r}', gx - 0.55, gy + i * ch, 0.5, ch, r, 10, 'lt2', False, 'r', 'ctr')
+    for j in range(len(cols)):
+        v = vals[i][j]
+        s.shape(f'Cell {i}{j}', gx + j * cw, gy + i * ch, cw, ch, 'rect',
+                fill='accent2' if j == 3 else 'accent1', fill_alpha=round(v * 100), line='accent4', lw=0.5)
+s.shape('Stare outline', gx + 3 * cw - 0.02, gy - 0.02, cw + 0.04, 4 * ch + 0.04, 'rect', line='accent2', lw=2)
+s.label('Grid note', 7.2, 3.74, 2.6, 0.24, 'New words stare at the “.”', 11, 'accent2', True, 'ctr')
+s.arrow('To candidates', 9.85, 3.0, 10.05, 3.0)
+# candidates
+s.shape('Cand bad', 10.1, 2.12, 2.43, 0.74, 'roundRect', fill='accent5', line='accent2', lw=1.25, adj=12000)
+s.text('Cand bad text', 10.22, 2.16, 2.2, 0.66, [
+    {'runs': [('“…also a ball.”', 12, 'lt1', False)], 'aft': 2},
+    {'runs': [('✕ stares at “.” → penalty', 11, 'accent2', True)]}], anchor='ctr')
+s.shape('Cand good', 10.1, 2.96, 2.43, 0.74, 'roundRect', fill='accent5', line='accent3', lw=1.25, adj=12000)
+s.text('Cand good text', 10.22, 3.0, 2.2, 0.66, [
+    {'runs': [('“…a yellow collar.”', 12, 'lt1', False)], 'aft': 2},
+    {'runs': [('✓ looks at the image → kept', 11, 'accent3', True)]}], anchor='ctr')
+s.label('Rollback note', 10.1, 3.76, 2.43, 0.3, 'Keeps staring? Go back and retry.', 10, 'lt2', False, 'ctr')
+
+s.panel(4.98, 4.38, 7.75, 2.48, 'c', 'Where we step in')
+s.pipeline({2, 4}, {2: '① watch where\nit looks', 4: '② penalty, or\ngo back'})
+credit(s)
+opera_s.notes_slide.notes_text_frame.text = (
+    "OPERA watches where the model looks while it writes. Right before a hallucination, new words often stop looking at the image "
+    "and stare at an earlier word, like the period at the end of a sentence. OPERA keeps a few possible sentences at once, "
+    "and gives a penalty to the ones that show this stare. If the stare keeps coming back, it goes back to that word and tries a different one. "
+    "Our extension: we put all candidates' scores on the same scale, and lower the image bonus slowly instead of switching it off at a fixed point.")
+
+prs.save(OUT)
+print('saved', OUT)
+print('\n'.join(WARN) if WARN else 'text fit: all boxes OK')
