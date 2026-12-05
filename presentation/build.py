@@ -139,6 +139,14 @@ class Slide:
                   f'<p:spPr><a:xfrm><a:off x="{E(x)}" y="{E(y)}"/><a:ext cx="{E(w)}" cy="{E(h)}"/></a:xfrm>'
                   f'<a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:ln w="9525"><a:solidFill>{self.clr("accent4")}</a:solidFill></a:ln></p:spPr></p:pic>')
 
+    def image(self, name, path, x, y, w, h, descr):
+        _, rid = self.s.part.get_or_add_image_part(path)
+        self._add(f'<p:pic><p:nvPicPr><p:cNvPr id="{self._next()}" name="{escape(name)}" descr="{escape(descr)}"/>'
+                  f'<p:cNvPicPr><a:picLocks noChangeAspect="1"/></p:cNvPicPr><p:nvPr/></p:nvPicPr>'
+                  f'<p:blipFill><a:blip r:embed="{rid}"/><a:stretch><a:fillRect/></a:stretch></p:blipFill>'
+                  f'<p:spPr><a:xfrm><a:off x="{E(x)}" y="{E(y)}"/><a:ext cx="{E(w)}" cy="{E(h)}"/></a:xfrm>'
+                  f'<a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:ln w="9525"><a:solidFill>{self.clr("accent4")}</a:solidFill></a:ln></p:spPr></p:pic>')
+
     def _next(self):
         self.nid += 1
         return self.nid
@@ -339,6 +347,117 @@ opera_s.notes_slide.notes_text_frame.text = (
     "and gives a penalty to the candidates that show this pattern. If the pattern keeps repeating, OPERA rolls back to the summary token "
     "and picks a different next token. Our extension: we normalize the image-attention reward across candidates, "
     "and decay its weight gradually over the answer instead of switching it off at a fixed point.")
+
+# ======================= RESULTS: QUANTITATIVE (slide 7) =======================
+res_q = prs.slides[6]
+res_q.shapes.title.text_frame.paragraphs[0].runs[0].text = 'Results: quantitative'
+s = Slide(res_q, pic_part)
+s.panel(0.6, 1.4, 7.55, 5.46, 'a', 'CHAIR and POPE on our shared subset')
+TABLE = [  # CHAIRs, CHAIRi, recall, POPE F1 random, popular, adversarial (root README.md)
+    ('VCD (Moses)', [('LLaVA baseline', [54.0, 14.7, 79.2, 87.1, 86.9, 81.1]),
+                     ('VCD original (noise)', [52.0, 14.0, 83.2, 85.7, 85.2, 80.1]),
+                     ('+ extension (blur)', [66.0, 18.9, 84.4, 85.2, 85.5, 80.7])]),
+    ('PAI (An)', [('LLaVA baseline', [64.0, 17.1, 77.3, 86.3, 85.4, 80.5]),
+                  ('PAI original', [54.0, 15.4, 81.8, 87.2, 85.9, 80.7]),
+                  ('+ extension (first token)', [50.0, 14.2, 77.3, 87.3, 86.6, 81.1])]),
+    ('OPERA (Om)', [('LLaVA baseline', [62.0, 17.6, 76.7, 86.9, 85.8, 80.9]),
+                    ('OPERA original', [46.0, 12.6, 81.8, 88.0, 87.3, 82.1]),
+                    ('+ extension (normalized)', [56.0, 13.4, 77.3, 86.4, 85.9, 81.1])]),
+]
+HEADS = ['CHAIRs ↓', 'CHAIRi ↓', 'Recall ↑', 'POPE F1\nrandom ↑', 'POPE F1\npopular ↑', 'POPE F1\nadvers. ↑']
+LOWER = [True, True, False, False, False, False]
+tx, lw_, cw_, ty, rh = 0.85, 1.95, 0.85, 2.05, 0.28
+for j, h in enumerate(HEADS):
+    s.label(f'Head {j}', tx + lw_ + j * cw_, ty, cw_, 0.42, h, 10, 'lt2', True, 'ctr', 'b')
+s.shape('Head rule', tx, ty + 0.48, lw_ + 6 * cw_, 0.0, 'rect', line='accent4', lw=1)
+y = ty + 0.55
+for team, rows in TABLE:
+    s.label(f'Team {team}', tx, y, lw_ + 6 * cw_, rh, team, 12, 'accent1', True, 'l', 'ctr')
+    y += rh
+    base = rows[0][1]
+    for name, vals in rows:
+        is_base = name.startswith('LLaVA')
+        s.label(f'Row {team} {name}', tx + 0.15, y, lw_ - 0.15, rh, name, 11, 'lt2' if is_base else 'lt1', False, 'l', 'ctr')
+        for j, v in enumerate(vals):
+            runs = [(f'{v:.1f}', 12, 'lt2' if is_base else 'lt1', False)]
+            if not is_base:
+                d = round(v - base[j], 1)
+                good = (d < 0) if LOWER[j] else (d > 0)
+                runs.append((f' {"+" if d > 0 else "−" if d < 0 else "±"}{abs(d):.1f}', 9,
+                             'lt2' if d == 0 else ('accent3' if good else 'accent2'), True))
+            s.text(f'Cell {team} {name} {j}', tx + lw_ + j * cw_, y, cw_, rh, [{'runs': runs, 'align': 'ctr'}], anchor='ctr', fit=False)
+        y += rh
+    y += 0.04
+s.text('Table note', tx, 6.22, 7.05, 0.55, [{'runs': [(
+    'LLaVA-1.5-7B, 5 beams. CHAIR: 50 COCO images. POPE: 500 questions per split. Small numbers show the change from each '
+    'team’s own baseline (green = better, red = worse), since each method ran in its own codebase.', 10, 'lt2', False)]}])
+
+s.panel(8.38, 1.4, 4.35, 5.46, 'b', 'Findings')
+s.text('Findings', 8.63, 2.05, 3.9, 4.7, [
+    {'runs': [(t, 14, 'lt1', False)], 'bullet': True, 'aft': 9} for t in [
+        'OPERA reduces hallucination the most. CHAIRs falls from 62 to 46, and POPE F1 rises on all three splits.',
+        'OPERA is also the slowest, at about 44 s per caption compared with 7 s for plain beam search.',
+        'Our PAI extension beats the PAI original. CHAIRs drops 14 points instead of 10, and POPE F1 is higher on every split.',
+        'VCD barely changes CHAIRs and lowers POPE F1, because the model answers “yes” more often.',
+        'Only the PAI extension beats its original. The OPERA and VCD extensions do worse on captions.',
+        'The gaps are small, since one image moves CHAIRs by 2 points on 50 images.',
+    ]])
+res_q.notes_slide.notes_text_frame.text = (
+    "This table compares all three methods on the same subset. Each method is compared with its own LLaVA baseline, because each ran in its own codebase. "
+    "Green means better than that baseline and red means worse. OPERA gives the largest drop in CHAIRs, from 62 to 46, and improves POPE F1 on every split, "
+    "but it is about six times slower. Our PAI extension beats the PAI original on CHAIRs and on all POPE splits. VCD barely helps captions and lowers POPE F1, "
+    "because the model says yes more often. Only one of our three extensions beats its original. With 50 images, one image moves CHAIRs by 2 points, so these gaps are small.")
+
+# ======================= RESULTS: QUALITATIVE (new slide 8) =======================
+lay = res_q.slide_layout
+res_l = prs.slides.add_slide(lay)
+for ph in list(res_l.placeholders):
+    ph._element.getparent().remove(ph._element)
+for sh in res_q.shapes:
+    if sh.is_placeholder:
+        res_l.shapes._spTree.append(copy.deepcopy(sh._element))
+res_l.shapes.title.text_frame.paragraphs[0].runs[0].text = 'Results: qualitative'
+ids = prs.slides._sldIdLst
+el = ids[-1]; ids.remove(el); ids.insert(7, el)
+s = Slide(res_l, pic_part)
+R, G, M = 'accent2', 'accent3', 'lt2'
+def example(x, letter, title, img, iw, ih, rows):
+    s.panel(x, 1.4, 4.0, 5.46, letter, title)
+    s.image(f'Example {letter} image', img, x + (4.0 - iw) / 2, 2.02, iw, ih, 'COCO validation image')
+    paras = []
+    for ok, label, parts in rows:
+        runs = [('✓ ' if ok else '✗ ', 12, G if ok else R, True), (label + '  ', 12, 'accent1', True)]
+        for i, part in enumerate(parts):
+            runs.append((part, 12, R if i % 2 else 'lt1', bool(i % 2)))
+        paras.append({'runs': runs, 'aft': 6})
+    s.text(f'Example {letter} captions', x + 0.25, 4.3, 3.5, 2.45, paras)
+example(0.6, 'a', 'Image 73: invented cars', 'assets/coco_73.jpg', 1.85, 2.1, [
+    (False, 'LLaVA', ['“…there are ', 'two cars', ' visible in the scene.”']),
+    (True, 'OPERA', ['“…two other motorcycles visible in the background…” (no cars)']),
+    (False, 'OPERA + ext.', ['“…there are ', 'two cars', ' in the scene.”']),
+    (False, 'PAI', ['“…there are ', 'two cars', ' in the scene. A ', 'person', ' is also present…”']),
+    (False, 'PAI + ext.', ['“…', 'two cars', ' visible in the background… A ', 'person', ' can also be seen…”']),
+])
+example(4.78, 'b', 'Image 42: invented backpack', 'assets/coco_42.jpg', 2.81, 2.1, [
+    (False, 'LLaVA', ['“…there is a ', 'backpack', ' located on the left side of the scene…”']),
+    (False, 'PAI', ['“…there is a ', 'backpack', ' located on the left side of the scene.”']),
+    (True, 'PAI + ext.', ['“…a brown dog is curled up and sleeping on a shelf filled with various shoes.” (no backpack)']),
+])
+s.label('Example b note', 5.03, 6.2, 3.5, 0.55, 'Baseline and PAI captions here come from PAI’s codebase. OPERA’s baseline did not invent the backpack on this image.', 10, 'lt2')
+s.panel(8.96, 1.4, 3.77, 5.46, 'c', 'Findings')
+s.text('Findings', 9.21, 2.05, 3.32, 4.7, [
+    {'runs': [(t, 14, 'lt1', False)], 'bullet': True, 'aft': 9} for t in [
+        'LLaVA invents objects that often appear with the scene, such as cars next to a parked motorcycle or a backpack next to shoes.',
+        'OPERA removes the invented cars, but the OPERA extension and both PAI versions keep them.',
+        'Our PAI extension removes the invented backpack, which the baseline and the PAI original both keep.',
+        'Some errors are not COCO objects, so CHAIR misses them. OPERA and our PAI extension both describe a “sidecar” that is not there.',
+    ]])
+s.label('Image credit', 6.9, 7.02, 5.2, 0.3, 'Images: COCO 2014 validation set, ids 73 and 42', 9, 'lt2', False, 'r', 'ctr')
+res_l.notes_slide.notes_text_frame.text = (
+    "Here are two captions from the CHAIR subset. Red words are objects that are not in the image. On image 73, LLaVA says there are two cars, "
+    "which often appear next to a parked motorcycle. OPERA removes the cars, but the OPERA extension and both PAI versions keep them. "
+    "On image 42, LLaVA and the PAI original invent a backpack next to the shoes, and our PAI extension removes it. "
+    "Some errors are not COCO objects, so CHAIR does not count them. For example, OPERA and our PAI extension describe a sidecar that is not there.")
 
 prs.save(OUT)
 print('saved', OUT)
