@@ -172,10 +172,10 @@ class Slide:
 
     def pipeline(self, highlights, callouts):
         """Panel c: Image -> Vision encoder -> Language model -> Next-word scores -> Pick the word."""
-        names = ['Image', 'Vision encoder', 'Language model', 'Next-word scores', 'Pick the word']
+        names = ['Image', 'Vision encoder', 'Language model', 'Next-token logits', 'Decoding']
         x0, y, w, h, gap = 5.23, 5.42, 1.15, 0.56, 0.38
         xs = [x0 + i * (w + gap) for i in range(5)]
-        self.label('Words in', xs[2] - 0.55, 4.96, w + 1.1, 0.24, '+ question and words so far', 10, 'lt2', False, 'ctr', 'b')
+        self.label('Words in', xs[2] - 0.55, 4.96, w + 1.1, 0.24, '+ prompt and generated tokens', 10, 'lt2', False, 'ctr', 'b')
         self.arrow('Words in arrow', xs[2] + w / 2, 5.22, xs[2] + w / 2, y - 0.02)
         for i, (nx, nm) in enumerate(zip(xs, names)):
             on = i in highlights
@@ -185,8 +185,8 @@ class Slide:
             if i < 4:
                 self.arrow(f'Stage arrow {i}', nx + w + 0.04, y + h / 2, xs[i + 1] - 0.04, y + h / 2)
         for i, txt in callouts.items():
-            self.label(f'Callout {i}', xs[i] - 0.15, y + h + 0.08, w + 0.3, 0.5, txt, 12, 'accent1', True, 'ctr', 't')
-        self.label('Weights note', 5.23, 6.52, 7.0, 0.24, 'The model itself never changes. No retraining.', 11, 'lt2')
+            self.label(f'Callout {i}', xs[i] - 0.25, y + h + 0.08, w + 0.5, 0.5, txt, 12, 'accent1', True, 'ctr', 't')
+        self.label('Weights note', 5.23, 6.52, 7.0, 0.24, 'Training-free: the model weights never change.', 11, 'lt2')
 
 
 def credit(sl):
@@ -204,21 +204,21 @@ pic_part = vcd.part.related_part(pic._element.blipFill.blip.rEmbed)
 s = Slide(pai_s, pic_part)
 s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'What is PAI?')
 s.bullets(0.85, 2.05, 3.7, 4.65, [
-    ('Main idea', 'LLaVA makes things up when it ignores the image, so PAI makes it look again.'),
+    ('Main idea', 'LLaVA hallucinates when it relies on the language prior, so PAI boosts image attention and removes the prior.'),
     ('How it works', [
-        'PAI makes LLaVA pay more attention to the image.',
-        'It also asks again with no image.',
-        'Words it still picks are just guesses.',
-        'PAI lowers the scores of those guesses.',
+        'PAI boosts attention to image tokens.',
+        'It reruns the prompt with no image.',
+        'Those logits are the language prior.',
+        'PAI subtracts the prior logits.',
     ]),
     ('Our extension', [
-        'The original code skips the first word.',
-        'We boost the first word too.',
-        'On POPE, that word is the Yes or No.',
+        'The official code skips the first token.',
+        'We boost the first token too.',
+        'On POPE, it is the Yes/No answer.',
     ]),
 ])
 
-s.panel(4.98, 1.4, 7.75, 2.75, 'b', 'Example: picking the next word')
+s.panel(4.98, 1.4, 7.75, 2.75, 'b', 'Example: scoring the next token')
 s.text('Prompt line', 5.28, 2.0, 7.2, 0.24, [{'runs': [
     ('Prompt: ', 11, 'lt2', False), ('“Describe this image.”', 11, 'lt1', False),
     ('      Answer so far: ', 11, 'lt2', False), ('“A puppy sits on the grass. There is also a ___”', 11, 'lt1', False)]}])
@@ -227,7 +227,7 @@ s.picture('Example image', 5.28, 2.36, 0.62, 0.62, 'Beagle puppy sitting on gras
 s.label('Row 1 label', 6.05, 2.3, 1.75, 0.24, 'Image + prompt', 11, 'accent1', True)
 s.arrow('Row 1 in', 5.97, 2.77, 6.48, 2.77)
 s.pill('LLaVA 1', 6.53, 2.57, 0.9, 0.4, 'LLaVA')
-s.label('Row 1 note', 6.08, 2.99, 1.8, 0.2, 'image gets more attention', 9, 'accent1', True, 'ctr')
+s.label('Row 1 note', 6.08, 2.99, 1.8, 0.2, 'image attention boosted', 9, 'accent1', True, 'ctr')
 s.arrow('Row 1 out', 7.48, 2.77, 7.76, 2.77)
 s.label('R1 collar', 7.83, 2.47, 0.55, 0.28, 'collar', 11, 'lt2')
 s.bar('R1 collar bar', 8.38, 2.51, 0.8, 'accent1')
@@ -244,7 +244,7 @@ s.label('R2 collar', 7.83, 3.4, 0.55, 0.28, 'collar', 11, 'lt2')
 s.bar('R2 collar bar', 8.38, 3.44, 0.25, 'lt2')
 s.label('R2 ball', 7.83, 3.74, 0.55, 0.28, 'ball', 11, 'lt2')
 s.bar('R2 ball bar', 8.38, 3.78, 0.7, 'lt2')
-s.label('Scores caption', 7.83, 3.99, 1.6, 0.16, 'next-word scores', 9, 'lt2')
+s.label('Scores caption', 7.83, 3.99, 1.6, 0.16, 'next-token logits', 9, 'lt2')
 # subtract
 s.arrow('To subtract 1', 9.43, 2.8, 9.53, 2.95)
 s.arrow('To subtract 2', 9.43, 3.7, 9.53, 3.5)
@@ -253,49 +253,51 @@ s.text('Subtract text', 9.65, 2.67, 1.41, 1.1, [
     {'runs': [('Subtract', 13, 'accent1', True)], 'align': 'ctr', 'aft': 3},
     {'runs': [('image + prompt', 11, 'lt1', False)], 'align': 'ctr'},
     {'runs': [('− prompt only', 11, 'lt1', False)], 'align': 'ctr', 'aft': 3},
-    {'runs': [('guesses drop', 11, 'lt2', False)], 'align': 'ctr'},
+    {'runs': [('prior removed', 11, 'lt2', False)], 'align': 'ctr'},
 ], anchor='ctr')
 s.arrow('To final', 11.18, 3.22, 11.38, 3.22)
-s.label('Final label', 11.43, 2.57, 1.2, 0.28, 'Final scores', 11, 'lt2')
+s.label('Final label', 11.43, 2.57, 1.2, 0.28, 'Final logits', 11, 'lt2')
 s.label('F collar', 11.43, 2.89, 0.5, 0.28, 'collar', 11, 'lt2')
 s.bar('F collar bar', 11.95, 2.93, 0.95, 'accent3', track=0.6)
 s.label('F ball', 11.43, 3.23, 0.5, 0.28, 'ball', 11, 'lt2')
 s.bar('F ball bar', 11.95, 3.27, 0.08, 'accent2', track=0.6)
 s.label('Winner', 11.43, 3.57, 1.3, 0.28, '“collar” wins', 11, 'accent3', True)
 
-s.panel(4.98, 4.38, 7.75, 2.48, 'c', 'Where we step in')
-s.pipeline({2, 3}, {2: '① It looks at the\nimage more.', 3: '② It subtracts the\nno-image scores.'})
+s.panel(4.98, 4.38, 7.75, 2.48, 'c', 'Where PAI acts')
+s.pipeline({2, 3}, {2: '① Scale up image\nattention.', 3: '② Subtract text-only\nlogits.'})
 credit(s)
 pai_s.notes_slide.notes_text_frame.text = (
-    "PAI means Paying More Attention to Image. As LLaVA writes a long answer, it slowly stops looking at the image. "
-    "So at every word, PAI turns up the attention to the image. Then it asks the same question with no image. "
-    "Words the model would say even without the image are just guesses, so PAI lowers their scores. In the example, the prompt is Describe this image and the answer so far ends with There is also a. With the image, collar is the top word, because the puppy wears a yellow collar. Without the image, ball is the top word, which is a guess. After the subtraction, collar wins. "
-    "Our extension: the original code skips the boost on the very first word. On POPE that first word is the Yes or No answer, so we boost it too.")
+    "PAI stands for Paying More Attention to Image. LLaVA hallucinates when it relies on its language prior instead of the image. "
+    "PAI fixes this at decoding time in two steps. First, it scales up the attention to the image tokens in the language model. "
+    "Second, it runs the same prompt without the image. Those text-only logits are the language prior, and PAI subtracts them from the image logits. "
+    "In the example, the answer so far ends with There is also a. With the image, collar has the highest logit, because the puppy wears a yellow collar. "
+    "With the prompt only, ball has the highest logit, which comes from the prior. After the subtraction, collar wins. "
+    "Our extension: the official code skips the attention boost at the first generated token. On POPE that token is the Yes or No answer, so we boost it too.")
 
 # ======================= OPERA =======================
 s = Slide(opera_s, pic_part)
 s.panel(0.6, 1.4, 4.15, 5.46, 'a', 'What is OPERA?')
 s.bullets(0.85, 2.05, 3.7, 4.65, [
-    ('Main idea', 'LLaVA makes mistakes right after it stops looking at the image, so OPERA catches that moment.'),
+    ('Main idea', 'Hallucinations follow attention piling onto summary tokens, so OPERA penalizes this in beam search.'),
     ('How it works', [
-        'Instead, LLaVA stares at an earlier word, like a period.',
-        'OPERA tries a few sentences at once.',
-        'Sentences with this stare get a penalty.',
-        'If it keeps staring, OPERA goes back.',
+        'New tokens attend to a summary token.',
+        'OPERA keeps several beam candidates.',
+        'This pattern gets a penalty.',
+        'If it repeats, OPERA rolls back.',
     ]),
     ('Our extension', [
-        'We score all sentences on one scale.',
-        'We lower the image bonus slowly.',
+        'We normalize the image-attention reward across candidates.',
+        'We decay its weight gradually.',
     ]),
 ])
 
-s.panel(4.98, 1.4, 7.75, 2.75, 'b', 'Example: catching the stare')
+s.panel(4.98, 1.4, 7.75, 2.75, 'b', 'Example: the attention pattern')
 s.picture('Example image', 5.28, 2.15, 0.8, 0.8, 'Beagle puppy sitting on grass')
 s.label('Caption so far label', 5.28, 3.03, 1.8, 0.22, 'Caption so far', 10, 'lt2')
 s.text('Caption so far', 5.28, 3.25, 1.8, 0.8, [
     {'runs': [('“A puppy sits on the grass. There is also a ___”', 11, 'lt1', False)]}])
 # attention grid
-s.label('Grid title', 7.25, 2.08, 2.5, 0.24, 'Where each new word looks', 11, 'lt2')
+s.label('Grid title', 7.25, 2.08, 2.5, 0.24, 'Attention of each new token', 11, 'lt2')
 cols = ['image', 'puppy', 'grass', '“.”', 'new']
 rows = ['There', 'is', 'also', 'a']
 gx, gy, cw, ch = 7.75, 2.58, 0.4, 0.27
@@ -315,27 +317,28 @@ for i, r in enumerate(rows):
         s.shape(f'Cell {i}{j}', gx + j * cw, gy + i * ch, cw, ch, 'rect',
                 fill='accent2' if j == 3 else 'accent1', fill_alpha=round(v * 100), line='accent4', lw=0.5)
 s.shape('Stare outline', gx + 3 * cw - 0.02, gy - 0.02, cw + 0.04, 4 * ch + 0.04, 'rect', line='accent2', lw=2)
-s.label('Grid note', 7.2, 3.74, 2.6, 0.24, 'New words stare at the “.”', 11, 'accent2', True, 'ctr')
+s.label('Grid note', 7.2, 3.74, 2.6, 0.24, 'Attention piles onto “.”', 11, 'accent2', True, 'ctr')
 s.arrow('To candidates', 9.85, 3.0, 10.05, 3.0)
 # candidates
 s.shape('Cand bad', 10.1, 2.12, 2.43, 0.74, 'roundRect', fill='accent5', line='accent2', lw=1.25, adj=12000)
 s.text('Cand bad text', 10.22, 2.16, 2.2, 0.66, [
     {'runs': [('“…also a ball.”', 12, 'lt1', False)], 'aft': 2},
-    {'runs': [('✕ stares at “.” → penalty', 11, 'accent2', True)]}], anchor='ctr')
+    {'runs': [('✕ attends to “.” → penalty', 11, 'accent2', True)]}], anchor='ctr')
 s.shape('Cand good', 10.1, 2.96, 2.43, 0.74, 'roundRect', fill='accent5', line='accent3', lw=1.25, adj=12000)
 s.text('Cand good text', 10.22, 3.0, 2.2, 0.66, [
     {'runs': [('“…a yellow collar.”', 12, 'lt1', False)], 'aft': 2},
-    {'runs': [('✓ looks at the image → kept', 11, 'accent3', True)]}], anchor='ctr')
-s.label('Rollback note', 10.1, 3.76, 2.43, 0.3, 'If it keeps staring, OPERA goes back.', 10, 'lt2', False, 'ctr')
+    {'runs': [('✓ attends to image → kept', 11, 'accent3', True)]}], anchor='ctr')
+s.label('Rollback note', 10.1, 3.76, 2.43, 0.3, 'If the pattern repeats, OPERA rolls back.', 10, 'lt2', False, 'ctr')
 
-s.panel(4.98, 4.38, 7.75, 2.48, 'c', 'Where we step in')
-s.pipeline({2, 4}, {2: '① OPERA watches\nwhere it looks.', 4: '② It adds a penalty\nor goes back.'})
+s.panel(4.98, 4.38, 7.75, 2.48, 'c', 'Where OPERA acts')
+s.pipeline({2, 4}, {2: '① Read the\nattention map.', 4: '② Penalize the beam\nor roll back.'})
 credit(s)
 opera_s.notes_slide.notes_text_frame.text = (
-    "OPERA watches where the model looks while it writes. Right before a hallucination, new words often stop looking at the image "
-    "and stare at an earlier word, like the period at the end of a sentence. OPERA keeps a few possible sentences at once, "
-    "and gives a penalty to the ones that show this stare. If the stare keeps coming back, it goes back to that word and tries a different one. "
-    "Our extension: we put all candidates' scores on the same scale, and lower the image bonus slowly instead of switching it off at a fixed point.")
+    "OPERA is based on an attention pattern. Right before a hallucination, new tokens attend mostly to a few summary tokens, "
+    "such as the period at the end of a sentence, and less to the image. OPERA keeps several candidates with beam search "
+    "and gives a penalty to the candidates that show this pattern. If the pattern keeps repeating, OPERA rolls back to the summary token "
+    "and picks a different next token. Our extension: we normalize the image-attention reward across candidates, "
+    "and decay its weight gradually over the answer instead of switching it off at a fixed point.")
 
 prs.save(OUT)
 print('saved', OUT)
